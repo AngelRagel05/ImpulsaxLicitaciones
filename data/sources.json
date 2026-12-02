@@ -1,0 +1,2941 @@
+{
+  "audited_at": "2026-12-02T12:28:33.375926+00:00",
+  "sources": [
+    {
+      "file": "data\\raw\\perfiles_202611.zip",
+      "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_202611.zip",
+      "sha256": "37f6ba6f65c2dcba9e04c4d7b9f9f14004473f3469912369c9d6d749cb0a9727",
+      "bytes": 191929970,
+      "atom_files": 122,
+      "crc": "verified"
+    },
+    {
+      "file": "data\\raw\\agregadas_alt_202611.zip",
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_202611.zip",
+      "sha256": "e5289439fe3192c7f4dee2f2f17ecbef9493af1938c425b95f7bce9dd2883087",
+      "bytes": 14049396,
+      "atom_files": 52,
+      "crc": "verified"
+    },
+    {
+      "file": "data\\raw\\menores_202611.zip",
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1143/contratosMenoresPerfilesContratantes_202611.zip",
+      "sha256": "1d0759ed94e3c1def9e04b87c85e3fe46bf6243c1394a99879d06d90189abbfb",
+      "bytes": 27721493,
+      "atom_files": 98,
+      "crc": "verified"
+    }
+  ],
+  "documents": [
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=5E5YzDK0ufkVHsEX1navCahERFHgupViyIMPmW0UupyRPI5E53z7mq%2BRrnYpKl47aUNxZGaHjJr5bnyLmqbCeAiS9HVe/RhyCwa1do9h6EeCx2e6p7hqtlp2aFupgHMr",
+      "retrieved_at": "2026-12-01T17:53:45.323321+00:00",
+      "bytes": 742387,
+      "sha256": "31bfaef71ea0aa9956ce21efc9d2bd16accf8ff2a1e3dc72029c18e1ead1d48e",
+      "file": "data\\raw\\documents\\00301-2026_434\\Adjudicacion.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=gMyoU41y9Cwvj37wjwUNr6K8NqEKJlOXP3CE7wrmJXYpbax8yprNbafAw4ouU7SLycyK3InfWDuSUM8I4W2MpimJBTRXUjIjCJWKDPWRB9UZyAJWGsSt0OzTSTyw9JAs",
+      "retrieved_at": "2026-12-01T17:57:47.845493+00:00",
+      "bytes": 14557,
+      "sha256": "3eb46c3e280af9f766b8e766f75fa376530f1c1468b17d3c897cc3666f252ceb",
+      "file": "data\\raw\\documents\\00301-2026_434\\Anuncio.xml"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=T02sHW8YnFYgjCEBH1mFazcPRrKxq9hcBLVEVcUK7zD2xu%2BwNpZsZZ4EPK391uS6T6B9KPvK6OVUcBtRPWqgGURGC2TWuJIwA59/81DGFZ61aXEvq3KHa/AEHgtDrQw0",
+      "retrieved_at": "2026-12-01T17:58:12.108930+00:00",
+      "bytes": 1107401,
+      "sha256": "f48159563e7bec72db3985f3decb5ccc20ecf416801a86d00aa151da0d973550",
+      "file": "data\\raw\\documents\\00301-2026_434\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=76lSvH92PGLBZ3eDOaCN3kBaFUS5J42Wpd9K6PiUBTlO5SBtzOUTGp527RImNKOuAJuZ%2BipRNjPCCfhdfN%2BMn1xlVCRWzbgfQ9SXwSiQQ%2Bxt/o8fNevwsujgRzaBbugn",
+      "retrieved_at": "2026-12-01T17:57:47.835105+00:00",
+      "bytes": 16546,
+      "sha256": "3832fc353da0151c13185b4bba8e367cc963186c7fac79bf703d004f67941cb8",
+      "file": "data\\raw\\documents\\00301-2026_434\\Pliego.xml"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=jQq/ED3oSwUmo%2B1uPPIOqHTWGjPSmcDUrVQdTQ6DikbmZ5xJaK%2By%2BzyCyun0ZAJnA/d8CoEO3owutiWFdr0UVXWxeuTmwtYxnAUtGGe9Vh/DdQD9RyhUmzT4jZ2In4zL",
+      "retrieved_at": "2026-12-01T17:58:12.194359+00:00",
+      "bytes": 1107401,
+      "sha256": "f48159563e7bec72db3985f3decb5ccc20ecf416801a86d00aa151da0d973550",
+      "file": "data\\raw\\documents\\00301-2026_434\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A",
+      "retrieved_at": "2026-12-01T13:59:52.486059+00:00",
+      "bytes": 1242533,
+      "sha256": "2d651582f98ba302a5bf4170d0bfc7747a649fcccb08bfd62baec9111f94bc73",
+      "file": "data\\raw\\documents\\006_26001719\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9",
+      "retrieved_at": "2026-12-01T13:59:53.686720+00:00",
+      "bytes": 328704,
+      "sha256": "ab506ab987b01b9fe12f0021f4698345ab8ca9e6105e26c6eb83f4dbe6b91b12",
+      "file": "data\\raw\\documents\\006_26001719\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true",
+      "retrieved_at": "2026-12-01T13:59:55.594863+00:00",
+      "bytes": 353481,
+      "sha256": "49a0232982f06df1ae096195918d3c8f3678a869a8b02ab50bac4ca9c1a72fd7",
+      "file": "data\\raw\\documents\\2026-02\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true",
+      "retrieved_at": "2026-12-01T13:59:52.492246+00:00",
+      "bytes": 199290,
+      "sha256": "add14b21a13839ad1f0ca121be95e2620ad3d7ba63d1182828fd974e8792de01",
+      "file": "data\\raw\\documents\\2026-02\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=s%2BaI/xjvXTSHzlxLJgVnk/Tyvcs8DgIisDf1BN7QHar4Nzi5VQf8PAqXrp524kNqpXAOX8gDRD0T0lbELy%2BedBwYnr7qLCtPuWpgfAj/IN61aXEvq3KHa/AEHgtDrQw0",
+      "retrieved_at": "2026-12-01T14:11:53.949045+00:00",
+      "bytes": 148463,
+      "sha256": "76af4311c84ea329ab3255921c6435ff141529beb3ec24b60e1cb20a9adfaee4",
+      "file": "data\\raw\\documents\\2026-065\\20260331_DECLARACION_RESPONSABLE.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=czdQ9lSRc6AYvq0eIWVpSK1OQz6%2B4pNSswb3ajc2rPJ%2Bb2WHqIHy/Ma6NNmnmYn7TPKptcyx0J5JeY8iJzyoqcZPN%2BUSsERnVk1pAENUQJj3GVhXrFFqN7yFncy7YfRK",
+      "retrieved_at": "2026-12-01T17:57:47.873158+00:00",
+      "bytes": 31056,
+      "sha256": "d64fb81d9efcac71e62d35d61927924471ff1181c4a1e2a46585ea0aed93c645",
+      "file": "data\\raw\\documents\\2026-065\\AnuncioPliegos.xml"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s",
+      "retrieved_at": "2026-12-01T14:11:52.776451+00:00",
+      "bytes": 575326,
+      "sha256": "92de65a0c08eb05a512b330e94746391d9dc5f7182542734f9f885cac0150748",
+      "file": "data\\raw\\documents\\2026-065\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=RhcrdWB5rBNPafZUJSxsN3mWqTbiu3xgXXhUQXivCVzSNKhYZdasqqhFa7qVYvHs%2BcNIyuuZFQxwwRc24C2bFl2wufxQlF9ugrShMC180b145ClyWkoJ44mKM70IFcOu",
+      "retrieved_at": "2026-12-01T14:11:53.961607+00:00",
+      "bytes": 43885,
+      "sha256": "9659b2424fd4022637b161b26bf44440d641ae4ac0012a1526f1fb6b72661ee7",
+      "file": "data\\raw\\documents\\2026-065\\MODELO_OFERTA.xlsx"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn",
+      "retrieved_at": "2026-12-01T14:11:52.999990+00:00",
+      "bytes": 182059,
+      "sha256": "c476dfcc5df607cdd4d77978748d162a1a4828a7e5bc41de825d60957978a9b5",
+      "file": "data\\raw\\documents\\2026-065\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=VQCBwUsben/Sh0D28rh/f%2BvYJKr10Ac0I0n9cfJe4OBVVjHZhPKi3raep3l1tYgispf06XL5CGL44%2BQ7fyMCWryLCeYxh2DvQg7UxQhPj%2Bd45ClyWkoJ44mKM70IFcOu",
+      "retrieved_at": "2026-12-01T14:11:50.869428+00:00",
+      "bytes": 54784,
+      "sha256": "fe99972526924df4a707e91c54aa0626c461927de3503fd0528a1a88cbc32772",
+      "file": "data\\raw\\documents\\2026000129_SERV_HAC\\Anexo_II.doc"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=qfAhUXdnZmfU3kX3pFmG/G2nU0ueqbdZQH921qoB5zmKiK5/f3p5klxJQpUBr4h%2BLW6S8zHx5LBTYEWioO/06ZTDQ%2BRzhIftlBY4IFtNEpXfdyQgZAdTm3EfcUAC7CJ6",
+      "retrieved_at": "2026-12-01T14:11:49.955524+00:00",
+      "bytes": 36864,
+      "sha256": "32107986b210acbfde2099d2e8e84d49514d543f9952332fe8ea5fbfa2e7f325",
+      "file": "data\\raw\\documents\\2026000129_SERV_HAC\\Dec_Responsable.doc"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK",
+      "retrieved_at": "2026-12-01T14:11:52.226190+00:00",
+      "bytes": 317886,
+      "sha256": "c2806d5bc4a73db7a79c06bb8994bf22dbe8bb17d8abad20a455e0c014822e76",
+      "file": "data\\raw\\documents\\2026000129_SERV_HAC\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=/XH%2BSt%2BQ%2BC5f%2BzSqLsdAr0QR3sJna0OdwTAAEHoiqxAESZHa82R5erDsRZIPFG1ezQNLJEdZmnHNHfKlPOGC3bj%2BqrmB0DzW%2B5p4tJyhObjfdyQgZAdTm3EfcUAC7CJ6",
+      "retrieved_at": "2026-12-01T14:11:51.762946+00:00",
+      "bytes": 35840,
+      "sha256": "6b38ed9dc50ab29ca2ef97dcf0af97ef187396969920bfa6ab383d30ee8d600d",
+      "file": "data\\raw\\documents\\2026000129_SERV_HAC\\Mod_Proposicion.doc"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn",
+      "retrieved_at": "2026-12-01T14:11:50.499873+00:00",
+      "bytes": 352742,
+      "sha256": "9177f8d91a36e9f951b96c3a05b74c75e27c6355247e57b8af6ef63db7c57d4e",
+      "file": "data\\raw\\documents\\2026000129_SERV_HAC\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=WGglP8hnlLCE1wW48ebeDnY9v19wtE4T/6QtdoYAnBVRkheuRajZZnZRSG93yvdsj23F5JRZ0AeU7Y6wk9I0PP/d%2BBCstsjh/23c1QMG4cffdyQgZAdTm3EfcUAC7CJ6",
+      "retrieved_at": "2026-12-01T14:11:57.154222+00:00",
+      "bytes": 439936,
+      "sha256": "7bc9fa6a096d445397efbc211f9001aa6b76c0df5a11439633e33791cd70b4aa",
+      "file": "data\\raw\\documents\\300_2026_00590\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Z5vv4YzyFjNHHEWJL6DlszXJIzmxTbAbMtZORBurClColOGEb3ChaHFJMemJlaaM7ygwPdoZzfOiRhZ%2BJv3Srjwf66Zx612p1zMC41pIkSgZyAJWGsSt0OzTSTyw9JAs",
+      "retrieved_at": "2026-12-01T14:11:57.970124+00:00",
+      "bytes": 392470,
+      "sha256": "14cca84efcca00ca93bd83fc88b931aac7a51ecf413e57d87b51343be24f48dd",
+      "file": "data\\raw\\documents\\300_2026_00590\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=Ni8vmjYGnY7TfhTmvCJxkJ1/hkVI1hxfUJlqfIu3oKVU/eyp%2BjN70DX7XR7x02Q38bJajAr3gaWgGEz8nOAqLXDQuhGXQZRR12JyDauA6EP3GVhXrFFqN7yFncy7YfRK",
+      "retrieved_at": "2026-12-01T14:11:55.753267+00:00",
+      "bytes": 103744,
+      "sha256": "6650ed77c159e6ec26fae9fc7426b7c01c0adcd51692cf19ef6913dffbaa8b98",
+      "file": "data\\raw\\documents\\310_26\\Anexos.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0",
+      "retrieved_at": "2026-12-01T14:11:56.347783+00:00",
+      "bytes": 268306,
+      "sha256": "c64ce0cddc573b36d548395de27fde683e253b0830e37bebc0542219ecae656f",
+      "file": "data\\raw\\documents\\310_26\\Cuadro_de_caracteristicas.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16%2FRuggqotHDsiWeR921ji6hT9b%2BY5C4Yc%2FciL1ht%2Fo8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+      "retrieved_at": "2026-12-01T14:07:59.960718+00:00",
+      "bytes": 494779,
+      "sha256": "34f776515e909d2da9dea7806733a2912f1e208c583903faaf7a4af5d97e05db",
+      "file": "data\\raw\\documents\\310_26\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ",
+      "retrieved_at": "2026-12-01T14:11:56.124241+00:00",
+      "bytes": 267433,
+      "sha256": "91fdd5ae38c67e7560bd04f802a03b91025dedbe18f360c31e7a9d0c9ca02fb3",
+      "file": "data\\raw\\documents\\310_26\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB",
+      "retrieved_at": "2026-12-01T13:59:48.253035+00:00",
+      "bytes": 765579,
+      "sha256": "01067031169319fec026e20f6d2cd9260ea5f1229941a664201c3028b5380229",
+      "file": "data\\raw\\documents\\8004330008-2026-0011604\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3",
+      "retrieved_at": "2026-12-01T13:59:51.302049+00:00",
+      "bytes": 132846,
+      "sha256": "ca254d239a1f998b7e478862a90d3d512bbd884238cf91c83e7fd8af14850f1d",
+      "file": "data\\raw\\documents\\8004330008-2026-0011604\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true",
+      "retrieved_at": "2026-12-01T14:00:00.723441+00:00",
+      "bytes": 2417237,
+      "sha256": "51957d258d687cecf0ed80f7c80660b3fb90e69b48a813f21cec553d64d24bb6",
+      "file": "data\\raw\\documents\\962_2026\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true",
+      "retrieved_at": "2026-12-01T13:59:56.330228+00:00",
+      "bytes": 126190,
+      "sha256": "1f14abcc05ae3f395891f9c78e63086fd0441392d65f05abb8546316581ad53a",
+      "file": "data\\raw\\documents\\962_2026\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64",
+      "retrieved_at": "2026-12-01T13:59:48.327560+00:00",
+      "bytes": 628605,
+      "sha256": "74708d007fdb3580f0095068c7ac89ebc61545682ce46cdeb4c3191a205708fa",
+      "file": "data\\raw\\documents\\CONMIX-0310_2026\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5",
+      "retrieved_at": "2026-12-01T13:59:48.261175+00:00",
+      "bytes": 324686,
+      "sha256": "e7e4b6a8122b9c1731c34284e7f0cf54235c29fd3f1e9d655ba4710ab2a26cd3",
+      "file": "data\\raw\\documents\\CONMIX-0310_2026\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=LUvJWU5zzjTDaQtTGt7B/XVyIPr2O5mUB0GQLXIbQcrT1RmBOyS9IalGZcTI66K%2B9CXVy1KLG9S84IAzCkqa7HEQ4mIYvWGbQmV2kQm%2B1lC1aXEvq3KHa/AEHgtDrQw0",
+      "retrieved_at": "2026-12-01T14:17:28.443178+00:00",
+      "bytes": 1180556,
+      "sha256": "7e7329f3b93f0fcfac8b24a58d0d7e82e3a96b0036e482a93c3172a2d2ec599c",
+      "file": "data\\raw\\documents\\P4103400J-2026_000463-PCA\\LegalDocumentReference.pdf"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=ifvZusxlXbq5gMTfJH7oG6TMJE0Mqh0%2Bshv8K%2B/kEs/cnrTrujJH%2B%2B0aGHoGO0YmN/Dk4GsB2PeQ2R1t0CZwz9RMpDc2IsKeQwEG1qqA4bAZyAJWGsSt0OzTSTyw9JAs",
+      "retrieved_at": "2026-12-01T14:17:56.290182+00:00",
+      "bytes": 8095506,
+      "sha256": "c704c232468bf935d41fb5aa33ce15630e85fd9666978ac44873fc7dcf149db7",
+      "file": "data\\raw\\documents\\P4103400J-2026_000463-PCA\\TechnicalDocumentReference.pdf"
+    },
+    {
+      "file": "Cuadro_Características_Comunicación.pdf",
+      "origin": "user_supplied_official_download",
+      "sha256": "a7c0df379de1d284d0282a2a165e4774962b974a824daa48e3fec9b9dd85999a",
+      "bytes": 346992
+    }
+  ],
+  "coverage_captures": [
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261123_202605.atom",
+      "retrieved_at": "2026-12-01T14:58:28.451834+00:00",
+      "bytes": 15593755,
+      "sha256": "dc15983a28368e9a10e6371cb8b6b33f90c04e3f8ee82d950daa31c6b17d2e9a",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261123_202605.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008.atom",
+      "retrieved_at": "2026-12-01T14:43:31.458751+00:00",
+      "bytes": 16755800,
+      "sha256": "4b6a2306637277d843cf18629dca653255fd55a7613f316852247c82a8bea469",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_1.atom",
+      "retrieved_at": "2026-12-01T14:44:32.084478+00:00",
+      "bytes": 16777022,
+      "sha256": "dbae3197336bbe1359b6a13e0c7d86b5143d161954247f2332e42bfcbe2c4c22",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_10.atom",
+      "retrieved_at": "2026-12-01T14:53:21.609303+00:00",
+      "bytes": 14657330,
+      "sha256": "c97f26ee06e00920356c471e4e153d9758ac2a15bc274be66a308fe4f70258ea",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_10.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_11.atom",
+      "retrieved_at": "2026-12-01T14:54:23.608511+00:00",
+      "bytes": 17725072,
+      "sha256": "d492caab562626a33a49f341b27afa14fcd6c5e21cd54dfeec423c531d34a8b7",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_11.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_12.atom",
+      "retrieved_at": "2026-12-01T14:55:16.015340+00:00",
+      "bytes": 14649983,
+      "sha256": "d2e353243f085dbf59e6556e605e899c13dd278379dfa9acc57b1329942097ab",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_12.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_13.atom",
+      "retrieved_at": "2026-12-01T14:55:54.070827+00:00",
+      "bytes": 13791651,
+      "sha256": "83db415eeb0ee2b5137ef9d3da9e711725c043f5fa0aee11929421677c8e741f",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_13.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_14.atom",
+      "retrieved_at": "2026-12-01T14:56:38.922574+00:00",
+      "bytes": 15542886,
+      "sha256": "95dc1466aa3c9a86772493d5eb3baa64a166146b77219e632cf40f01220e2371",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_14.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_15.atom",
+      "retrieved_at": "2026-12-01T14:57:36.809654+00:00",
+      "bytes": 15550891,
+      "sha256": "2c476c60a1200633abb77e571b9987416e30cfe8a144fe6a706ac70e1deabd32",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_15.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_2.atom",
+      "retrieved_at": "2026-12-01T14:45:38.786347+00:00",
+      "bytes": 15634370,
+      "sha256": "dc5cee7da44f565bab038603fbc1da0744bd435f83664c4b7030e02288d51730",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_2.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_3.atom",
+      "retrieved_at": "2026-12-01T14:46:37.441364+00:00",
+      "bytes": 15429200,
+      "sha256": "46fa1724bae6e60235a0e3157fe180a17e04242fd38d4a39fa0935d205024cc5",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_3.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_4.atom",
+      "retrieved_at": "2026-12-01T14:47:59.867665+00:00",
+      "bytes": 17323297,
+      "sha256": "9b4c9454a723c5359a97db7bb0364ed67b59a9b6b9cfc7adc61983edfea94813",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_4.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_5.atom",
+      "retrieved_at": "2026-12-01T14:48:51.170260+00:00",
+      "bytes": 14004761,
+      "sha256": "047013d5b8446d66ce12d2d365aa56fa722fbaa7ff5ae17daf73996eff2bd6a1",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_5.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_6.atom",
+      "retrieved_at": "2026-12-01T14:49:48.772924+00:00",
+      "bytes": 15070184,
+      "sha256": "25446aee895082ae35f076cbc00e3ecdd328fb0303485b4f818055aa61badeec",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_6.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_7.atom",
+      "retrieved_at": "2026-12-01T14:50:40.883200+00:00",
+      "bytes": 14145230,
+      "sha256": "f92a7f58951972c0ef94f7ad7111ce40b31783459f69b4ebf6fee534147e7c5b",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_7.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_8.atom",
+      "retrieved_at": "2026-12-01T14:51:28.178818+00:00",
+      "bytes": 13993804,
+      "sha256": "e37dc3ac4d5a6dd338f86be9cd600e1bbcd29e5f9ac9e1b82d0319e68df09ea9",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_8.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261126_205008_9.atom",
+      "retrieved_at": "2026-12-01T14:52:24.435499+00:00",
+      "bytes": 16867322,
+      "sha256": "49adf6506ba2a16727906f9350d93ec7b300c609701c974b0f026eb1245970c3",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261126_205008_9.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261127_201859.atom",
+      "retrieved_at": "2026-12-01T14:39:09.340770+00:00",
+      "bytes": 14599116,
+      "sha256": "28ef270040be0a1801ed5115efb2716c45664a2a60a9cf7a1ebac6dac906069d",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261127_201859.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261127_201859_1.atom",
+      "retrieved_at": "2026-12-01T14:40:26.802108+00:00",
+      "bytes": 14817436,
+      "sha256": "4e55c0f2f41bc0fd6233d302976222ca0151b065509dcfbceb2f0dbf3a94bc3a",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261127_201859_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261127_201859_2.atom",
+      "retrieved_at": "2026-12-01T14:41:06.596409+00:00",
+      "bytes": 14180636,
+      "sha256": "552787db5a281e7d61c34e72ef4bd12f20495954855559d853c6e4ee7eb0e267",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261127_201859_2.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261127_201859_3.atom",
+      "retrieved_at": "2026-12-01T14:41:49.100417+00:00",
+      "bytes": 16985649,
+      "sha256": "bd719e3c2bdf7532852e5315a00175da1552604b0085ad90e8b3465955bcc249",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261127_201859_3.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261127_201859_4.atom",
+      "retrieved_at": "2026-12-01T14:42:39.861955+00:00",
+      "bytes": 15393455,
+      "sha256": "1b7480af299ebd51dd9c97db1ca542b1cb13531797e78634bfcba56adc046824",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261127_201859_4.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261128_200244.atom",
+      "retrieved_at": "2026-12-01T14:38:16.899018+00:00",
+      "bytes": 17925982,
+      "sha256": "6ae3edb833a0fb8a692944b9da976c56fbd1be7bcc793ea5353694a0bc9adbc0",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261128_200244.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526.atom",
+      "retrieved_at": "2026-12-01T14:30:59.034916+00:00",
+      "bytes": 17092809,
+      "sha256": "53f4342c3f7a1e65d1668e4f1523bb4356ae52bb6b4e91d53dacb5e4058537bb",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526_1.atom",
+      "retrieved_at": "2026-12-01T14:31:51.257083+00:00",
+      "bytes": 14470981,
+      "sha256": "3f16978acddf0bb82e813aa31aebdb2a283aad89506bf9740dafb3fdccdc8e81",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526_2.atom",
+      "retrieved_at": "2026-12-01T14:33:16.454402+00:00",
+      "bytes": 14066183,
+      "sha256": "f4bf6e5ebb1a702e5c26d2b5dc067f4a720b4a2f350166b360cae5e5daa7ad74",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526_2.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526_3.atom",
+      "retrieved_at": "2026-12-01T14:34:19.254086+00:00",
+      "bytes": 14650805,
+      "sha256": "11c19972ddc947cb4d5899493b9c17014bedb7a03f59a2823c9cc1b6414520ca",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526_3.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526_4.atom",
+      "retrieved_at": "2026-12-01T14:36:02.176257+00:00",
+      "bytes": 16741226,
+      "sha256": "141d6535b0f1df31c61152a65fece1b7251fde41a732346ba2e3796f12616d18",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526_4.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_643/licitacionesPerfilesContratanteCompleto3_20261130_201526_5.atom",
+      "retrieved_at": "2026-12-01T14:37:09.416081+00:00",
+      "bytes": 15336461,
+      "sha256": "4719a8ee984408452552347fb3a2fd8085023fcca9556acf4a3ead6ea5cb4c13",
+      "file": "data\\raw\\perfiles_feed\\licitacionesPerfilesContratanteCompleto3_20261130_201526_5.atom"
+    },
+    {
+      "url": "https://contrataciondelsectorpublico.gob.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores.atom",
+      "retrieved_at": "2026-12-01T13:58:59.240983+00:00",
+      "bytes": 4109586,
+      "sha256": "d65c62f8bf90a3e335311640782e33c45f0f464202a257f2f8999043d8c0be9c",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261124_030042.atom",
+      "retrieved_at": "2026-12-01T14:04:34.674281+00:00",
+      "bytes": 5792990,
+      "sha256": "085f3152074a23c08c86f2616c0afe5130c906ad78f2ca4a644674cc0b698353",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261124_030042.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261126_030048.atom",
+      "retrieved_at": "2026-12-01T14:02:18.080851+00:00",
+      "bytes": 5978139,
+      "sha256": "4632b0fa7770919c12078cb6dc05b4cecd28e14bf7b3e234a7687a5990e1b111",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261126_030048.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261126_030048_1.atom",
+      "retrieved_at": "2026-12-01T14:02:49.177314+00:00",
+      "bytes": 5544857,
+      "sha256": "875829f1153a31509361a1736b0508e3416441eb5f1c554ed53416a17be77b08",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261126_030048_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+      "retrieved_at": "2026-12-01T14:03:17.754506+00:00",
+      "bytes": 4897897,
+      "sha256": "0e7c30d73ec7ae527a6e4584b054567715a5e0c6c5e254d3b8f2a2b7aefd2116",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261126_030048_3.atom",
+      "retrieved_at": "2026-12-01T14:03:43.993159+00:00",
+      "bytes": 5166163,
+      "sha256": "5a8c3ea03b7b90de8bce5db05ac2d8922ee04c8f4a5cad6589adc12712add1a1",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261126_030048_4.atom",
+      "retrieved_at": "2026-12-01T14:04:02.091610+00:00",
+      "bytes": 4502912,
+      "sha256": "0656639f64d18de5e63363237bee86113121d371492b71f7a95306debd103835",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261127_030046.atom",
+      "retrieved_at": "2026-12-01T14:01:08.622314+00:00",
+      "bytes": 5441500,
+      "sha256": "90b46b46a7ea8862211d50f2d5961e024f91bd5d7124e9a790ffa858a6126047",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261127_030046.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261127_030046_1.atom",
+      "retrieved_at": "2026-12-01T14:01:32.309573+00:00",
+      "bytes": 4247211,
+      "sha256": "8ab7d5f8ac6b0e30fb6f27421ba6afe1293983ee8eec39ad178a1f8e506d2353",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261127_030046_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261128_030105.atom",
+      "retrieved_at": "2026-12-01T14:00:12.163723+00:00",
+      "bytes": 5861542,
+      "sha256": "b04b2a7107085f7980dc6b660c1bbaafcb5f3faf23262e83a776ab010b4c9292",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261128_030105.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261128_030105_1.atom",
+      "retrieved_at": "2026-12-01T14:00:38.069314+00:00",
+      "bytes": 6005206,
+      "sha256": "8354bef10bcb93853d311eae51e29da38b6427e4c5de9f1457669d5258d6689e",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261128_030105_1.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261128_030105_2.atom",
+      "retrieved_at": "2026-12-01T14:00:52.743206+00:00",
+      "bytes": 5932585,
+      "sha256": "6620b05a5304893b446ed4f3b271452a7197bcecdb89d1c521e3f11590f5e39e",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261128_030105_2.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261201_030043.atom",
+      "retrieved_at": "2026-12-01T13:59:25.134509+00:00",
+      "bytes": 6033947,
+      "sha256": "f5392b6b1129c9446f486a2b3154a4b4628a5325870c6c337e1203c46be9d55c",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261201_030043.atom"
+    },
+    {
+      "url": "https://contrataciondelestado.es/sindicacion/sindicacion_1044/PlataformasAgregadasSinMenores_20261201_030043_1.atom",
+      "retrieved_at": "2026-12-01T13:59:45.827700+00:00",
+      "bytes": 3867974,
+      "sha256": "de3cae8d077d366f6c88bdf221418c6e4f78b78e383110e9bb38c1a0c64bdae4",
+      "file": "data\\raw\\agregadas_feed\\PlataformasAgregadasSinMenores_20261201_030043_1.atom"
+    },
+    {
+      "file": "data\\raw\\checks\\catalunya_day",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+      "sha256": "9e7c9f45e212a1ecd2182b1768311649a1008bea0698944ccf80e3dbd91255f3",
+      "bytes": 529821
+    },
+    {
+      "file": "data\\raw\\checks\\catalunya_included",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+      "sha256": "9fd306cbe21a8be7d4a718f8c7792ba8e6b8c2e12f9e55c3c359262448ea80dc",
+      "bytes": 4761
+    },
+    {
+      "file": "data\\raw\\checks\\catalunya_window.json",
+      "url": "https://analisi.transparenciacatalunya.cat/resource/ybgg-dgi6.json",
+      "sha256": "52705ccda852e25be1e56763ac90abc445a1f450363f56e6f682c31c98a57931",
+      "bytes": 2360446
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_90",
+      "url": "https://opendata.euskadi.eus/contenidos/ds_contrataciones/ultimas_contrataciones_admin/opendata/contratos.json",
+      "sha256": "52b38393b13f5b8dd171a6d2330ba60bc263ad081c2fff2cd7d37d17110083c1",
+      "bytes": 1398033
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_day_api",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=1",
+      "sha256": "f8c29cdaa19e0401b5556a34c7a7f6fa24b20b6eb8cf9efd0030df4c42d9443e",
+      "bytes": 174611
+    },
+    {
+      "file": "data\\raw\\checks\\galicia_recent",
+      "url": "https://www.contratosdegalicia.gal/ultimasPublicaciones.jsp?lang=es",
+      "sha256": "857083d2860bc0ad9dc79115f01bf27ddde0cddf80bc47c325a2b2dc4958f138",
+      "bytes": 65482
+    },
+    {
+      "file": "data\\raw\\checks\\navarra_results",
+      "url": "https://hacienda.navarra.es/sicpportal/mtoBuscadorAnuncios.aspx",
+      "sha256": "e208514f10bdb51cd6d561484bdff80fd59bd054cdf1931dc82ca05bbc443329",
+      "bytes": 29207
+    },
+    {
+      "file": "data\\raw\\checks\\madrid_calls",
+      "url": "https://contratos-publicos.comunidad.madrid/contratos/contratos?createddate=24-11-2026&createddate_1=24-11-2026&tipo_publicacion=4",
+      "sha256": "e742b8b7a21754cb6577541ba982f88b162edbc6929bb08d7a9d034e2499d094",
+      "bytes": 60357
+    },
+    {
+      "file": "data\\raw\\checks\\andalucia_amaya_detail.json",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes_details/_search?pretty",
+      "sha256": "c565a781c5ba2d64ed4b4f0e6062d2f72e8dd0672a1417f3702471c305cf8952",
+      "bytes": 9583
+    },
+    {
+      "file": "data\\raw\\checks\\andalucia_rtva_exact.json",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "sha256": "e8b6cbf27f44ec787a921ba3c0d057081925edc15b29d66cda5da00b2e29eac6",
+      "bytes": 1384
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_2.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=2",
+      "sha256": "c5452433bf37d729262aaaf0b705dba8c29facc666136ab8ef996e832fa8211c",
+      "bytes": 172780
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_3.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=3",
+      "sha256": "782fb7d605c7787e4e8eaceb40f6f9505ad0898bd04558e7abdec366255fb3c7",
+      "bytes": 170691
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_4.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=4",
+      "sha256": "f393f0ccfba1cbdbb74f58a02146f0b3445f3b8c078e6d69b668afed7784b1eb",
+      "bytes": 172037
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_5.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=5",
+      "sha256": "fe53bad84ed11a82fefacd980fee4346d8e564e6a2128747694f3cdad2a64ed8",
+      "bytes": 159158
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_6.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=6",
+      "sha256": "703b11c7dbf1b9ae093a6923a54b570ee80f988b3bf983aa799ae75516f094fd",
+      "bytes": 166374
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_7.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=7",
+      "sha256": "78f49a48c0c74ba68af84deeb766a6515290549f44a7b610838473901941e3af",
+      "bytes": 154497
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_8.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=8",
+      "sha256": "63f814c5825a227773ea36473a3d93a41f371041c856999b3d5e09c29fe5e57e",
+      "bytes": 157644
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_9.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=9",
+      "sha256": "fa64988136cf97ea69cc48c705308d38bc9fe7a5d39edf401bcb80b057077aab",
+      "bytes": 167722
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_10.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=10",
+      "sha256": "0e346560699f36a564bdf6af1aa0c717baab161d444d8fbc21c3ed057fb9af5b",
+      "bytes": 172080
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_11.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=11",
+      "sha256": "e9a98203304b47f1ad40170def67d66680582e36ac8ec78572553883552f2cb4",
+      "bytes": 171884
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_12.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=12",
+      "sha256": "f1c559415c30d2e1e7e794942fea91ecb8c061f3a5169bc277e474906e7a8f5e",
+      "bytes": 153955
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_13.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=13",
+      "sha256": "b35e647b1a98c800285fe51d0ffc78ec8ee4d990c919018d2abf3a2ea0809d41",
+      "bytes": 155317
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_14.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=14",
+      "sha256": "dea9a63e513ca1fcc83b261225b8ab7ede35cc00de7a631e15c50cc8703cf651",
+      "bytes": 158939
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_15.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=15",
+      "sha256": "2f1dc3f67d16bb087aeaee577869e52738df5e79a3652d5f172e7a1eff5ec926",
+      "bytes": 164558
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_16.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=16",
+      "sha256": "26500b6056ffbaea9d86e2d3da0313bb020c059d8cb0045800c71527ddeb8c54",
+      "bytes": 179738
+    },
+    {
+      "file": "data\\raw\\checks\\euskadi_page_17.json",
+      "url": "https://api.euskadi.eus/procurements/contracting-notices?publication-date.gt=2026-11-23&publication-date.lt=2026-11-25&itemsOfPage=50&currentPage=17",
+      "sha256": "a2388d04dbad75de62f0a80568559e69ebebb8daf959fb4fcb27c517db84bbda",
+      "bytes": 7008
+    },
+    {
+      "file": "data\\raw\\checks\\ted_review_1.json",
+      "url": "https://api.ted.europa.eu/v3/notices/search",
+      "sha256": "3a2c7c877ca8ac3fbe086906e5a065412ed21c14db077841583343d3e5622f11",
+      "bytes": 1195445
+    },
+    {
+      "file": "data\\raw\\checks\\ted_review_2.json",
+      "url": "https://api.ted.europa.eu/v3/notices/search",
+      "sha256": "a2cb9dc2711595407b8ffb19de820aee318a370264e63a5e42674d89131a5f51",
+      "bytes": 151430
+    },
+    {
+      "file": "data\\raw\\checks\\andalucia_window_0.json",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "sha256": "f2d8dc17c7abd2b55180e6339eba2dda986f9e98a5176c243a6b503fe3f7c950",
+      "bytes": 2553418
+    },
+    {
+      "file": "data\\raw\\checks\\andalucia_window_1.json",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc-front-publico/elastic/sirec_pdc_expedientes/_search?pretty",
+      "sha256": "2f03e8f75392fbc51c58446d274cf3b6bc306e99215fbfa1eaa528c791f20637",
+      "bytes": 2130624
+    },
+    {
+      "file": "data\\raw\\checks\\cat_publication_22",
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948025/UKz964lADy_vZOZva-Tc_8i0DMOAFtuBY5zX_28IPxlt-cAJq0ZqLwrFleyiHHzMwBSroQy1d8MzqVqbpC15KdAZfeO8_6SG3FIl8xnOA_W-5XFvJjo_LHCYveCbyHeI39zDWcUcETi_sG1NjMBmmn29tb3xPhgX0J0GNCIUbUGABvcRLxacAj15PbaaK2zfFaYm2jf6W-8agpzh_EkiQAkuCY-F6w8lmCpi2Kl9LfgdB1OElkLAsYFWrWli4_IQOPgzCvhISl4ECA9BWTFy7jy3xsde3Bl25s-V1NwqsJxoc6gSXYoPwZteOxTrddm2JhiWWIVMiUCSLVPNM_CGqQ==",
+      "sha256": "0bcddbe4f55768f2f02d607b82c8a158088fa60155a0bdaa064e76561c415e31",
+      "bytes": 34767
+    },
+    {
+      "file": "data\\raw\\checks\\cat_publication_38",
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948335/h-I9aHQ-aJdsWQAI8CbM0rVLkaBbcMuDJcy5Bg4ZgBVn7B4i0Hm4aM8GH5ed5c9VHvUyk6xj_n5aXyDCjwZdH31igPNk_FpBbtRwEa7JkEvQKkkt-IgMDbbPK9Fn9BucPT4N6nngv-lcf1uZJ3zV1vlTDM15i8bmTQNEGlJwxP2XsCZc-sxuMqrFjjOZLtvwuNlz7kd1p58LPwOvou0bqVlBLgO-oyrynREDx2ZgE8hZ2tW2HC3G_l__0wG8xfM_GTr6EXdq2R8WV2sCo2vhyrMSLsMJzEjchoHCAvQxndoDw3HU4QnpEukf9FXQbhHbQ4k9TH0di_TT9yk2l8gR5w==",
+      "sha256": "2ba41ca21abec7d1f69268013ae9494a7fed29220ed6f49e839c32dc55f64432",
+      "bytes": 19248
+    },
+    {
+      "file": "data\\raw\\checks\\cat_publication_175",
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948441/hBTKC8KTNnUwGug9R7S-GeZYax7QY8pzYoat6u-Ef2ToNtyLvgdwk4mgBkcgQzSk7xmklNudAVYn6_GSOpegnZ2-x_rOSuQRvqN0tq1Uf1gofk_LxHbgI9TKu_FMtsAwfJt0Kxkl1CTj95jjkm3YlPeK-VELLgMDRUiVyFVsLoHaOFpJ-ImIQNjbpUWiREZQ0U8R3SxtzhibH9FVS9kdMsvrccfJx4q74G5mxcT6tNQsPYjBs5P5jpRvnAN3qL1HAukJg-dR3MzSL9dZrDmCsx-3cuFBlLrLLbVmeDJfmxOG2bO0sLI8QQ7YC1Ul6cLFrspqQ4LuN1F7x1qXH-s45g==",
+      "sha256": "28f1f86892f1dcc79e53bd92cf14a80983b101ecd31f4945fb7b9314ad87dfbd",
+      "bytes": 27567
+    },
+    {
+      "file": "data\\raw\\checks\\cat_publication_210",
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948818/XFQCYGrpCVJOhNfF41g99otmop3dobgMp0WuKU8sD3nsXfZ_JscMQbAlouU3x5343YBTAi4ranikARRA2KcjVQJL5A7T8DDN0sJ-f1EniKIOJ44HC_8pVlOjEj02_BbLwIBUNGF8j20-sdzRmy3b74vNBrf45YFQ7iRnIT4z2ttM8o-U1kVuP1ROgThGzmrSx0Rn1Rl5Ve2wCn_BYn0aekye9XEDUG2gtPb-PoPAVs-TeOy7q-i7mznTtnKnLa38xgEhiVJpw0basM2n2pmNcdNRX6huAb0eIgD6oA_jjcmn5Tx8z7Rz7T4QQLf5LSEgiWiS9jqqsSHMKS_842wBWw==",
+      "sha256": "f2e81fbf939fce1a36dec51e6c6ae120985d38e596b31c36ee8c751b65581c74",
+      "bytes": 20307
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949673/DvTog5E7AKRwazoqHxDulBWYIeOl8ZhHsTv-DE4J8oL9mbaxUMcQp-RyN7tr59l9FWQxpsomzkTMtKl9KrlZf_VnDLsYVqJ9IroGvJIB6r-k-osRh8oH9leDYlzRFVUUw8z0Z5Xj-B_HHKSHD6F-f71LazjRM3KQZTJ7HtGcYjv0eNbEepHdja4NYFYM3cIeyZjQsU_yQrplr7lmrEEn5bZu-dzzYGueQK5pRyYfWoT3DqfOrJCYelvw8OE8py61gCKaIzRTE3yaslMNRuLSV2Kdt-Kam2Se0O3lmMeBH4g_WK7JuPeTquQ_V9a9o1fMPdC57Q8Shp8ldbvmL7rp9w==",
+      "sha256": "dc1f4f5d7d4b46daf44e0615e97b6cb2a62685caac790a568866be61241b311b",
+      "file": "data\\raw\\checks\\cat_window\\03fc3352-41db-41d0-b1be-f49b48aa7cfa.json",
+      "bytes": 18486
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951462/Cc8uZtOME2l-xDO5ebUUobf7BSaa3y5MIdkXZg2160Zc7qRvJ5lHfv6-6PKEkeNNlq7ipFhsMX8Nvw-l2vLiKcoUntFXnZinNdP1EodMCIs3V1hFPKE3dm8NMn9ZnIlCsz6DacfR-omxN8XKnX69cOmwdGVDwQsdjTrM3P7vTX21XwN9kFetwwETZ4LLVTn-sO0_5fn1vCv0RzsisdPxl4B49Vk1Yd0aQKRLYJZOGfZb7SEEArIN9dA9S-ucOTn-h7WzQILuNLRLSXwlkkhUXMBK-jrhs9YDNJ2O5tlfZC4AMUJdyBOVOzm_mtbMvBxfTBfbTJgN7Uadz6McMoEmiQ==",
+      "sha256": "1ce2501a6c8778d8d5a26e50f01eeb01bd9fa2065383350a150dc4d664d5b56a",
+      "file": "data\\raw\\checks\\cat_window\\0766cf51-ff26-4729-8305-01d3139bde47.json",
+      "bytes": 31166
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954892/FpJ3YKxcZKe1dc0Z8sYHWRcoNTAKtw-HkzyRw7mm6L4nvSa3383rVm1TIf_HA-XvUkNgJ5Ej0XDIYUhPml0Z35iAzjau6uYzaQR4IbdmqicWGk5LDZW2rJyTayTjp6G-OmCM3lIHR8NcBVZKxjwN8UsvDnOO-iNXjB3Gxp8DnmiI_H9Z0CjLmkuknyJ7ZM5sk8u0UmVdCj27un2zClewzLaDCJgkHUuCngNWw0G58_rFiiSv66EL7RxdS15VKpKMMUkTnXStPpHfQ46NsHDGOsAlnarvEIJOHIB6fjTEJb2KsojMFK0Zu705QfBEjkNkzR3yVSkR4wnJ5HpOVAsuVg==",
+      "sha256": "c5c34652463d641a4ec6fa51607f28e2733a95f54b9bc4d293a17bc7f83906cd",
+      "file": "data\\raw\\checks\\cat_window\\0a67d20a-7018-4772-94d3-88390da780c7.json",
+      "bytes": 28078
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952437/ChqaY5ax1fixAPZ1RfynR-Cn-74clw7VqIlyHbv3UTNcF1447J5jccDcC58MVRmOwACyY-VO7buutqLaFtDIx0Vq5OXMYX9EaHtCeI9XRbR-XnRfyFah0ONeZNLSWRVkb3WXuXxMOQ_QpKV3pB8b4v7O08-7N5BN6zP3BiUkNgwzBRa7I965lSq_Es3qA8iD3np9sOX0cFBRvaAIuxQCDowhqfljR6JvhNEZdPLiLa6Ahmw1pqGo8Ce2iVCe7aHhBalglBY42Nq8B5It5g1u2oEEZsViC1mItLGo4N2iheBk5lLq7jmAI6nXjKVYMcgvqnB3UyygKKSXtY2fLWwuag==",
+      "sha256": "c8c69bd1ca04a8154c8f44db15c7f071ec6e609d66d802c6aa692eb21380abde",
+      "file": "data\\raw\\checks\\cat_window\\0d33ef7c-3660-4e3e-a21f-f69854adb584_0.json",
+      "bytes": 73238
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952437/ChqaY5ax1fixAPZ1RfynR-Cn-74clw7VqIlyHbv3UTNcF1447J5jccDcC58MVRmOwACyY-VO7buutqLaFtDIx0Vq5OXMYX9EaHtCeI9XRbR-XnRfyFah0ONeZNLSWRVkb3WXuXxMOQ_QpKV3pB8b4v7O08-7N5BN6zP3BiUkNgwzBRa7I965lSq_Es3qA8iD3np9sOX0cFBRvaAIuxQCDowhqfljR6JvhNEZdPLiLa6Ahmw1pqGo8Ce2iVCe7aHhBalglBY42Nq8B5It5g1u2oEEZsViC1mItLGo4N2iheBk5lLq7jmAI6nXjKVYMcgvqnB3UyygKKSXtY2fLWwuag==",
+      "sha256": "c8c69bd1ca04a8154c8f44db15c7f071ec6e609d66d802c6aa692eb21380abde",
+      "file": "data\\raw\\checks\\cat_window\\0d33ef7c-3660-4e3e-a21f-f69854adb584_1.json",
+      "bytes": 73238
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952437/ChqaY5ax1fixAPZ1RfynR-Cn-74clw7VqIlyHbv3UTNcF1447J5jccDcC58MVRmOwACyY-VO7buutqLaFtDIx0Vq5OXMYX9EaHtCeI9XRbR-XnRfyFah0ONeZNLSWRVkb3WXuXxMOQ_QpKV3pB8b4v7O08-7N5BN6zP3BiUkNgwzBRa7I965lSq_Es3qA8iD3np9sOX0cFBRvaAIuxQCDowhqfljR6JvhNEZdPLiLa6Ahmw1pqGo8Ce2iVCe7aHhBalglBY42Nq8B5It5g1u2oEEZsViC1mItLGo4N2iheBk5lLq7jmAI6nXjKVYMcgvqnB3UyygKKSXtY2fLWwuag==",
+      "sha256": "c8c69bd1ca04a8154c8f44db15c7f071ec6e609d66d802c6aa692eb21380abde",
+      "file": "data\\raw\\checks\\cat_window\\0d33ef7c-3660-4e3e-a21f-f69854adb584_2.json",
+      "bytes": 73238
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952437/ChqaY5ax1fixAPZ1RfynR-Cn-74clw7VqIlyHbv3UTNcF1447J5jccDcC58MVRmOwACyY-VO7buutqLaFtDIx0Vq5OXMYX9EaHtCeI9XRbR-XnRfyFah0ONeZNLSWRVkb3WXuXxMOQ_QpKV3pB8b4v7O08-7N5BN6zP3BiUkNgwzBRa7I965lSq_Es3qA8iD3np9sOX0cFBRvaAIuxQCDowhqfljR6JvhNEZdPLiLa6Ahmw1pqGo8Ce2iVCe7aHhBalglBY42Nq8B5It5g1u2oEEZsViC1mItLGo4N2iheBk5lLq7jmAI6nXjKVYMcgvqnB3UyygKKSXtY2fLWwuag==",
+      "sha256": "c8c69bd1ca04a8154c8f44db15c7f071ec6e609d66d802c6aa692eb21380abde",
+      "file": "data\\raw\\checks\\cat_window\\0d33ef7c-3660-4e3e-a21f-f69854adb584_3.json",
+      "bytes": 73238
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953456/PYruhxGKV8jpk-vAs084JNagxGMAyzKxnMXBNb65VmuuYxYNHW_KhgKuWqHBHU6Fm6jOqv2eya-bOxWhJU0JrelGwKFtv7kb07Fs-YSZb23verUh4L_S2JtS7DEvwOu7fhJGv0WB9R4Uu0Qu3X4wIH9ftRa0ZkgK5yr1ODCffUFVBqP9R9056mI8DfE4VONJwSq59YbKxZ2tq7V2Q4QKFka34mgvwkXfLYIgGQsSu9_nh3ssgPTrnUnql0pRjV32GPIK6vx5ZFEo4M0PwnSvlvSNn8COcGVHtEN4T3xlvPpLfm3cirRDLWeI7UQm-LJQtMSfSLR7K_ZcyBMrzqxXDA==",
+      "sha256": "9d21f0cb1bae506ea213c5df54a33cd597ff94001af3c05f25edb32e819a7136",
+      "file": "data\\raw\\checks\\cat_window\\18594094-647e-4bde-972e-5ce426a2864b.json",
+      "bytes": 21837
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948529/oLXwzYywnyJBJv4AajM7fso0F5hqhEspoNIQhlM_TRfUtNHGhaxCGls13yzLZ08oyu1rSHhia2HtAjnHyh-hpkQeJwMEonKnTzsZWKDhqIuRxVgG8zENcfAz-3ogVIVo6YHhEEaAXA3pz6SmxbBOKGI6msuRSjHpLeMhG8pCTUrkHDJo8_pvX6gWTlQGRgJGT8ymiGws9C8_OFnZg3xWuMA4AINmBJZ5XtluBT0geyGLFXLoYQjKEpQRqQzq_pSmu0W3NbddorYatFlq22zFimi4NvpzRlLf1u8P1czoKKfN-HnmGnvqg-ZCajJF02wWEESHkaGJe-lF_9UuSBPJPw==",
+      "sha256": "f1b98be3df20fab1a0a4b4dba22f4b00aabc740a8caa04e91a859bf871bf4d03",
+      "file": "data\\raw\\checks\\cat_window\\19bdd9af-fab8-4770-b98c-72014f941b4d.json",
+      "bytes": 22511
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952507/LdwJLQoXYgdPfpMrT9smg2lr0XBUEzzSGN-1xB3sUvJqq9lToSjTpIaGyzCT2UsF-3vKeQzruIopwsbU6MvnRbE1xzzjWiArTcOplL5Rrc6ejrztwwOs2niBIEs7d-vErSOjTJSslcOEladWqE82I_Uo2e9EE37rcVL2xidV0S7AlCIOjMVqAIeXYrWJdrS17pYa07l0IRGJZPn7Be3luf5Z7Lj-VWExvkkP6v0ERHbiRJu6V9dhfLwKRRioIBj6Ex7FUfO2smdEjpSWOKfseKyT-YTg6GlzR2uwkYASxfduauZhhks8F8Dl9mRanTukgr_63jgSWbYi3DoWZcDRMA==",
+      "sha256": "85d107800b6997d88132d636754e7901d9a2152fce564598fd4ca2141ebf63ff",
+      "file": "data\\raw\\checks\\cat_window\\1bf99533-f481-4076-b0b7-a17e0e59ad93.json",
+      "bytes": 17503
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300955746/QtS8wSujsV1xxHY2vuZPDyuIxqdBLrPFQmTmY54-V0fG986HZZY-HV-O8kPos3mXOsd5dXuP9hSgIE4PvCtQAhpniNmg0eTMIN1fpd4EW5OJdi_lAar4Y1Mr1hl6fYVlZ7R9AE4QlcmiZKCd58QMon5DyYjtTqlptmiTWwrew_XqHDd09W0tnI42KTd8yJ7RGgOeKDdIrrzgOrAcCh7HQKbOtdsWpmD1F0tzJA-IJfLyshZ-OtfnQMe8hGJfIB8-lj7yJ-kYkX7mLfeHRzVf2pDzPBC42HjGUJLtlW2vi7r4HBqYWHTwg9ZCSJ0t2iI5q3yGErHjvHZfB28SW_2D9g==",
+      "sha256": "7de6be5583f0549df6e183c14f3c0029017e65786a1913b31df6c7eee67213a0",
+      "file": "data\\raw\\checks\\cat_window\\1c02ca79-dc28-469d-aef3-036b64e6f5bc_1.json",
+      "bytes": 23090
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300945365/h9-fKQUEUFTp9zQjZFNG74w6kKxjjLd8ID3pDkV4GCqi4pzlIVjg497pAEZhhvRmU364ICz-K2HeRz3J-coDCjabIaVPExkwrVKYNxFJ5ngFH40xhzzy2biKLZhR90bEjUpGMXdT9xLr_uKAFGFQyHEnFjfn7WqTUnOw7mR0nVQmtUEIE-KFZNyRZtMusZGD74rN6lJKMu-dW9-iLJvL6sCZQH4dTJMxM4WQdccK21XRVK2M16MJoiVPe0GigLUD0SZ9MAQaR5nDHDX1UXjazeCXkhz5S9eHwg7yUZXVaa4muuow7HrsEaZyf_ZUVsevtjtH_MeJdDx7cXzHe7TXGw==",
+      "sha256": "96444b7bc1ac43da32953650bcf3b99f5a9423db17c26c0b236bcc180f2df7d6",
+      "file": "data\\raw\\checks\\cat_window\\1cca5c91-6d84-4d77-b219-19f59b5531e3_0.json",
+      "bytes": 63007
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300945365/h9-fKQUEUFTp9zQjZFNG74w6kKxjjLd8ID3pDkV4GCqi4pzlIVjg497pAEZhhvRmU364ICz-K2HeRz3J-coDCjabIaVPExkwrVKYNxFJ5ngFH40xhzzy2biKLZhR90bEjUpGMXdT9xLr_uKAFGFQyHEnFjfn7WqTUnOw7mR0nVQmtUEIE-KFZNyRZtMusZGD74rN6lJKMu-dW9-iLJvL6sCZQH4dTJMxM4WQdccK21XRVK2M16MJoiVPe0GigLUD0SZ9MAQaR5nDHDX1UXjazeCXkhz5S9eHwg7yUZXVaa4muuow7HrsEaZyf_ZUVsevtjtH_MeJdDx7cXzHe7TXGw==",
+      "sha256": "96444b7bc1ac43da32953650bcf3b99f5a9423db17c26c0b236bcc180f2df7d6",
+      "file": "data\\raw\\checks\\cat_window\\1cca5c91-6d84-4d77-b219-19f59b5531e3_1.json",
+      "bytes": 63007
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300945365/h9-fKQUEUFTp9zQjZFNG74w6kKxjjLd8ID3pDkV4GCqi4pzlIVjg497pAEZhhvRmU364ICz-K2HeRz3J-coDCjabIaVPExkwrVKYNxFJ5ngFH40xhzzy2biKLZhR90bEjUpGMXdT9xLr_uKAFGFQyHEnFjfn7WqTUnOw7mR0nVQmtUEIE-KFZNyRZtMusZGD74rN6lJKMu-dW9-iLJvL6sCZQH4dTJMxM4WQdccK21XRVK2M16MJoiVPe0GigLUD0SZ9MAQaR5nDHDX1UXjazeCXkhz5S9eHwg7yUZXVaa4muuow7HrsEaZyf_ZUVsevtjtH_MeJdDx7cXzHe7TXGw==",
+      "sha256": "96444b7bc1ac43da32953650bcf3b99f5a9423db17c26c0b236bcc180f2df7d6",
+      "file": "data\\raw\\checks\\cat_window\\1cca5c91-6d84-4d77-b219-19f59b5531e3_2.json",
+      "bytes": 63007
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954303/W-CF5-YohSQQrrrTbcpD7jVv3T-DWp0BjxDWyVWi9r2qdL4dDcktv7cL5BPs9_D7p5pCsm7Fcm6xLv-il-A8VObh14FFiuzaLvx7vfm7a65QIfS9DsHws8ILsft6XClvI1gTfV4RL8lPq-pPlUfFvhH8_mfNRfJdNEjKTLvOO5DvgTFWq4Sm_eLCCBGM7z5m1d3pkrcQNHfe8S8vygiiZ31WNCv-HcGtndogHB38o5O5z3eZhSS04DMD2U0Rqq2bClEdkNwNDZgdwF9jHZpEJX6I6CjEpKxp00dFQU2BPUIyRrDQGLML6sjim8y6KdcpQT6sNXp876gg_fMBlHtKrQ==",
+      "sha256": "36527000bb5dbcee1b9da393a340c812d19182492b69accb51a5f462733c4bfc",
+      "file": "data\\raw\\checks\\cat_window\\1daf988f-ae0e-4d6e-9142-30492e576936.json",
+      "bytes": 25528
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950967/XnV-ZytAccWzouaMVB8AAI3b52T_JjJjstx1Z2pbwiYunvW-d1knp5KwxEB7NecabCXzcza6OfyXGMaPYsmbZDh0BbqyNYYU_VsJ4Bs7PxaIY5Jgc1jDZS8oE64Rw3QTd-_usKda_Nfoc5xWZ3y8DfluDTS2kU9sTMmoPoj5mj8yVMGJuNsqU_8DvU_PItEZ8SnWbd2rCtX8ejsxeUqE4JVGbuqYtElbbZf4SA8KG0sbSllnsLQqTyAaJJ14_x3OFzFYkQlJmnuTij-mXS7gubiJzho9fPAdBzcQ60SdQVcZc5u5G0Ymp3ssHdQC4ITbfflH2rcsDfJS8jLR4LETEg==",
+      "sha256": "8d0531acedf2d9d0574b9ba65efc31da58e4b595cadb921f40f78d2936981c6a",
+      "file": "data\\raw\\checks\\cat_window\\248c8809-d6d6-4971-bd23-186352885576.json",
+      "bytes": 19493
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950738/FXrsrZl1uLka_re6Yaf3MAzeYOgHN7yEm98GTrm6BRdlqnonSi0p2hBkUXP7qMoUc8RbAxYnzRVc61sI0q2JlKQ7PHA5bjvR0tjcnShYjQxrol4qmTEP4eRrbMzP3JGJPrJsYy-cNVzp8fXaS2HE1RlQifK2i9qBhn1SM1Fc5kDh5CLWP8EFkPWVkUPIe23WheX8XwngFMhtqAsqEauT79MFi8rZgbZwbYY6_x4M7npOqfKIfPpJtuernYIk2G43FVCgz-KYwJYG_cpT_2m5_tDKzi0p8WriUlMonDyP4uHrK8FT-1SsVB4gu6mB9AtMFMES9ZWWg8m_A9BgpyeMbA==",
+      "sha256": "7c827162e5a36a18756f99c645bd6b079638f1818bda5a7cce93502820ce34f1",
+      "file": "data\\raw\\checks\\cat_window\\28ced656-0a05-4d07-b4c6-7f9b621e543d.json",
+      "bytes": 12145
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948489/gCIyTDm-yNKT8n6CPKR8jZJGECmhh32gIlJnP_tMvQXsMD_19q_wMPT11VXJCJdmQH78txGCI7yG_UUPnN4Yj4hSmqzGFweu8ASutl_ZcIuxjSHS8yxitdBaRkmNb1r3I4n-VI3QK1YM9t2Got1dPGVvt7SHlVugnbKPqCzOYJEvM6pzED6bVwzLJAbiRPbfG8RFvJNxuJ6KmG89NeKa40le05oG35NivgBVR08MFejUcA02McoqHyzPZKtTf01pvtAiR4isiufloOeR4Oi_yNjbxu0mKM81aQrR-3VlNg-DrKDsRS69Djb0YwqqvRVicapnOX3BiBry6CqDPbJJnA==",
+      "sha256": "4000743765ab460356896d45123b8b2d4f12043568ed8c41d479daa2eb36e661",
+      "file": "data\\raw\\checks\\cat_window\\2b36a019-36a0-4951-b315-f17262ca2e6f.json",
+      "bytes": 22200
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950103/AdGSsJZr9tnDlDTI0P3iREHR8-N2-GO0KwUIqW_0Qv6Cu5r06dvHWON2y4oX9QRcY1L-WWOIEoTq_EUPRr7gsYPkfr0Mus6zbRgYPfOAr3BAZQ6eQskZ4qJhZR8u833vQo31n9snBC7Ecr_a2Y-gdQSKRu5iQ312-a36TmiQbnwIhKnWMr3EwLmEwF4ATAD0VlyvWyb7LXICoXrGkT0K6jDiqoZBx8WXfbVu9Qt4-B8aKscA0TO5oMeYb4y5M5hcq8MGw_DOrZAWCPYg7tKnbJv8R4_M061gRdbbV6s8TJH_v2KvPcQRNS67oDBiP-YxHyNPy3B6i7SeHk93Yz_C0Q==",
+      "sha256": "5dc4386fd10765a768b5fc0379bf024191bcbc801d9066dfd29a7083d60980c0",
+      "file": "data\\raw\\checks\\cat_window\\36b02f95-1277-4af6-9dc5-f5e1651a90c5.json",
+      "bytes": 27200
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952893/JUZC4rEV1o75jaljyCgpo1bKk1O7zaWlCjBjYjiPa9dB0vz7fWstE2kcyl37jo3nxlA8B9Yrk3-HkWgegj3u5EDvT6zJg9mVZyOp6ZRRJ_Oh1WDfAZqpjNoFAYkHFS8ngVeud295qmSptNeKTFNXEyVZxWTXT0b2FPAk1s4gISYbT2bM96MStsNLFqKhz-kKdLg161EwvZd31eT6khfCEi00ADJXZYxIRw17poWfb2dPgTwqZXLicUbdI89x_xxVkAi40Rbdrin3AHcGl-gqCAKpwybbJ6Or1-kskWK4rnFivGBPqRBE3wPsvvFqrxLPNGqKV58LrGnRPZAq32paEw==",
+      "sha256": "b2e41b470db5ad7dc951abc033d78aa62a4b4d5216c3f310e74a0e19a85b7e1e",
+      "file": "data\\raw\\checks\\cat_window\\37437178-93b2-441f-9bc7-918c167ec5a7.json",
+      "bytes": 19446
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954282/BQ0aiuo5B-tinbaJWTptFGlpD4ltuZfalBtHY0CVQyCrPfUmqxCq21N7Ngz-JkM07zr5z024FMDGheI9SwI_mp-rez1pdRU1JsjcTMPoidmLCgNCdnN5-cXWjV9jfoN16yLdB8dSah4JPhC6wknYfoqpZfEXfaRnGx4zfsZe2b6mvUfHVJbyUUvGnRZIEDZ5NlTq-0mPl6rIx1CmS3zNNAF6a4eBsRKJgafNM4Nj7BrbY-94WCsCotZgTdae7aaWWkgPO39LRGDYbPoA6aSa43T1ka-wC--y_7I7AMTRCzEnwiuhpX79rWmCu7-Vptt0u0VymfKU8tdQLU94nLq2SA==",
+      "sha256": "c4a27c984eb613fb030ad30e9f165935ea071f4ee702dc5672685ffab58caf41",
+      "file": "data\\raw\\checks\\cat_window\\3c97ff56-f1b1-412e-a5c2-fc06e6a17bcf.json",
+      "bytes": 22749
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951849/W9uhUY-RbVG8cOA5tyE0b2jPzvgxwdzj8Sr8Nt2lVvKJO7rurY8mIOTa9vqmn8wQkMl_rwfLMoOJ8Iplrunb5OKcQ0wlOvaFcl7B4UnsjD7c16ydL77_L3CzmFp5eWNC2bsTGEJejbyaEmrg_lGtdUkO1w1ELyQ23CT92UH_B8909jJyq5dv3U5EDf0SGUhIzaSPuEWeA-P4SOm2QHb2zuLK3hZJO9cr5kTHNR8mwHmu-RvqmSa98rEGMjNhhFkkcRgm3lPzaxNHLkkEKBU_YkQl6zJOW4-mjAwf6syNxZ4-QVWJiWwDAyCR8TnDsTxA1uec4MeakajRwataM25yhw==",
+      "sha256": "61b852a93ea3530da2411bb0f8535bff0d66f159b63664994d7ca1c911c825a9",
+      "file": "data\\raw\\checks\\cat_window\\3fc691b3-1458-48a8-95a8-011cc189b6b5.json",
+      "bytes": 14077
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950863/cAbbBsNmVq28ZGohYJ7Nf0UvvhevwZHPhp-79dubAfvavghRVpZdWcjCFdhi1VandpuWiKt_oeQYopJ2rJCNZDezccxC08o3zXdUcBPJwoCGWbTxo3_uQxw96NKrzn42KXAC0Nz_Vgw0UgPUsgNcyes4Vp97aUiJGJ0uY6kSEponesfip2r_XqQki_8fHz7pHNxW9K5Jeepm07dQYl5EG4K2fTFzP2s5c7QH-KNblAYA7VucCu1NCAfNp43HHcQUrQw6hUrWpZYRDpcAKHMzlwKybSp505V2nqHT9aKpqYZ0JsDvesGrZUVZOdA5UAU0tvay0A_f77FZXUSuGVx50A==",
+      "sha256": "4e645fa5fc2cb355cb68eafad9ca5b1af47da45c58746daa585515dec8a0a6ab",
+      "file": "data\\raw\\checks\\cat_window\\412733ec-5528-476a-9732-7eac6e760a64.json",
+      "bytes": 24881
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952177/tPwxXRg6tuQfWEYsH7J8GiFWQ37TWOhZc36fBu69LYu4mM456FfHd1exIlsOHNeBgyJT4fHGvJw8gk7zvycLguu9XLY0gNeH18nyFYTrYithZAhtNvBTgUvkevdnt-sm6iOfvtfL5OQpalBSKxFOb-DLMBfO74yydbZkA2FwsI3wUDT2awAISimVYBW5ZU2FskhTACAjCKkBfGxRS7IybVJO6tOyaiDLedsBBtjV81dy5S004cQaw_sucmXg8Jj6-EM-oq4tzqZhoHU12N4SGGgfbk7gx2-60f5oN-RjzvqIuJhze19ihCtnGFQsjak_wkYxAbdL6wap7bFgqRKoIQ==",
+      "sha256": "2811d90c24c8cc47a979556034dd1feab5aa3a8defb8c46db813de15e57f25d8",
+      "file": "data\\raw\\checks\\cat_window\\42b55e39-4419-4b7a-a302-423dc12f011f.json",
+      "bytes": 24431
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953183/GrqQllx1andyuL-adGCHHr_2ZO7IrzzaM1mtpJQyy653L9avTuaKLDEXRk5QlpkUO9JS8DcFSMD8rQKeNRxF0B6al7Lj99yrPHKN6OWoPQxdg8oiu-0FqRxZpeWKuvK4W49k4GmHOYs0iMQ0vmx6mePPImiOC6quVx42cRclVEb7xZVdHdoGtka3PgGaLSJE3nwB2ouSLizaRlSVkdE4CgcjafpR4nnjcpk3XSOhCwWwrKahedAa2qERJhVQkj0MLUyVQXPoXzso5F81A7dSy3kjqPKaRmv9ef66FOu5RDHqKAok08tNxI6UcDbFRwoPob6nC-N_FO_Fem2WVEupFQ==",
+      "sha256": "54c43c9c670da14196f91be039b2af0e0cc397eded195bae83c2adfca8f9b119",
+      "file": "data\\raw\\checks\\cat_window\\444b7239-4c40-4646-bb17-03b0f0aa945f.json",
+      "bytes": 16765
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300955168/CFIF7xP-OW3pgdAGXiEtOPzXvVy2dxpIKcqD3pTYvDmPRkezmb0AG8XsE03CaLBWJIyczop4xACFYlMdSOqBESJWu_S7bCw9SNBXa2nvwE8FQr3y2wswKa7c37utw8a28yW8qizA4A_3MOk1l2EXcDj6Q_CdahrGoUhw0quBGxmLgUvAJSrkp90M1kTTcGqh-OgA7IsyixagrnZn5VQMlR9z935NSX2hP2gPVP1aPYNDKkWkJ30SaCdR7IOHgbLSEXJ9Qnp10SuXkXp0agLDL7asXGpJy2iGjudspAPS3X2fS3dONjKZkBUp8Zah5W1G5VUd9yeJjCdAnQ5BSmuOCQ==",
+      "sha256": "df43b30bae29e4293f4d1a9a23cdf777e5d6bc3710ade3ad32912332c09347c4",
+      "file": "data\\raw\\checks\\cat_window\\4807255b-c6ab-4566-8fad-22c78ed2ef46.json",
+      "bytes": 19939
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300955469/ZzHQtYtrzMAAs9LQ4WRq4FR-MiZ92zppCRmTgR-c8qqXw1aj1qISFGIUngGttCf2IDOiFwtrQV3SZlWASalt8d6_ZFSLk8EaqlV4L4XA9wIxGSBi8ILwG89illydco6TS7XEFFogg2yKdhGEg2OdbbyOBtAXBvQ-HItcSoprgEJSSSINOR4KYw7jftVsr_UHyrUF3_w36PP22PScbpeZ-KzcYV5YHPvchMLd1Mr16v4sjCP3qtDdZjDghJPJFy10YDf8S0lDxA3jwGHIbV5MUyrkbd1fdk_XX1R27RBIXn43zpgG9svAkBHJRL5IlMym9oAwwCMW0bjJpJD7BrAITw==",
+      "sha256": "f2b2e7ea9fb201026c8c7165a704ae04421e2051c20dc865b404b8496a663ea3",
+      "file": "data\\raw\\checks\\cat_window\\5a5fad30-4a17-4885-be9c-c02090f9bca4.json",
+      "bytes": 18079
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953606/twRonErD4PN9d7N3b4ikSGeepUot-xl8j9jP0mw7-wHKGGIHt1gYn-1i3UG31Jv793Demg7JvEEcuw6twfFp2JAzuHke-81hwYAkdujjF9zmcRXQXTRzJici8y2TZej90jU_uY4oRarkuAC2UlTI05LsIj79E7zIu5DEwgt0Z6U21r5ZS9Zz9ecINJvPbvlCRKi7gW0P8XTvLliSNS-LVZ0hqu58jNwA78hidE321TxgwNjOUOs9OwG_S8vTMw_EILy4vHKb_Z55PnpiIrluxrlJYxQinSnu9FVFTrO_HMgdJUWwbNuTzRCW45hL9KdieROHnIo9ro-ozFAZF2RTFQ==",
+      "sha256": "d2e980bc64c4aeac2d52bfb3512ffc4ac88f7ec3b53733e8fb1ed4c522989188",
+      "file": "data\\raw\\checks\\cat_window\\5dd1de7f-6b17-40b5-89fd-fdac5b8345cf.json",
+      "bytes": 18249
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950095/R39MV096tc_q5sWQD2v8-icvbhUSkMP8yU_3_wEQfarOc6yxF4_vlTpvfrZpMo9tT4m3tCysVUh27v73y5tTyGYLRsYE0f4yJmESYADcgtDLP46pBg8kRUZUTK0182oRoIS1-tY0U3Bg2AiBNmlBAY0eVB6d9M8iX-4ucPvibPdyw_AtDTrpW2Rs5f-7i-S1TvYK25r4s0g9_hz-rFMYuk3wbU81TkAvve9M_jfCfFHilG0fG6_x_iJI1Oa7jxFkdwSyXp6CLk49BKStOeCf_8Qd8r_OnRFvc1OnLvvbGHKalLyJKFomD09wdDPmEOndCkbB5quGPVR28TRMk6Nu4A==",
+      "sha256": "ad06b0c77f2115173ad5e4fc41c108168d1f472a6b0cba6cd6f331693709d9b1",
+      "file": "data\\raw\\checks\\cat_window\\6154539f-a7bf-49a8-88d9-15a0b437691e.json",
+      "bytes": 15646
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949709/AtIWeVV09yKcIN0-hok_ggVc8sDAkhBUpZnAvFC4wQHMRsle9vDAgTVprdf7vo7RfrvZHzVsEw1H7hKV3yHWF82S8DwBqZhbmtJ4KzIixJxHe741W9KN4PLB9y3_oE8dlj2iQOJKcdbNHWh8jGmYolvpmv-6kKyv1spyUqv4iCH3EdZZhNAm8UVvjgqlG0FxmP1viIjgrtjJDyt0rVWb-P_TOcP_E6Uth3rnn0dJdVuFsEkXbMXr40EEr1MjwauDmV9AG2m9h6jNYDh8zQa1W2dXECwt7hEGp-7f5z-x0FqqbSNaP9Na97J1NTjvKrOHk4OWSDA5sLgmNV1w0OPEcQ==",
+      "sha256": "a45e7c9cf8f5d6bd0df17d0fcdd8b5aaf6edd866bd239670306f387a70921c1b",
+      "file": "data\\raw\\checks\\cat_window\\61d4bbc6-4d4c-4285-a8aa-231f0a414223.json",
+      "bytes": 22986
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300955192/ZI5Bg2G2FZugBMgItyGbEifzbC84Jq7ruuzPJCXieEnCQ1fQTsLj667Eq0AtLY0kaK1xMiyCHin9SdV5_LGTuQ6G2iGh_oXC5qYC-V9PXSze6vW2rtJDVLdQ9C6pyDX4SyreLH8TlxwXv2iAsrVAD1EIEC_7nvhPWieygt_qmriJxOjw4QpOx0cS7SyylOzilUmYRRgfQzjos8P_-ODZ_EFj7aAMwYPVGQBUAxg1xyt4pavTQyDHRh-sRAZk9BhatnvWlSiHWeWO2A6v29CXtbAo_mx5YD4pllAA-b7Rh8ovTCDen2TZP4E-FnOAfigmE-xEunyEiflkt9uOy9UrxQ==",
+      "sha256": "b95f555cb3fcb8ecf3ed0513c1e874c6fcff3d4f49923d6b8ede1bcf9a6a8c6a",
+      "file": "data\\raw\\checks\\cat_window\\653cfa09-427d-483e-8dfa-ffaa015e3e18.json",
+      "bytes": 10989
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953067/r3gFv__QL65tHBvZiV26GTYqllZFr4iJxNtDSV7tp8AtzY86Z0xurfhHb0vvLYScU9Dme0tQgv796M60727uKqBWOkoGVdf_d5hMzVDpzsCUuTZfr4WlDwafurcWpu0Y9L1NlQNmCQHka1u0mDeVWLiZ5Y5wKEQ5JRife3eltP73BhWgLfPu5cE-uh6Ud7v0yPsnAaO08seZyr1zsrLg6veEKd2Kc2nb_HvhDB3j6y9AuPXPg9F79sczxI7uabmtATOt6cLAHrNG9s07j05az5hzGiB9ZlhAChPwLr6qVKA5w364RTAS2thPp0uanKlSgTxS3u_qewddy-b40Kg22w==",
+      "sha256": "c4e4c659c51af418d089a63a66071a9503a90fa3d45902c8d1eb80d4041d33d2",
+      "file": "data\\raw\\checks\\cat_window\\6750c13f-aa06-44cc-9f12-3ecff4782e3d.json",
+      "bytes": 15847
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949902/JMg_7HRTLHr6FWofkGF5tGz3q0PFTlaVZesPfXSoOqAxJ3_Kgclp8NzWUNx5pYRYWSyEWpEfgUMeW8BO7SSn5nfCQcq4_ErHHr5Q7E3778Nl97ZVnnZ2VTkMzC45BdN6SKPD9hEuGKOtnuPJzdLZW6J8lV_CpPynw6b-Fa0JD7bS6Ur8M8nsi1YynlZPOZr_pDc4noCOgCnbDLOK6ivmGc9LdagmWAgbtbseP_IiT5UnpzNCeAF279EqjYjqi7cyaQCgLFgKPM0F30O7DrR1AP_sNGumhLUtg7mdv7GBz3Yr747g3ajasvcpcNR0ryqdgRwmVIMZHpbgXAlSbH_zAg==",
+      "sha256": "b94c36ea116957384f75b552f781327d15a7cb59fc8d85e69c34563eeb62d8d1",
+      "file": "data\\raw\\checks\\cat_window\\68d7cdfe-9f1a-4892-91f2-e2630cf9a89b.json",
+      "bytes": 16092
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954856/ov1TaUXt_Pghmk9XsByzFZRM2Vt95GPbdcPU1EFqUmyzJRtBZhwWnDBsdGtoIJiI_5-w5Igz9Mu2hhqIsc3r-s9EQKOLtxxmw4HK_XWzdGSc2PjGzQzkqRJHwTRmgv75l44Xg6WPVHt7Lh_Ufpj3tZtXWV3RvBPbrfcyFaV2Vm8gstiu_xZe3DQcAgZIPctwPxnrbIm0Ogw4JCI9Mj3NNRL4vi7lLvSHtKCxWNXXY44DmGK-pbF53k2PRJ3Pz8XfgOUstdGEJLENhSH3r_-88GTemiCQ6Ani4jZIUGqMdsK0IV1zwZ1GZ6QKyTzba4rgjVHNO5moSTQfna7LUuPczw==",
+      "sha256": "e8ff9cb56d97da2544504514c31573ac1d0328a27e12e3483fff0a385a9fbfaa",
+      "file": "data\\raw\\checks\\cat_window\\6b3d2419-93bd-4370-b4a9-9976b7490634.json",
+      "bytes": 20678
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949935/WmWrKcQaVh1crBl1Zx4s1NU0xDlj5dpO9csqUaZ-5JrNdn4QqwSmQb3HkeEjc4nbikOWyOwNOMmqkpYnO60GckpV5XuJs4L2QHhvJovj-VwrvaGkTz6pXYJF2H5rMwStIcErVe6qMcv6CUe_UlELvd0RF5m3GQr3vFJDDu7z6_IsXPGfnk8hRlRQyciY1czl-4rtdwIlZ3O43PByg4Nux9a9tIxpqRAynVpnumuXXvjfSyWNbANcs8RWVZV3q25-B7HCOf69TwJTXm35JrrVA2Ip9EVtLSBVv1nV37ukU_OH9sxk3HvhvgsESI7oVcEwDcufazey6CyP9BV56HS-Kg==",
+      "sha256": "22cf3d9e16cba463fbe8a896d3c1370b14b7bee1bac2d04cf275284008fee627",
+      "file": "data\\raw\\checks\\cat_window\\6ce43042-5703-4749-a6c7-66886ee18314_0.json",
+      "bytes": 39761
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949935/WmWrKcQaVh1crBl1Zx4s1NU0xDlj5dpO9csqUaZ-5JrNdn4QqwSmQb3HkeEjc4nbikOWyOwNOMmqkpYnO60GckpV5XuJs4L2QHhvJovj-VwrvaGkTz6pXYJF2H5rMwStIcErVe6qMcv6CUe_UlELvd0RF5m3GQr3vFJDDu7z6_IsXPGfnk8hRlRQyciY1czl-4rtdwIlZ3O43PByg4Nux9a9tIxpqRAynVpnumuXXvjfSyWNbANcs8RWVZV3q25-B7HCOf69TwJTXm35JrrVA2Ip9EVtLSBVv1nV37ukU_OH9sxk3HvhvgsESI7oVcEwDcufazey6CyP9BV56HS-Kg==",
+      "sha256": "22cf3d9e16cba463fbe8a896d3c1370b14b7bee1bac2d04cf275284008fee627",
+      "file": "data\\raw\\checks\\cat_window\\6ce43042-5703-4749-a6c7-66886ee18314_1.json",
+      "bytes": 39761
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949935/WmWrKcQaVh1crBl1Zx4s1NU0xDlj5dpO9csqUaZ-5JrNdn4QqwSmQb3HkeEjc4nbikOWyOwNOMmqkpYnO60GckpV5XuJs4L2QHhvJovj-VwrvaGkTz6pXYJF2H5rMwStIcErVe6qMcv6CUe_UlELvd0RF5m3GQr3vFJDDu7z6_IsXPGfnk8hRlRQyciY1czl-4rtdwIlZ3O43PByg4Nux9a9tIxpqRAynVpnumuXXvjfSyWNbANcs8RWVZV3q25-B7HCOf69TwJTXm35JrrVA2Ip9EVtLSBVv1nV37ukU_OH9sxk3HvhvgsESI7oVcEwDcufazey6CyP9BV56HS-Kg==",
+      "sha256": "22cf3d9e16cba463fbe8a896d3c1370b14b7bee1bac2d04cf275284008fee627",
+      "file": "data\\raw\\checks\\cat_window\\6ce43042-5703-4749-a6c7-66886ee18314_2.json",
+      "bytes": 39761
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950531/O1ZaLOvAmA5pDFmdjxrBSKqlBgzbXyTwZj9hvaGO4gpd4z6UW__wynmI4pHywzyTbRR7JdPj88XuiVuDx6DrJL1yxgEeluqp9RBFE3HgsfiOl5uJGCYsfUUtl090J-jaIOEueIvLJTi1y_BYC1CiOvAkLpLcudW359I-JqxheKzr6j1dJ11vcTa6rXOAgebZF0Ppzhxxf-2b8UAoxcmlo6eCdYCF3dg8pKrXIOxGEXQiBbGzLpCCqWskCNZ67nbJ6aJ2rktuwn1rSNg672SJVcsLwGdaKH12DIKb7HkfXplKBJF1n2NUtAg6J8j9TOmzrV7z_d2aKx_ZAGZIFMcvxA==",
+      "sha256": "7e78c07d2357dc9a89a67f8b99591d7ad806dd7488fff523a64299bcb5f42857",
+      "file": "data\\raw\\checks\\cat_window\\7a2c8406-18f7-4ff4-b2ab-8abfbd8b8f1f.json",
+      "bytes": 26515
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949840/A_hR-F2is419QvTIbsMvtL17zEYYEnEmBClzTS6zaY2lL0sdX5GxyT6IvofJc2INLRQSOKc4Y7LUpX2tsfegUmNZpnTQdEQlJ8LoGVif7bjQLnTAaBDQcRK_-do9Kbkvgcwv46bNE74CMcUqqu8XYJEcB_dad0YxdvkOHv9cpJRcKaX69KlNMmSqGq5YIaoVyY3dfLUWb2ofpey6EDNOQQHTGpkonidgQa26G8nR-r6uyY0vK5BtsOOwl0ho3tQ0dnzQ-PbMlv9wnrS79RUZQ8Mawq10TPl_z38RvBYniB7F02ZRc4z1jQFkW9YJX8lthvjgfDbR5ElUPIuvmwao9A==",
+      "sha256": "7115a575491daf078699926ff3f7522e07fa6d4b0e99cfa4fbe15be8daa3a2a0",
+      "file": "data\\raw\\checks\\cat_window\\7b88d328-f1e9-4712-99e3-106f3fdd6b2c.json",
+      "bytes": 16571
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952667/cpOQCQ36Ohe0sfNTW9TPKX1ioNKYW8O7IiiHzX4ywcXi8ucyD_545vASkPLashftwEQFwtloNyu_mDHwRYQ0mOhULr9MyqB8f7ZtuWVEpmeAjbGv3tdUvMBSbvIssLnFiF7sZOiiWtgiOOYiYhgH2MyzSoU3Le7SkVppRzt_ObcHy5uHsBj9cwG8IOXi-Hl2GOorrKoCDyuT2jcu53HodtaoBPlV-zKnYWQEaXIAJgTzRsfcm5bv2hUDTnXh5rFGkQckf0qsBmYljcwx8eW_FvvA9Ml4_rmBD5Byye0C8iT_XTd-i9by_Sh6awHcHG-qYolQIKyricspHuhanDzpsw==",
+      "sha256": "bba847e9415f82456734e0d72c1f1195bbf95e5a7db42aaaebb1742c723c2d87",
+      "file": "data\\raw\\checks\\cat_window\\7c27c8bc-c581-4d46-9ead-020b6d85d380.json",
+      "bytes": 30872
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300948856/aZCn5jVXZxeel7yCRs_fwSP7dUXm1SYKWfaFhU5OUTJFGPCdVMoRcsbcQsfJG8adJhNwXeytW3wa-lMPc2cT1qowLjzM-J2CnbDxGM_0JjEqX0bTv94sU-_4vQ5wvxozpdo2koHt6rC9WZDnz4f2C5FNtX2zkDMRe2xFHOMTmuolEPh61rB5waQ7S3uZlzlpkCl7VaiIMenlOS68pzrAWHLzEBpx5K5eElSNB4EX9fuNVLKdw0BMVkWyHFw7xFT1hD-h-ueixz2yKEKLehLf_PWOdRJH4tsW9bEOBl66x-1gNiC2zOvNoqGjxZ6NWM2Pw7ISWxEjPS_ejhcnqcl6oA==",
+      "sha256": "a58b7ceb8bbffb62e2b11c606be534f2454fbede6a093364ad8f82358a9c9534",
+      "file": "data\\raw\\checks\\cat_window\\8822c4d5-f7da-4f1d-bd4e-8ebb3c4c2d5e.json",
+      "bytes": 27525
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300955738/bLd4px5Irpl4Gm9FVob6y7nl9h7IJ2kY_U9MRIanfUtu40N8TfOKH9cy5rAv9UZe7NrzHQSomUO2qmNntT0IAsba831hYe3k1qOHBBEmOuQBzX2pcpujjZnC-_pGRon0OpWdzt8EgqZpb--tDn1XLpTS4L1KIed-W7DQ1t7gYQm9DEQ9_9t1T8pzUAY-JwMZG3OAxmSOgASLhAgMo_VLTpV_kIyWOR2QFxnk0foKrPgdN1-AQ_cgFxZKPRTWsRaB0X96Dw97TQORHKVTK7c10gR3oFzvP6IvVG8uqt0TMTLhkuKlJ_3-WsAy_lu0cm2xC84S0maGojWSXwayUdYBXQ==",
+      "sha256": "affd9e81f1d07582359e3541c77dfed4334cb1efb2b462df2dbb64e438a3ed14",
+      "file": "data\\raw\\checks\\cat_window\\8db886ef-fd4b-4db2-911f-434d8124b11c.json",
+      "bytes": 23003
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952966/d2zpA2-AYfZQGDH0s4WBB23PBoXpMjvGeDO_YZ4PEx-uLjyXCw9OLuVK6alP7hSu_I4WYpg89VpjF6D0ovh7EuNoRsuq_706JVqj37BpXYiy-JnzRKuma-NsDMpE1bS5Qc24CZDNpsYfuYDWcpbewKL4e0RPV0mJ5A6u7L7Sg9AADlUFHeVmFQ3dqXKn6ALI7m307424YjtYCCotGGrupZm93AWcoa84flZD9pTgYLCN-A-hQTysv23D3zW_9lCnCfIeIj4JfNSBvDWdY6_pQmy0HxURhDuhd7IFFWfoIuBBEH5TAIA99sN4A-ojCOOl0LN0cudndTR7fTyTRXhSog==",
+      "sha256": "9c2c90d9b0faec2ecee3637c32431ca79095b010b5bfbb03e6e88c11c6cd6adc",
+      "file": "data\\raw\\checks\\cat_window\\9323a9dc-d8e6-4090-9271-0cb1c996ed7e.json",
+      "bytes": 13277
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950385/Rqt7IRGcXSlCbd_rbL7zYiYwJXFFH_2U_SD8KEJoHzH0fOrU8y1JZ4fhc0cQv5U4QxSt7sWVDv_5HflcnDsRtb9cy_JUDiB-uleY2k0EiTrZqonmFznGbfPNYNwHBcIgl2GDzfHNPMQaXSb0gjYSUWQd5kHhtKswDoHiIi5OqsUyTHfgQYmXEoOsnSfas8UORCHUuPCMsSVB3RfeapNBtKinPUYF00Ktf1cWsUyktxZGNx1BAt69I_AL7ypec7S6HZuRs59J2a2BeGJsHUjYrbC4r0JBEs0u-y2wmP7V6AMwoWx3fYkKLUsTcunjdG2jRaHY9445U7O71r1BnWPv2w==",
+      "sha256": "c2db4f2341e22fb93e7f0ca1691a414adcf5f774d3ba4c826613b2df85ef725f",
+      "file": "data\\raw\\checks\\cat_window\\935fe0e8-2bf7-491b-9b71-5cd6c09e9743.json",
+      "bytes": 21836
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949765/gI-b8_653KsWX8VLy5HEkqefiqhR5HPQGMnV88JtbpQHZrj62TqRh6Guc-talNMrzKPOy516RsRf5n_GDejX9kYtOabm-TtI8Asn2v-UJ3yCG5DNoQEQuJkCP0N52Dv5dWXJACZTBGSt0bdIPaZUKP08a9qv6JVFdaHX3xeUyILXWh-1Cxr95doUuFlgfawxqFe64Nq92CUT5LELegZx0iyZRQqPODbdhewAP23EkI0V5yRwpwJ0LbYnjBKzRueR80YIqQo23SJ1Vul-MT7H29kNCbcEuC0QeGPDm6I6CgRsjNhGq6tpeZWb5VUzEp2l38MUwuyR3ZqGEXW9EG3Row==",
+      "sha256": "faa19726957396e6a0afcbc2a44127258c8fef1f9e0b4095b82f4661e85f994f",
+      "file": "data\\raw\\checks\\cat_window\\96a59ba0-8a39-4c35-bc9f-76c3f153b85d.json",
+      "bytes": 23311
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300945103/sx_n-BI2Q8VDZdfg2R93q_SJ2OpQkGpLZxKopS8ZuPQanduePPGSZptrh-SDLGg_njMSfMpXU2PRGcUEZ9AblkEeREJrcPwVEn5M6XwmJMHKVPn55KIJc8f8D5Zq_nZBf8XQZfzgSlhfn9hFd3MF5GFvBBHueZ00iVWhd_IsmQrO3KH6M4tvgMIBh2T2ppyjkBC0pKhNF1THawt_c_PY4FWbljEcBxf6ouYdk1Hy_Vp0pf2tCJWtVxkT6tSC2pY3MKdkYwYeh3r5Rg0sHI_4JACGJwilztN_0OBq5loZW4Yqy2WTO4NkoNTIeWUA5quRlruvJxvf4VFTIvIqxQ5hNQ==",
+      "sha256": "a44f23e68470e311f9c9b134a5b66810e2e8ede0bdff45a27cd0e4a9865aced3",
+      "file": "data\\raw\\checks\\cat_window\\9981bb04-8bff-4980-8d02-2347ce5dcd11.json",
+      "bytes": 16901
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952309/dpj2k8KoacmDYT7rFkUUhAFpes7uHl0vy_mVxuOdn_RaC0IAy62YjKqQnyWn4YbRGB7DjQMk0XM7WwSA63iulua7Rbn5zb2MXQhgF23TH2U5oNt5MInHNEibmEYCAae42MOn4qsZe_JZsgt77c-34Vv9G6c-x8GBN5Lm5qvcVekNC1XoTOc7xGWekD3HJyqlUHmrZModrB0YcZn1IuuHqtQ0Xbf4aU0ZYIFhhd8LTEBuTSSWL855GvXynib1PCMHj1Egz8Z35i3GgaQTmz-QWBL6OtVlY-Wl1LqWVnWMCtzkO41AZBMPs2okw68fySonBUIuAp7ZjTNHdjyLaawBpA==",
+      "sha256": "2fb3c365704f6bd8fc5752983d1d33cba62899153919b36461686276dc3eec26",
+      "file": "data\\raw\\checks\\cat_window\\9a8d07bc-4530-49a7-827a-5b73f1626f80.json",
+      "bytes": 24005
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951403/P9jiuF7ui-iZfp9xJ29KRQmq1AyvDXdYljYvxeDyTS6LnQMVeNQIZMny1781udYHsGloXFFP4OVya_B0_WqAxyABaiCTd7dVwm37UAs3_BXUuskLkEict8Gc3ngv_94YX7QXBpN65qsHo5AzeSVfD6svacs5aMZeQeGtioAJAAiSgz_2i8h4uNCWaRww62pxz4EddJR_7PRQXcUG8-KTd6wuYu8GYQ3WmViq3hylHH1ILFcGLjn4ctybpV131jsSKnwbeEyk1HZWHLO7NJkQLLg1WcwzWCTtLK0umfZ8AKwUTQNeeTMuEW1R9LPwxPHuvkUeVw8V80fQiQZom9hj8A==",
+      "sha256": "03ae3bb24e59465b4f7f2cea1116502d3e1f38a7a336cb971038b9f34632efb6",
+      "file": "data\\raw\\checks\\cat_window\\9f10cd7b-0905-4a0d-8c51-2b9b68eb3ae9.json",
+      "bytes": 16917
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300949601/ounFjotFeH_K3gewr-YuhMb3I8wU_AQrAxyonUJshOveQvphc1H2IqprKaSBViTIsEWhH63b6x3Jdriue7T73KhwA69W7WLo1iU4_XqPODnEvOnztCvzYpKdnTL3zlDIentjVvCL_9uyZafrYa8IWWlioaR0-vX3Yxm70W4R_eL4l152RkGD3P_JoTYJhrbsOekW2JIxgAudH-rUIH9PCE8yM8mpGX7QbI54c8GtJb9U5IOdhfM-GtjvG88phSN_d9I8xRW-pQoi4Qx4bKeLb7fOMBXea5Z0cq3MbqEbn74NX2KdPbJazLgy6ygshGXuWXRteq_oxknE4F2bNljH9w==",
+      "sha256": "be58650cef405c10dad64488b3eb735b9b6a54d794ce779f4203b6a5d4f8f383",
+      "file": "data\\raw\\checks\\cat_window\\9f5ae311-eeaf-462e-aa08-b83b4047449b.json",
+      "bytes": 19857
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951724/UhE0jo2PfhAZhUG9O9QZV8KEyzJXzDanZGb00Xhw56Tle5oP-MXBTsm91A8LXKdXzXTOK0wtNxu_gjMVoZHhiyfnoITWpoCWEb10VPggns2lvyW6EWCXxtBVBKGm7gywvHOMzOafdjZAc7jv5KzjmtMaSvzR9cBzHtbPX-rKPQTzvTI1sh04DX4Lq6-IF1AeX1X_xla4L-XK6vzc0cYiQ_XhDnoz18-knsws2d79uf1_VIEiFPZyZvXP3zy8s8VvT7AeMx8YeSah_os3Ptde2442Y1BjM0Z8LebIsWRiJ5mXALnLJOp8YqN_nuxDzohb2o59jHfh9n9cLW1Je67vDw==",
+      "sha256": "85c06db8d99ddb1a9929807a7d88efe0fd52035921ffefc356a4cf3dc595d8ac",
+      "file": "data\\raw\\checks\\cat_window\\abe5e7aa-9625-4695-82d3-3cda1b9482fd.json",
+      "bytes": 20578
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954277/SeZlzMkDp8O8xLwCFKVLdjqM3Utz2o3rUnxkOB1ceRm7XzmxKh2BP56cKQMt93g_N8c5C_dCcSeWugiyUQlwP1z2hY7Z0nDqMx9d8lNcQc_vTkXUMh4372mz1YgjTzwqIcBmnOVtZ9YLqwXDF5QsxZK4gLM5j2lvoTGcCKA133q8x0vqNtt9mTaIScX3XloV-0pLfeA_rRHamS5namS0tAnk-lqSsgRFfP1CTG-hl_NywY2Sy1g8Di0kulk3CrHigjVSTC98jj0YAXza9W0qfVkb764Em0fKwds3wGId1P1uvOk5S_qxjeNKFCnUP7evYoXfkQ-vy27kJ69OXcNPGw==",
+      "sha256": "3d780bc19a539990669667d232dbedad8ab5af09d405ab2b6a6cb012b2da96f5",
+      "file": "data\\raw\\checks\\cat_window\\b3762305-9a1f-49f2-a2ea-d71cc6f95e80.json",
+      "bytes": 14190
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300952859/d5yZmPBAQiqiGzs_V4o9ostYKgnLICpFXRNeaYqOwhNZcgJIcpOdpgaGAiQzF-N808uWzx8TCrYSmDRlcZn6wUqv6l58-knEAuvl44Elhnu7iPELtHW3OJYCVTObcCSROJoYtyUA5STh2e_9fkvIWk216EfHDsX2mHYwz_9WW20uhzqLSIzsHiNPYl2-up63UOy9jiKMD8hsSdHNtNhGus1CcdF3xinRgEJFc4O6fj5mjttmx76QDUF8Nd2kzmg-kZs7H2aH9NWPpT-o-E4rAUZ__9JHShCc25SpYcV5Nkf27opDyn4nlrqtgWG--cliQMgECpGWijS55048RXKwbA==",
+      "sha256": "3f75b135f73a717968ea6f67504d96f741728294ee271afa673e69a3145c5692",
+      "file": "data\\raw\\checks\\cat_window\\c32596a2-53c5-479c-8884-1cf4933eb08a.json",
+      "bytes": 15935
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954268/WuiLY54KlcC2MA8f_LGSYUgdGLLxX03J8o6mCIMuNKX5_LuCvE00jnNXai0ds4rytv8LYHNIQtnLz1g4dzNAws5LTchmqEDRZzwGtdxvSMqgJCphpa2JaLLB7OtZ2XcKrR0nIcmxenm9b2bZBT8gWw8gIIfb5tV51JMNFxksHXHKKf13mDJPYMkoB0FTEWgcL1_jO63liu6juAwTkhhE9uHJUUtzzyNoNBx0qCoGuWFZk7WAzmzg68xM8uzMI0R28uoEX5EJyFF3kmDS709Z1Wz5zBjMES0Sl0sp_4Roynn-1AiGW3D37skyJtIjUWj79eIMGHiUgEjebZwv_QAI2A==",
+      "sha256": "0733dad3434a0a2cbe63c2e79e90e1fc0947b707dd0597bde5adf5581f8dc194",
+      "file": "data\\raw\\checks\\cat_window\\d0a2b1b3-67a3-4623-b3e1-25a63b1942e0.json",
+      "bytes": 19235
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951769/rQcggNTd01Qqg-FrZ4oz84JeT2z6sB9QqfnQ6mdLxwFycoedfiVIQUKIoqthuTCpSaufiOoPPaAXUNdQ5QAnqq2SF-HSabyU271iWLYlDKAc66JpMujJnol4sL7j-VaBJ3gZzatWBPo38cC18XJG9pLor8NVfnFPCm_HX3JpOUy4uuiWND6S4ebBfLEFSMWTVM-cy3Gpc46LCiQ8UEBK_Fz-U3Nuok2iZGlD3WiE9y4drRfqg7gJXd6_Vz5cTTHHoJ7PSNnicc45oVefh7jt_89bxkb6u08HgIxqzS_0LIcBuI1kVQzzAdaP23VBmJ3pxU7uk6n6wijw6ErE3fUaWw==",
+      "sha256": "000eb306a138900a7d10e26279e003610539a7c3cd32f5add09be533b46d45d4",
+      "file": "data\\raw\\checks\\cat_window\\d2c38dcb-f757-43a3-87dc-fa3bc12fce91.json",
+      "bytes": 21424
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300950842/f2SBu1zRvDXhJg2RR6sGu9RKQlKq71E2DyBFn5FJ9rJxb9nli_bgMh5zZhEEiETj2p7_wof_9gATQvPTAEG-USVMz9oUlMXekywmiii_JugQF6G57Vd4jQ5qMtJpReszJVx1ZMRsaCSpjDOvvvO4eSPAk8iLdkz-y4YbBgi768oH6I793qS-6plUOaYy2TwKsMKrFRcDn2RRa-bZGH1yEniUXhhqYTka7K2mXWmoFWQ3YOhVaW987PHsLMEhvuhV0eoWK1fm53JNHgN-VsqqW933rxvTJOPyTQphJUy_6HTwduh3HAr_qOd4XsaCLKzjQzx_4DWVZ7VpGR2HHzlc5w==",
+      "sha256": "4a7371bcd87416f229507610ab0208b79ac01fa5ad02c838330ff1513e8c8f53",
+      "file": "data\\raw\\checks\\cat_window\\d7d70b3c-67b7-4f00-abf4-e121ffa5faf0.json",
+      "bytes": 25609
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953064/dGQigIvVT4sf31qvXNZ8opV6ltxevctluPJlS3Gr_mPlgP8w7QLfxlI_l0DlwFhcvLXbQjOKeoYfuiUB2wBN76liB3fI_4_aQA3qWg1hI8c_al5x_P_vVfeFTsx5GhJff8hwLvg9aldyDybePEnZHLXY5brMOb-FNlzVqMFRVaFviGmOmjA3CLEwpNiPIYTIlp5lepkadu4GFFLxNfQkJ--K5iXt19AeiOmb0ZrAewl9XwXXi37t55YAxaxYy2Sc2cdKUPndTi0hx5cwfOfQgy_CvSJRt4aaC1-NH33INYYazBkiMWx_lG0L9oYyQv4cec43Xh_IYkZyogBc0wLLSw==",
+      "sha256": "d39ab4a9293b351fe0d95727663b7233705e837f2a3124ff298b644f9d216205",
+      "file": "data\\raw\\checks\\cat_window\\db4b6b98-1b0e-46ea-8089-37133a38b98b.json",
+      "bytes": 24591
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300940006/e_Xy6oOZcGUeNIB-n6PBLjvDUfpwCJJKZGrosy9Fq1KRSwfWUn-f75ftgUSHZDhkmWj7JLca0zwcunrQ97UIhMEo2g7aMrxraMiMvAUBubK3CbDNsCjTqwru2hntb6B-fIwcVuE7JDHbBIAz6RyRMfrR3yJH3X1Q5hzOnVWPEZMPYJQqonHpk0gpUpy9EJDFvC9413afIqKUb4K4yVO8e41SKL7SoPgnlHRzjCBHlKQLiAwOOn5khhX_nK2biqxxc-QSAztNZaErU3NJ0C1QIXdgP9-FiEzgaW0AvbZ_AFKRH6EseAVhw416Tp-kV7_zp5nOo3vypgGADSD66-suCg==",
+      "sha256": "26bbc4b2f71703763b636507051669a4a50a15235b47f8522763dcae4644355f",
+      "file": "data\\raw\\checks\\cat_window\\dd689eda-711e-482b-bf28-1a1c38b21155.json",
+      "bytes": 27740
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300951459/aa949X5ekqHEhrOrwy1deSM4lBlb1vyTHHMVw3MAYTNWjNwO0E88TveNjx12DRubWIFovq62DHo3vQJfHtNy4u5_FKzAh4yPf062Ig-_Om55cgMc9hm1kX84GKF3ZPVVkRKuK8l4d2mBwT09MvBc0iGDj_EG0pwAxvS55Aai0kUPVQsj228GHezHeZh486BjYqf7f0ZN3A3fOdjYVPmptYCKNbOrQgi6wo7vUN3h03cTSYkB3e93SgOnRNiTDLLyYfF2dq0MsZGRpOD_Ps-rHtdV1CJWDrZqX6anDYwazYroG8VwnuBPHFxiUHKYphcBd-OPVuFOBAmF-Q5sGQsMpw==",
+      "sha256": "91bcd3dca79954264b4264ff6c99a526cb53666e13829fd95ae91db4a0c406a0",
+      "file": "data\\raw\\checks\\cat_window\\df967c62-6931-446b-8464-53c43450eed6.json",
+      "bytes": 31897
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300937644/UZ2fEC5e2VeYJkzwAyddKbGlPntSFGCOyog1pKYODTw6A7jtHEUmY5uHafOc2g8-bgjijO9vSC1_jJM_WBiWcMqqomQrzDjrhP942g3TGOHeG0HRs1Whg_RrgNRe9wxvx91rkABBfa7fHl5IjorrRrsHsg36OooZyl8pdLSIEjDeebVskGnBt9wRFpoJN2XI4fGFRLTrqO3wLvS8VAz_42o7Q8i0_m0J3Q3typt-Rz50ZJxNbUjMhF_HAiLxIfrWz7-rKge1eDdzq8CvpVoIhTxlOOBsO-b0HgWqVGEQK4ynlfSHzjov1ikOdnIPdWwPvT-oQGSm2lIqfbemu4UzNA==",
+      "sha256": "0ce8e0e67de314d4f5d1eb77df8b40fb27006e040554fbb07238f0932254f927",
+      "file": "data\\raw\\checks\\cat_window\\e7d2a1a5-fd37-40b1-bd36-fbb7756cbfae.json",
+      "bytes": 25328
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954669/YC97bqhqC0_S_xe-3vHQvHRxYETexevSOdvkSVnfRijxiHRWWYdsNg28kKw-wmfaPT1h6HN2UzAyBppM2QIHr1B3H7sONuMSLdwWArxBB43xmhSVCRAp_nahvfHsnhzSP0R7X79mymZ3omBJF27YYyNo300lwVUhuB0T_Zr1YOiZpEwn7VC8I2MeW2RWt804akteyUsznwAZHZNn_FeQ4I-Dzs4syk-L-DIlQDktOgtasZziDwwu_Y6wDln1R62spn03jtorXM47RQv8pW__8FqG7l0MBW_JDBeJDH_sL8wUeR3BSK5IPc3zODIs91-wEt_07B3Dflz8OIQqW-SwVA==",
+      "sha256": "865dc30c35f159e270427f9968582f82e0b9160343c4865008c734767db850c7",
+      "file": "data\\raw\\checks\\cat_window\\e8620849-3f50-42af-a284-02f8ad3c728e.json",
+      "bytes": 17519
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300953398/qwRQAFajGg-07eRCbGXvlDC8HhznwwlgKCwvawgVuqN-749P2TFE0GErWhBm9IdHmWCZR09HnINrzqFeGXL7UzcQehIkfZBDIZiKUtZfq_cJASPn6gvn_NFvJjYWcw1ucCZodgCliD8wpldQ0USJBaIJ63UqHjlTC3PVhHiZA8jte6vxmm4sMU450DARZNeF2zcSG0udtRAM9hwlvaqqY2CA2lFAZWlrWXjsOEYtOcZ0RQmu0br0rnM6TkH5CaLL5v6c_g6nrs8C9LR3ibQSSWelbSjwj1WptsT6ggbUkz3fgBHm6FuWKCPrlxpwbp-drC6_eLK-cHH16P7hih5cSg==",
+      "sha256": "5fd54d8d0d85862d78bc966739919c96a10084ef89cf97b047cd5d4f20550f4a",
+      "file": "data\\raw\\checks\\cat_window\\f7892890-a80f-409d-887d-ce9f76c08f62.json",
+      "bytes": 12221
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954100/MPZkoGNr9wt2Rw3SkKQMzm-g6mp3D-uacGAn4GfMovAXFgAtej6Hk5Uxe3RlQTMECVKgp9iOLZpLsljufsvxYTYvo6D7xYmvRGDotbFtwV_pHgpAPmnCIPf3hKhON2C4dSCnp9yb4iguJzZeAGOh3rLuuuM2chojW63rSyIYGofLFx9EzTIf14KZMK4ChQEb9LPfN2Lvzc5kyCdImJhoeQlP9aQ7JPhEIqxy7YNmzO6ReP9PREG6W0DtiXJXo__mBGR4OF5wiyo0H7hKr_VGrhrTpZ0iL_LG7Ikhyic765TxwX22nYzHQT511wZwT-UqSJYqhYVFCtqktefzarfmvA==",
+      "sha256": "32950b1e1ed655e9c6ea70ae33425d2742e25598f81199e058238ec5899138e6",
+      "file": "data\\raw\\checks\\cat_window\\fa97e5ae-5551-4ac3-97c5-db666bf37692_0.json",
+      "bytes": 17536
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954100/MPZkoGNr9wt2Rw3SkKQMzm-g6mp3D-uacGAn4GfMovAXFgAtej6Hk5Uxe3RlQTMECVKgp9iOLZpLsljufsvxYTYvo6D7xYmvRGDotbFtwV_pHgpAPmnCIPf3hKhON2C4dSCnp9yb4iguJzZeAGOh3rLuuuM2chojW63rSyIYGofLFx9EzTIf14KZMK4ChQEb9LPfN2Lvzc5kyCdImJhoeQlP9aQ7JPhEIqxy7YNmzO6ReP9PREG6W0DtiXJXo__mBGR4OF5wiyo0H7hKr_VGrhrTpZ0iL_LG7Ikhyic765TxwX22nYzHQT511wZwT-UqSJYqhYVFCtqktefzarfmvA==",
+      "sha256": "32950b1e1ed655e9c6ea70ae33425d2742e25598f81199e058238ec5899138e6",
+      "file": "data\\raw\\checks\\cat_window\\fa97e5ae-5551-4ac3-97c5-db666bf37692_1.json",
+      "bytes": 17536
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954100/MPZkoGNr9wt2Rw3SkKQMzm-g6mp3D-uacGAn4GfMovAXFgAtej6Hk5Uxe3RlQTMECVKgp9iOLZpLsljufsvxYTYvo6D7xYmvRGDotbFtwV_pHgpAPmnCIPf3hKhON2C4dSCnp9yb4iguJzZeAGOh3rLuuuM2chojW63rSyIYGofLFx9EzTIf14KZMK4ChQEb9LPfN2Lvzc5kyCdImJhoeQlP9aQ7JPhEIqxy7YNmzO6ReP9PREG6W0DtiXJXo__mBGR4OF5wiyo0H7hKr_VGrhrTpZ0iL_LG7Ikhyic765TxwX22nYzHQT511wZwT-UqSJYqhYVFCtqktefzarfmvA==",
+      "sha256": "32950b1e1ed655e9c6ea70ae33425d2742e25598f81199e058238ec5899138e6",
+      "file": "data\\raw\\checks\\cat_window\\fa97e5ae-5551-4ac3-97c5-db666bf37692_2.json",
+      "bytes": 17536
+    },
+    {
+      "url": "https://contractaciopublica.cat/portal-api/documents-publicacio/json-xifrat/300954100/MPZkoGNr9wt2Rw3SkKQMzm-g6mp3D-uacGAn4GfMovAXFgAtej6Hk5Uxe3RlQTMECVKgp9iOLZpLsljufsvxYTYvo6D7xYmvRGDotbFtwV_pHgpAPmnCIPf3hKhON2C4dSCnp9yb4iguJzZeAGOh3rLuuuM2chojW63rSyIYGofLFx9EzTIf14KZMK4ChQEb9LPfN2Lvzc5kyCdImJhoeQlP9aQ7JPhEIqxy7YNmzO6ReP9PREG6W0DtiXJXo__mBGR4OF5wiyo0H7hKr_VGrhrTpZ0iL_LG7Ikhyic765TxwX22nYzHQT511wZwT-UqSJYqhYVFCtqktefzarfmvA==",
+      "sha256": "32950b1e1ed655e9c6ea70ae33425d2742e25598f81199e058238ec5899138e6",
+      "file": "data\\raw\\checks\\cat_window\\fa97e5ae-5551-4ac3-97c5-db666bf37692_3.json",
+      "bytes": 17536
+    },
+    {
+      "url": "https://aplicaciones.aragon.es/pcon/pcon-public/controlPrincipalPublico",
+      "request_body": {
+        "fechaPublicacionDesde": "24/11/2026",
+        "fechaPublicacionHasta": "24/11/2026",
+        "csv": "",
+        "fechaVigenciaDesde": "",
+        "fechaVigenciaHasta": "",
+        "buscadorAdjudicacion0": "",
+        "id0": "14928",
+        "tipoDatoid0": "1",
+        "muestraid0": "5",
+        "buscadorAdjudicacion1": "",
+        "id1": "14929",
+        "tipoDatoid1": "1",
+        "muestraid1": "6",
+        "buscadorAdjudicacion2": "",
+        "id2": "14932",
+        "tipoDatoid2": "1",
+        "muestraid2": "2",
+        "buscadorAdjudicacion3": "",
+        "id3": "14934",
+        "tipoDatoid3": "1",
+        "muestraid3": "1",
+        "buscadorAdjudicacion4": "",
+        "id4": "14959",
+        "tipoDatoid4": "4",
+        "muestraid4": "4",
+        "buscadorAdjudicacion5Desde": "",
+        "buscadorAdjudicacion5Hasta": "",
+        "id5": "15035",
+        "tipoDatoid5": "3",
+        "muestraid5": "7",
+        "numRows": "6",
+        "accion": "ACCION_MOSTRAR_BUSCADOR_ANTIGUO_PUBLICO",
+        "idtiposubtipo": "1",
+        "botonFormularioBuscar": "Aplicar Filtro"
+      },
+      "sha256": "08f8a0018642b361dc377b7c0608a1425041bca5a950de85c38dce03fec0aa35",
+      "file": "data\\raw\\regional\\aragon\\day.html",
+      "bytes": 443206
+    },
+    {
+      "url": "https://aplicaciones.aragon.es/pcon/pcon-public/controlPrincipalPublico",
+      "request_body": {
+        "fechaPublicacionDesde": "24/11/2026",
+        "fechaPublicacionHasta": "24/11/2026",
+        "csv": "",
+        "fechaVigenciaDesde": "",
+        "fechaVigenciaHasta": "",
+        "buscadorAdjudicacion0": "",
+        "id0": "14928",
+        "tipoDatoid0": "1",
+        "muestraid0": "5",
+        "buscadorAdjudicacion1": "",
+        "id1": "14929",
+        "tipoDatoid1": "1",
+        "muestraid1": "6",
+        "buscadorAdjudicacion2": "",
+        "id2": "14932",
+        "tipoDatoid2": "1",
+        "muestraid2": "2",
+        "buscadorAdjudicacion3": "",
+        "id3": "14934",
+        "tipoDatoid3": "1",
+        "muestraid3": "1",
+        "buscadorAdjudicacion4": "",
+        "id4": "14959",
+        "tipoDatoid4": "4",
+        "muestraid4": "4",
+        "buscadorAdjudicacion5Desde": "",
+        "buscadorAdjudicacion5Hasta": "",
+        "id5": "15035",
+        "tipoDatoid5": "3",
+        "muestraid5": "7",
+        "numRows": "6",
+        "accion": "ACCION_MOSTRAR_BUSCADOR_ANTIGUO_PUBLICO",
+        "idtiposubtipo": "",
+        "botonFormularioBuscar": "Aplicar Filtro"
+      },
+      "sha256": "6afd1fa5f3b7776d3f38ae4cb105a69193d12fbe84f7d7da2529b63312ebd3ab",
+      "file": "data\\raw\\regional\\aragon\\day_all_types.html",
+      "bytes": 460962
+    },
+    {
+      "url": "https://aplicaciones.aragon.es/pcon/pcon-public/",
+      "final_url": "https://aplicaciones.aragon.es/pcon/pcon-public/",
+      "retrieved_at": "2026-12-01T18:29:09.262607+00:00",
+      "sha256": "6b7db480bae6658a79cc03199f2bcf9d79ad643293dcf845b9efd9ec57674c10",
+      "bytes": 500988,
+      "file": "data\\raw\\regional\\aragon\\landing"
+    },
+    {
+      "url": "https://tramita.asturias.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=HOME_CONTRATANTE",
+      "final_url": "https://tramita.asturias.es/sta/CarpetaPublic/doEvent?APP_CODE=STA&PAGE_CODE=HOME_CONTRATANTE",
+      "retrieved_at": "2026-12-01T18:29:10.141906+00:00",
+      "sha256": "c206db7045dbbaa63340952a7cf35092a9cfd0c5c2e11c814faa38db9faba019",
+      "bytes": 15478,
+      "file": "data\\raw\\regional\\asturias\\landing"
+    },
+    {
+      "url": "https://tramita.asturias.es/sta/pages/webapps/js/webAppsFwk.js?ver=2605.0.5",
+      "sha256": "0960256cac00d1aea5f5e496031b37de1207d77683e1ae4e109fa5803c3bf5aa",
+      "file": "data\\raw\\regional\\asturias_framework",
+      "bytes": 86696
+    },
+    {
+      "url": "https://tramita.asturias.es/sta/CarpetaPublic/Login?APP_CODE=STA&PAGE_CODE=BUSCADOR_CONTRATANTE",
+      "sha256": "800b10422771f449ea682c659158e7b89161e1c624ef3c0b371162bda49e4d02",
+      "file": "data\\raw\\regional\\asturias_search",
+      "bytes": 25758
+    },
+    {
+      "url": "https://www.gobiernodecanarias.org/hacienda/contratacion/perfil_contratante/index.html",
+      "final_url": "https://www.gobiernodecanarias.org/hacienda/contratacion/perfil_contratante/index.html",
+      "retrieved_at": "2026-12-01T18:29:08.969808+00:00",
+      "sha256": "c67162c64f4780a93a980130caab23869aa7c3f88af76d2716d9bdcea04a0f79",
+      "bytes": 31967,
+      "file": "data\\raw\\regional\\canarias\\landing"
+    },
+    {
+      "url": "https://transparencia.cantabria.es/contratacion-publica",
+      "file": "data\\raw\\regional\\cantabria_contracts.html",
+      "sha256": "28f869ba651c7feb602b7a4acdcd912d97321aa133ece429978858d5d83a2f2b",
+      "checked_on": "2026-12-01",
+      "bytes": 130424
+    },
+    {
+      "url": "https://transparencia.cantabria.es/",
+      "sha256": "174d1ff4037b267f4790e876d3fe0b39d99ff8b495d6a50b856c442a9d4160eb",
+      "file": "data\\raw\\regional\\cantabria_portal",
+      "bytes": 144419
+    },
+    {
+      "url": "https://jcyl.opendatasoft.com/api/explore/v2.1/catalog/datasets/contratos-ordinarios/records?limit=1",
+      "final_url": "https://jcyl.opendatasoft.com/api/explore/v2.1/catalog/datasets/contratos-ordinarios/records?limit=1",
+      "retrieved_at": "2026-12-01T18:29:08.995429+00:00",
+      "sha256": "9927d8860656de47794ab9bc97a374833987731c29fe97fb60853ada2700ab5a",
+      "bytes": 853,
+      "file": "data\\raw\\regional\\castilla_leon\\landing"
+    },
+    {
+      "url": "https://contratacion.castillalamancha.es/transparencia/perfiles-del-sector-publico-regional",
+      "final_url": "https://contratacion.castillalamancha.es/transparencia/perfiles-del-sector-publico-regional",
+      "retrieved_at": "2026-12-01T18:29:09.492696+00:00",
+      "sha256": "e7898a3ebf76a666db29419a14f0dd6106adaf158ff756652262443506438fa5",
+      "bytes": 24619,
+      "file": "data\\raw\\regional\\castilla_mancha\\landing"
+    },
+    {
+      "url": "https://www.ceuta.es/amgevicesa/informacion/perfil-contratante",
+      "final_url": "https://www.ceuta.es/amgevicesa/informacion/perfil-contratante",
+      "retrieved_at": "2026-12-01T18:29:09.683524+00:00",
+      "sha256": "245404fcf662c5d987575079dc49ef554092a59a5a2664972b2a3683e2ea2432",
+      "bytes": 16078,
+      "file": "data\\raw\\regional\\ceuta\\landing"
+    },
+    {
+      "url": "https://jcyl.opendatasoft.com/api/explore/v2.1/catalog/datasets?where=search(title,%22contrat%22)&limit=50",
+      "sha256": "b7f97efaaf60e1a31fabb9b12c4b3eb8cf2bdf0a129554f195f92af3b1b09873",
+      "file": "data\\raw\\regional\\cyl_catalog",
+      "bytes": 98493
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=g1DPnfSTfpbKBZguYRY6wbt%2B0uBnn4fS7zoj5HRAm%2BOvCb8LegokOKG7B8uPlCLW6qEDbXG1hzWXE7vTV/hjSn00ehWKQT%2BbPD8mgUIaEayHAj0WEJrB5sP7amrh2jBD",
+      "sha256": "57835090aa374ad18c6934039bec5d8484bf8826589e5ea43f1215de646184b0",
+      "file": "data\\raw\\regional\\emt_ppt.pdf",
+      "bytes": 438637
+    },
+    {
+      "url": "https://www.juntaex.es/transparencia/contratacion-administrativa-y-concesiones",
+      "file": "data\\raw\\regional\\extremadura.html",
+      "sha256": "7401c4f17b443c79478902578eab71aad0af7a73a0154d058ee436574cd67045",
+      "captured_at": "2026-12-01T18:41:46.723486+00:00",
+      "bytes": 173995
+    },
+    {
+      "url": "https://www.melilla.es/melillaportal/contratante/pc_principal1.jsp",
+      "final_url": "https://www.melilla.es/melillaportal/contratante/pc_principal1.jsp",
+      "retrieved_at": "2026-12-01T18:29:11.951622+00:00",
+      "sha256": "cfd77916af192a4f379cf767a0e730abae66c46ecbf677844035ddf515cecd06",
+      "bytes": 13583,
+      "file": "data\\raw\\regional\\melilla\\landing"
+    },
+    {
+      "url": "https://www.melilla.es/melillaportal/contratante/pc_contenedor1.jsp?seccion=pc_buscador_de_contrataciones.jsp&language=es&codResi=1&codMenu=490&layout=pc_contenedor1.jsp",
+      "sha256": "954563825765fe9f145dfbf3f4377fb1f580701b5965acfb790b4328e21a6e90",
+      "file": "data\\raw\\regional\\melilla_search",
+      "bytes": 20607
+    },
+    {
+      "url": "https://transparencia.carm.es/buscador-contratos",
+      "file": "data\\raw\\regional\\murcia_contracts.html",
+      "sha256": "32299c1058244b9ee0619015247c4097667ece3425ee8e26f1142921fd67916d",
+      "checked_on": "2026-12-01",
+      "bytes": 15068
+    },
+    {
+      "url": "https://transparencia.carm.es/buscador-contratos",
+      "sha256": "0a5611334d442fb748a0ccd5336e8e5ebb191b3e191b5f5f36ef656bd8e51132",
+      "file": "data\\raw\\regional\\murcia_data",
+      "bytes": 15068
+    },
+    {
+      "url": "https://transparencia.carm.es/plataforma-de-contratacion-carm",
+      "file": "data\\raw\\regional\\murcia_windows.html",
+      "sha256": "7f595df22b116d6d6edfb672ceefc6884cbea92d98739e493c6770fe579dc2b5",
+      "checked_on": "2026-12-01",
+      "bytes": 79572
+    },
+    {
+      "url": "https://gvaoberta.gva.es/es/visor-contractacio",
+      "file": "data\\raw\\regional\\valencia_visor.html",
+      "sha256": "10217809a9e50ec9093fe4b02343bdae5c4fd2f88e1b094481b5f41d120bafc7",
+      "checked_on": "2026-12-01",
+      "bytes": 131563
+    },
+    {
+      "url": "https://gvaoberta.gva.es/es/contratos",
+      "file": "data\\raw\\regional\\valencia_windows.html",
+      "sha256": "4fc9a803f7d3b012117e29d0c5007b0534dc3a56d7e3ad91ac26812115506418",
+      "checked_on": "2026-12-01",
+      "bytes": 123374
+    },
+    {
+      "url": "https://www.boa.aragon.es/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://www.boa.aragon.es/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\aragon_boa",
+      "sha256": "ae73d77c7ac9a2d030717613837c37dfaa15cc7664d40c3593a4e386845345e1",
+      "bytes": 54515
+    },
+    {
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSONELI&OUTPUTMODE=JSON&SORT=-PUBL&SEPARADOR=&FDIS-C=20261124",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSONELI&OUTPUTMODE=JSON&SORT=-PUBL&SEPARADOR=&FDIS-C=20261124",
+      "file": "data\\raw\\regional_alt\\aragon_boa_day",
+      "sha256": "3d9c54decb7842bfe0e03fb6dc86a79e4a57c8c860e9fecc2b83be26ddf8ea6f",
+      "bytes": 12686,
+      "outcome": "discarded_wrong_date_field_FDIS_C"
+    },
+    {
+      "url": "https://www.boa.aragon.es/main.20da695c6c732de2.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.boa.aragon.es/main.20da695c6c732de2.js",
+      "file": "data\\raw\\regional_alt\\aragon_boa_main",
+      "sha256": "e0fbb03407c39ed9a0b4ea95ad4850dd9171c22e3b1abe4166b05292f160682e",
+      "bytes": 1647861
+    },
+    {
+      "url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSONELI&OUTPUTMODE=JSON&SORT=-PUBL&SEPARADOR=&PUBL-C=20261124",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.boa.aragon.es/cgi-bin/EBOA/BRSCGI?CMD=VERLST&BASE=BOLE&DOCS=1-100&SEC=OPENDATABOAJSONELI&OUTPUTMODE=JSON&SORT=-PUBL&SEPARADOR=&PUBL-C=20261124",
+      "file": "data\\raw\\regional_alt\\aragon_boa_publication",
+      "sha256": "14bebe1d113b7b3719b7cd8dd19a3e600c913774118837c25c8af19c4ab518f8",
+      "bytes": 369022,
+      "outcome": "valid_publication_date_24_records"
+    },
+    {
+      "url": "https://miprincipado.asturias.es/bopa-sumario?p_p_id=pa_sede_bopa_web_portlet_SedeBopaSummaryWeb&p_p_lifecycle=0&p_r_p_summaryDate=24%2F11%2F2026&p_r_p_summaryIsSearch=false",
+      "file": "data\\raw\\regional_alt\\asturias_bopa_windows",
+      "checked_on": "2026-12-01",
+      "method": "GET with Windows certificate store",
+      "sha256": "471d43eff0c77756ad7c2d5f28965fbc3a2c502d0f4d5842b81050746570cc06",
+      "bytes": 249031
+    },
+    {
+      "url": "https://www.diputacionavila.es/bops/2026/24-11-2026.pdf",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.diputacionavila.es/bops/2026/24-11-2026.pdf",
+      "file": "data\\raw\\regional_alt\\avila_bop",
+      "sha256": "ff0bb1366f01e56ca20a6e23c874efc906b0ef585910f1a1f0ca7b5347f951a6",
+      "bytes": 598722
+    },
+    {
+      "url": "https://www.diputacionavila.es/docus/la-diputacion/actas-y-acuerdos/juntas-de-gobierno/actas-de-juntas/2026/junta-de-gobierno-2026-21_16-11-2026.pdf",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.diputacionavila.es/docus/la-diputacion/actas-y-acuerdos/juntas-de-gobierno/actas-de-juntas/2026/junta-de-gobierno-2026-21_16-11-2026.pdf",
+      "file": "data\\raw\\regional_alt\\avila_platform_minutes",
+      "sha256": "ca238190bfb6166b46a3a2159caa703cdc9aa3dc444e8534cf01d0fc5f458db5",
+      "bytes": 157281
+    },
+    {
+      "url": "https://www.caib.es/eboibfront/pdf/es/2026/151/sumari/12365",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://www.caib.es/eboibfront/pdf/es/2026/151/sumari/12365",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\balears_boib",
+      "sha256": "988357fecb54a3185ee583520b74b62e70cd51e76c04111d296c3f6739a478e9",
+      "bytes": 71036
+    },
+    {
+      "url": "https://www.boe.es/boe/dias/2026/11/24/index.php",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.boe.es/boe/dias/2026/11/24/index.php",
+      "file": "data\\raw\\regional_alt\\boe_day",
+      "sha256": "f7b158286437e4cdae0b42d95b3202ab0a6a99d11827d90dfb3bc98dc4bf4659",
+      "bytes": 175862
+    },
+    {
+      "url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38738",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.boe.es/diario_boe/txt.php?id=BOE-B-2026-38738",
+      "file": "data\\raw\\regional_alt\\boe_software",
+      "sha256": "2271e158fdd6e0cb1845dafb49bb7f2eb3e8fdfb4b3a2cf589257ced5ba44a00",
+      "bytes": 23575
+    },
+    {
+      "url": "http://bopbur.diputaciondeburgos.es/hemeroteca/2026-11-24",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "http://bopbur.diputaciondeburgos.es/hemeroteca/2026-11-24",
+      "file": "data\\raw\\regional_alt\\bop_burgos_day",
+      "sha256": "bdf468e492cc0702d8611224c0ebefd3606e86c1ae5d5ba72de0b3884dd8cea5",
+      "bytes": 20593
+    },
+    {
+      "url": "http://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-223/bopbur-2026-223.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "http://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-223/bopbur-2026-223.pdf",
+      "file": "data\\raw\\regional_alt\\bop_burgos_pdf",
+      "sha256": "310558e37466c59cd8e863244d1ca3be7ad091a805ccdb26c5feebfd94fa9f1c",
+      "bytes": 3927551
+    },
+    {
+      "url": "http://bopbur.diputaciondeburgos.es/search",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "http://bopbur.diputaciondeburgos.es/search",
+      "file": "data\\raw\\regional_alt\\bop_burgos_root",
+      "sha256": "3cea7f12de23b7e4f7823eb24e7d473d58f51663e897955df7a5f698fd416e42",
+      "bytes": 172624
+    },
+    {
+      "url": "http://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-223/bopbur-2026-223-sumario.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "http://bopbur.diputaciondeburgos.es/sites/default/files/private/publicado/bopbur-2026-223/bopbur-2026-223-sumario.pdf",
+      "file": "data\\raw\\regional_alt\\bop_burgos_summary",
+      "sha256": "977cff13799e044b26b818309c30b8fc9a6f9fc9d5183d8bcf127ea6fe24ef49",
+      "bytes": 356915
+    },
+    {
+      "url": "https://www.diputaciondezamora.es/opencms/servicios/BOP/busqueda-en-el-bop/index.html?lq=TIPOS-----ANIOS-----PROCEDENCIAS-----NUMBOLETIN-----24/11/2026-----ORGANISMO&reloaded=&q=&sort=instancedate_es_dt+desc",
+      "file": "data\\raw\\regional_alt\\bop_followup_observation",
+      "checked_on": "2026-12-02",
+      "capture_kind": "browser_and_web_observation",
+      "sha256": "12edbad6240f5d1cc67520eb1150c28d35c7214f19ede8f43255aa40d02ef0fb",
+      "bytes": 7408
+    },
+    {
+      "url": "https://bop.dipuleon.es/publica/consulta-de-bops/buscador/BOP-24-11-2026/",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.dipuleon.es/publica/consulta-de-bops/buscador/BOP-24-11-2026/",
+      "file": "data\\raw\\regional_alt\\bop_leon_day",
+      "sha256": "942c54817f267bfeeb1ceccc5431d4a7b6fac651883b2bbd23aca50e962b6e47",
+      "bytes": 44750
+    },
+    {
+      "url": "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-24_11_2026-7e71900d-e744-11f1-8dc1-dd38f9a6a5be-1795499214599.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.dipuleon.es/export/sites/bop/.galleries/Documentos-BOPs-en-PDF/bop-24_11_2026-7e71900d-e744-11f1-8dc1-dd38f9a6a5be-1795499214599.pdf",
+      "file": "data\\raw\\regional_alt\\bop_leon_pdf",
+      "sha256": "975ada19ca0e7c1ee75ee9b56c197d2b07d913207a541536e2e04f6283bbe701",
+      "bytes": 8464281
+    },
+    {
+      "url": "https://www.diputaciondepalencia.es/servicios/boletin-oficial-provincia?field_bop_fec_publicacion_migra_1=24-11-2026&field_bop_fec_publicacion_migra_2=24-11-2026",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.diputaciondepalencia.es/servicios/boletin-oficial-provincia?field_bop_fec_publicacion_migra_1=24-11-2026&field_bop_fec_publicacion_migra_2=24-11-2026",
+      "file": "data\\raw\\regional_alt\\bop_palencia_day",
+      "sha256": "79d6b8d834b84ef356aa1d0a10ae5c75d103177269ac759f7d50cef3de72d006",
+      "bytes": 42263
+    },
+    {
+      "url": "https://www.diputaciondepalencia.es/servicios/boletin-oficial-provincia",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.diputaciondepalencia.es/servicios/boletin-oficial-provincia",
+      "file": "data\\raw\\regional_alt\\bop_palencia_root",
+      "sha256": "bc27b1c18c6c504c06563f1fa1e369be8a3406b027310a8d12c6a268b5e22667",
+      "bytes": 64441
+    },
+    {
+      "url": "https://sede.diputaciondesalamanca.gob.es/opencms/opencms/sede/BOP/index.jsp?fechaBoletin=2026-11-24",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://sede.diputaciondesalamanca.gob.es/opencms/opencms/sede/BOP/index.jsp?fechaBoletin=2026-11-24",
+      "file": "data\\raw\\regional_alt\\bop_salamanca_correct_day",
+      "sha256": "a8dcff1984a61f71f95105fbca133f3c91b0cedc8bc147ff226fc475c81c0b13",
+      "bytes": 86884
+    },
+    {
+      "url": "https://sede.diputaciondesalamanca.gob.es/opencms/sede/BOP/index.jsp?fechaBoletin=24/11/2026",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://sede.diputaciondesalamanca.gob.es/opencms/sede/BOP/index.jsp?fechaBoletin=24/11/2026",
+      "file": "data\\raw\\regional_alt\\bop_salamanca_day",
+      "sha256": "76ea79e4ce467d1ea3626b0f13988e05d059398992e0cc8737d7b00b722433d4",
+      "bytes": 75755,
+      "outcome": "wrong_date_format_returned_current_day_discarded"
+    },
+    {
+      "url": "https://sede.diputaciondesalamanca.gob.es/documentacion/bop/2026/20261124/BOP-SA-20261124-999.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://sede.diputaciondesalamanca.gob.es/documentacion/bop/2026/20261124/BOP-SA-20261124-999.pdf",
+      "file": "data\\raw\\regional_alt\\bop_salamanca_pdf",
+      "sha256": "347fb3388a3d3e0caa4fa84c0f94c48d98fc5d9b61ae8c49cec233db017abb55",
+      "bytes": 4801044
+    },
+    {
+      "url": "https://sede.diputaciondesalamanca.gob.es/BOP/",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://sede.diputaciondesalamanca.gob.es/opencms/opencms/sede/BOP/",
+      "file": "data\\raw\\regional_alt\\bop_salamanca_root",
+      "sha256": "76ea79e4ce467d1ea3626b0f13988e05d059398992e0cc8737d7b00b722433d4",
+      "bytes": 75755
+    },
+    {
+      "url": "https://sede.diputaciondesalamanca.gob.es/opencms/opencms/sede/BOP/index.jsp",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://sede.diputaciondesalamanca.gob.es/opencms/opencms/sede/BOP/index.jsp",
+      "file": "data\\raw\\regional_alt\\bop_salamanca_search",
+      "sha256": "1cf39045ab2d62e3acaf4ebfc381b3fb7ebdaac0e1abb362ec4dc63c92c073a2",
+      "bytes": 86923
+    },
+    {
+      "url": "http://bop.dipsoria.es/index.php/mod.indice/mem.i/fecha.15-11-2026",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.dipsoria.es/index.php/mod.indice/mem.i/fecha.15-11-2026",
+      "file": "data\\raw\\regional_alt\\bop_soria_month",
+      "sha256": "41ba510a656f235c288a49208aded594d9143656188cbb460a3ce4fdf12766d6",
+      "bytes": 14572
+    },
+    {
+      "url": "http://bop.dipsoria.es/",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.dipsoria.es/",
+      "file": "data\\raw\\regional_alt\\bop_soria_root",
+      "sha256": "7bac0e4e1da380219276b5118483e1622ed6a7d798989e9192e1edb89c6c5296",
+      "bytes": 12576
+    },
+    {
+      "url": "https://bop.sede.diputaciondevalladolid.es/web/guest/calendario",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.sede.diputaciondevalladolid.es/web/guest/calendario",
+      "file": "data\\raw\\regional_alt\\bop_valladolid_calendar",
+      "sha256": "0029300e89d03a31ae77c463b2d16c4151d70aff345400d0e7c4f1e8a9c1ba76",
+      "bytes": 257448
+    },
+    {
+      "url": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/noviembre/24/BOPVA-B-2026-225.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/noviembre/24/BOPVA-B-2026-225.pdf",
+      "file": "data\\raw\\regional_alt\\bop_valladolid_pdf",
+      "sha256": "d57dace4af1e5845124a1c3a3b203e05e79b702421c17e597cebba47ea24837e",
+      "bytes": 3313460
+    },
+    {
+      "url": "https://bop.sede.diputaciondevalladolid.es/",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.sede.diputaciondevalladolid.es/",
+      "file": "data\\raw\\regional_alt\\bop_valladolid_root",
+      "sha256": "779512718e1dde5031fb8012c0230dbceb3bbb2bc622f27e8d8e234ea2e4ad99",
+      "bytes": 263294
+    },
+    {
+      "url": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/noviembre/24/BOPVA-S-2026-225.pdf",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bop.sede.diputaciondevalladolid.es/boletines/2026/noviembre/24/BOPVA-S-2026-225.pdf",
+      "file": "data\\raw\\regional_alt\\bop_valladolid_summary",
+      "sha256": "cf9cffc95fb095dbd411b95d53aae57864472b9b1a64ba72cc802cebb84088aa",
+      "bytes": 248990
+    },
+    {
+      "url": "https://www.diputaciondezamora.es/opencms/servicios/BOP/busqueda-en-el-bop/index.html?lq=TIPOS-----ANIOS-----PROCEDENCIAS-----NUMBOLETIN-----24/11/2026-----ORGANISMO&reloaded=&q=&sort=instancedate_es_dt+desc",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.diputaciondezamora.es/opencms/servicios/BOP/busqueda-en-el-bop/index.html?lq=TIPOS-----ANIOS-----PROCEDENCIAS-----NUMBOLETIN-----24/11/2026-----ORGANISMO&reloaded=&q=&sort=instancedate_es_dt+desc",
+      "file": "data\\raw\\regional_alt\\bop_zamora_day",
+      "sha256": "ab31be25c3817f0d4401cb88518722d534c665481a9bca29b12fe5a2db0ba73f",
+      "bytes": 35973
+    },
+    {
+      "url": "https://www.diputaciondezamora.es/opencms/servicios/BOP/bop/index.html",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.diputaciondezamora.es/opencms/servicios/BOP/bop/index.html",
+      "file": "data\\raw\\regional_alt\\bop_zamora_root",
+      "sha256": "1d765fb52e198ed6cf5df3d81974d7fd3ab55955ccd8aca810f24c167789c86a",
+      "bytes": 43736
+    },
+    {
+      "url": "https://contratacionpublica.aragon.es/licitaciones/visor/licitaciones/listado",
+      "file": "data\\raw\\regional_alt\\browser_followup_observation",
+      "checked_on": "2026-12-01",
+      "capture_kind": "browser_observation",
+      "sha256": "524d447f1e1067e5aa5a0c088e37a346b4f317484e17562e83fcdc5fa65de601",
+      "bytes": 191640
+    },
+    {
+      "url": "https://www.gobiernodecanarias.org/boc/2026/236/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://www.gobiernodecanarias.org/boc/2026/236/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\canarias_boc",
+      "sha256": "bd01b967696b5fe30e00625c8174807e85fae77315b058cc60e4bc5ae090cacb",
+      "bytes": 55238
+    },
+    {
+      "url": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/carga-contratos.jsp",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/carga-contratos.jsp",
+      "file": "data\\raw\\regional_alt\\canarias_contracts",
+      "sha256": "af47e74f97e5b14f0d116bd4cb68b60b74222a305089654daec03b87a5418e56",
+      "bytes": 20695141,
+      "outcome": "not_independent_and_stale_through_2026_07_27"
+    },
+    {
+      "url": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.gobiernodecanarias.org/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/",
+      "file": "data\\raw\\regional_alt\\canarias_visor",
+      "sha256": "4ea31db95fb53e48b5cc7b98f3a76fca5066e64836b7ea2edd1b84a7e3cf2229",
+      "bytes": 34945
+    },
+    {
+      "url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/visor.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.gobiernodecanarias.org/cmsgob1/export/sites/transparencia/temas/contratos-convenios-subvenciones/visor-de-contratos/visor.js",
+      "file": "data\\raw\\regional_alt\\canarias_visor_js",
+      "sha256": "1edba9c304ec7f517593345774be9fe7c3a67279f939e1bc96987d0fd70d1a8e",
+      "bytes": 770418
+    },
+    {
+      "url": "https://boc.cantabria.es/boces/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://boc.cantabria.es/boces/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\cantabria_boc",
+      "sha256": "6ae38010190ee923e8c010d50af40ff0020922037c76a2ea8a1250fd23720261",
+      "bytes": 13499
+    },
+    {
+      "url": "https://boc.cantabria.es/boces/boletines.do?boletinBean.fecBolString=24%2F11%2F2026&boletinBean.tipoBol=0&boton=Buscar",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://boc.cantabria.es/boces/boletines.do?boletinBean.fecBolString=24%2F11%2F2026&boletinBean.tipoBol=0&boton=Buscar",
+      "file": "data\\raw\\regional_alt\\cantabria_day",
+      "sha256": "27cc00ae391aeb1611fde0cea4b5579c0a8738fa8c0f5d9928196d99435855bf",
+      "bytes": 27033
+    },
+    {
+      "url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443570",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://boc.cantabria.es/boces/verAnuncioAction.do?idAnuBlob=443570",
+      "file": "data\\raw\\regional_alt\\cantabria_seneca",
+      "sha256": "d00b964ffa7ea8c9c40bc22ba42cb8b3db737873934bdf1ca08bbc7fac2d6e12",
+      "bytes": 536833
+    },
+    {
+      "url": "https://www.ceuta.es/ceuta/bocce",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://www.ceuta.es/ceuta/bocce",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\ceuta_bocce",
+      "sha256": "895bace8ad03d0df922763211d5cf454cd9c6876697130237837bb5f0dfc733e",
+      "bytes": 70148
+    },
+    {
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23333-bocce-extra57-24-11-2026?Itemid=534",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23333-bocce-extra57-24-11-2026?Itemid=534",
+      "file": "data\\raw\\regional_alt\\ceuta_extra",
+      "sha256": "480e1b7573db87eab0811d805a9f58decf1aab51250bbb37c725a73aa1e9ca13",
+      "bytes": 3754032
+    },
+    {
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/viewcategory/1983-noviembre?Itemid=534",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.ceuta.es/ceuta/component/jdownloads/viewcategory/1983-noviembre?Itemid=534",
+      "file": "data\\raw\\regional_alt\\ceuta_nov",
+      "sha256": "96dae4b011da2920a4c643b7e5da02a30feed92605fa7f8303783c554c5ff74b",
+      "bytes": 47233
+    },
+    {
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.ceuta.es/ceuta/component/jdownloads/finish/1983-noviembre/23332-bocce-6672-24-11-2026?Itemid=534",
+      "file": "data\\raw\\regional_alt\\ceuta_ordinary",
+      "sha256": "0e0933fa5ff7fe236ea68caf2922bf8379ec3541c0f6f270d2750c8851ca2cc3",
+      "bytes": 4950008
+    },
+    {
+      "url": "https://www.ceuta.es/ceuta/component/jdownloads/viewcategory/1965-2026?Itemid=534",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.ceuta.es/ceuta/component/jdownloads/viewcategory/1965-2026?Itemid=534",
+      "file": "data\\raw\\regional_alt\\ceuta_year",
+      "sha256": "9ed3cedba1fa07228d0f683f74df4912577751a914693aa664ee5f3f36ce1eec",
+      "bytes": 38538
+    },
+    {
+      "url": "https://contratacion.castillalamancha.es/ficheros-transparencia",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://contratacion.castillalamancha.es/ficheros-transparencia",
+      "file": "data\\raw\\regional_alt\\clm_bank",
+      "sha256": "3fb8deaa3f74f483f9a20dc38c9267cfc38674dddfa6f46db4d990a1bcc6a3c2",
+      "bytes": 24890
+    },
+    {
+      "url": "https://docm.jccm.es/docm/cambiarBoletin.do?fecha=20261124",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://docm.jccm.es/docm/cambiarBoletin.do?fecha=20261124",
+      "file": "data\\raw\\regional_alt\\clm_day",
+      "sha256": "8fd6341ab463697139dccb0d64197153d822d255f72fb28dd9d2e30b456f78d4",
+      "bytes": 75630
+    },
+    {
+      "url": "https://docm.jccm.es/docm/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://docm.jccm.es/docm/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\clm_docm",
+      "sha256": "e4c76e171f037ebac931fb3d3ae93a24cef60f3414d224329dd8317d59488650",
+      "bytes": 58697
+    },
+    {
+      "url": "https://contratacion.castillalamancha.es/transparencia",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://contratacion.castillalamancha.es/transparencia",
+      "file": "data\\raw\\regional_alt\\clm_transparency",
+      "sha256": "f7c2d1cdf5e3740e4cacf0a39653aca303320079c794f87f41bdd09c6f0d0c70",
+      "bytes": 85504
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=24/11/2026",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://bocyl.jcyl.es/boletin.do?fechaBoletin=24/11/2026",
+      "file": "data\\raw\\regional_alt\\cyl_browser_route",
+      "sha256": "587ba2765653c98f4f25bc10ac0aa08b441d98c1ff57d3da649219176cc83931",
+      "bytes": 65590
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/11/24/pdf/BOCYL-S-24112026-227.pdf",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://bocyl.jcyl.es/boletines/2026/11/24/pdf/BOCYL-S-24112026-227.pdf",
+      "file": "data\\raw\\regional_alt\\cyl_correct_summary_pdf",
+      "sha256": "4d02471d5923e6e9be5a583ec7080d90b302aef2643e70cf03e4a99000d6405b",
+      "bytes": 314607
+    },
+    {
+      "url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261124&t=o",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://doe.juntaex.es/ultimosdoe/mostrardoe.php?fecha=20261124&t=o",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\extremadura_doe",
+      "sha256": "7aac725548d09230af5390053cb31dabfc228afeec56d5c8b9deba653f09e96f",
+      "bytes": 33914
+    },
+    {
+      "url": "https://www.diputacionavila.es/contratacion/perfil-de-contratante/",
+      "checked_on": "2026-12-02",
+      "capture_kind": "browser_observation_notes",
+      "source_urls": [
+        "https://www.diputacionavila.es/contratacion/perfil-de-contratante/",
+        "https://contrataciondelestado.es/wps/portal/plataforma/buscadores/busqueda",
+        "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+        "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D",
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D",
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D",
+        "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+        "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pRk93XVJX%2FfCfVQHDepjGQ%3D%3D",
+        "https://contractaciopublica.cat/ca/detall-avis/resposta/300953232"
+      ],
+      "file": "data\\raw\\regional_alt\\final_review_observation",
+      "sha256": "82bd723bd154195077d9e2bb188f827263fd9dc8d6926a7d4003064db762bba8",
+      "bytes": 22765
+    },
+    {
+      "url": "https://www.fundecyt-pctex.es/perfil-del-contratante/",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.fundecyt-pctex.es/perfil-del-contratante/",
+      "file": "data\\raw\\regional_alt\\fundecyt_profile",
+      "sha256": "a92ee0df377729203707e17c24e4dc6173974aa87e4f7c78c7b2b487e09f6d6e",
+      "bytes": 258861
+    },
+    {
+      "url": "https://gd.aragon.es/cgi-bin/CONT/BRSCGI?BASE=CONT&CMD=VERLST&SEC=CONT_PUBL&SORT=-EJER&docs=7801-7900",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://gd.aragon.es/cgi-bin/CONT/BRSCGI?BASE=CONT&CMD=VERLST&SEC=CONT_PUBL&SORT=-EJER&docs=7801-7900",
+      "file": "data\\raw\\regional_alt\\glic_aragon_register_casetas",
+      "sha256": "7b72dd531e80a66962d4d60435118679c71d8ca33d8401927a5f960fa4ddf4c3",
+      "bytes": 89669
+    },
+    {
+      "url": "https://ast.aragon.es/actualidad/ast-impulsa-la-mejora-de-las-telecomunicaciones-en-aragon-integrando-nuevos-centros-en",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://ast.aragon.es/actualidad/ast-impulsa-la-mejora-de-las-telecomunicaciones-en-aragon-integrando-nuevos-centros-en",
+      "file": "data\\raw\\regional_alt\\glic_ast_news_casetas",
+      "sha256": "6cb287f6c9dc686107d678089ed3d9379e88a3d89c53e32e8baa311f1d8aabb9",
+      "bytes": 179238
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5422",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5422",
+      "file": "data\\raw\\regional_alt\\glic_contract_AST-2025-20138",
+      "sha256": "9f745b8c2cfa47f472331288edd6ebc0b03dc62e6f1d00fd2ee64872a672c3aa",
+      "bytes": 6056
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6943",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6943",
+      "file": "data\\raw\\regional_alt\\glic_contract_AST-2025-MN-20038",
+      "sha256": "223c50b67038014f20fa26873e41c3a6323265f3d8567b934302557fc1478b0f",
+      "bytes": 2206
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8721",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8721",
+      "file": "data\\raw\\regional_alt\\glic_contract_CEFCA-2026-00004",
+      "sha256": "c38d8310f5a99cc649fb9c9436a32705e3ea0274738d414edf8d7fffeafacad1",
+      "bytes": 2322
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/1343",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/1343",
+      "file": "data\\raw\\regional_alt\\glic_contract_ECD-2025-20006",
+      "sha256": "fff0bdb3c096847677abb441e4f2e3b799f2d3ad03480489181ee00fb4544660",
+      "bytes": 3097
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5324",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5324",
+      "file": "data\\raw\\regional_alt\\glic_contract_FA-2026-20003",
+      "sha256": "37d5fa795c718a12866b2e871d21ee04d53cfad4009fe3b87e0babdab30b6006",
+      "bytes": 4501
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6123",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6123",
+      "file": "data\\raw\\regional_alt\\glic_contract_FA-2026-20007",
+      "sha256": "8e0628a50712984b6187b1aa7e66de4d191e831ac274a6c518aad3a29e7bf973",
+      "bytes": 4177
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8164",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8164",
+      "file": "data\\raw\\regional_alt\\glic_contract_FA-2026-20009",
+      "sha256": "cd0eee8a322bb34e0b41452a37491065e21cb1ffae409c65ef32e04b4e7e31ce",
+      "bytes": 3013
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8122",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8122",
+      "file": "data\\raw\\regional_alt\\glic_contract_FOM-2026-20004",
+      "sha256": "57c9ba6791c9ca80d8ec1ccc3dc97e18554990a9f8fd08f8f3827bdfcdd4df4d",
+      "bytes": 1842
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3321",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3321",
+      "file": "data\\raw\\regional_alt\\glic_contract_HAP-2025-20032",
+      "sha256": "d8ca3eb311571bc3358ada7fcb6205186eaf4496f1f4c6d8322ba6f7a222235e",
+      "bytes": 2440
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/4906",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/4906",
+      "file": "data\\raw\\regional_alt\\glic_contract_HAP-2025-20038",
+      "sha256": "8cb32c5d7500e9a76df8f1d6dd55bef5f0979c7407d406070e41702fd055c65b",
+      "bytes": 3970
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3783",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3783",
+      "file": "data\\raw\\regional_alt\\glic_contract_HAP-2025-20043",
+      "sha256": "c632e83cd526a75985e650f390bc4003dbec7d1a572d9e61fd898cbd4cd25681",
+      "bytes": 5692
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/11923",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/11923",
+      "file": "data\\raw\\regional_alt\\glic_contract_HAP-2026-20073",
+      "sha256": "88074ab2191f072d080c3585dd63d6d06a383770baf1f1a8b0d0905de3a8cd25",
+      "bytes": 2599
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/1721",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/1721",
+      "file": "data\\raw\\regional_alt\\glic_contract_IAGA-2025-20005",
+      "sha256": "2cd9cf8e9c2c18175e0447776ff4640bc251b9f723a122d881a7b5a54283630f",
+      "bytes": 4853
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/12643",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/12643",
+      "file": "data\\raw\\regional_alt\\glic_contract_INAEM-2026-MN-00049",
+      "sha256": "f36019e8c4c3abb9fb56ff4ef49bad044a18d025391c5a857931789a51ce7277",
+      "bytes": 6107
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/13126",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/13126",
+      "file": "data\\raw\\regional_alt\\glic_contract_sample",
+      "sha256": "848f5ebb43159d0e8cad59078db790b1c3b831bd3f687a2a275a5a7f823c1021",
+      "bytes": 10249
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6921",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6921",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAN-2025-20089",
+      "sha256": "8266a9ddaf8e99285ff98153c8dcb7c7c3cfeae5bc0d31f7ce81b5ccf1f33234",
+      "bytes": 9622
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6942",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6942",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAN-2025-20090",
+      "sha256": "2944879f511200223e0eb6240ad28d654a32b0a819440f80b3eb330b6dae4b7b",
+      "bytes": 10005
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/11744",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/11744",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAN-2026-20021",
+      "sha256": "3480c3cf70d07ff825a144b84971bbf3b3f0416abb8154ef73bb73e4bd8ade78",
+      "bytes": 2744
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6609",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/6609",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAS-2025-20031",
+      "sha256": "5732c411515bf934f3c64d40e6d83e3a61af75ea95debef4a5c43da0bfa38a08",
+      "bytes": 14142
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/7221",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/7221",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAS-2026-20001",
+      "sha256": "19128914e05af587afa9133eb35cb13b628a03ef7e74bf615e6db3b1eb7116cb",
+      "bytes": 3112
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8061",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/8061",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAS-2026-20004",
+      "sha256": "62ce34d184cbe930e1722402797bce758fa8c5819ccbe22075d52d3d625f448c",
+      "bytes": 5085
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/10187",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/10187",
+      "file": "data\\raw\\regional_alt\\glic_contract_SAS-2026-20028",
+      "sha256": "564d9cbe3d1b7f0ad346d55b2763535960053397a6d9b5e5a7fe56d4d49a71d5",
+      "bytes": 1859
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3962",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/3962",
+      "file": "data\\raw\\regional_alt\\glic_contract_TUR-2025-20033",
+      "sha256": "101369d79d938ff2859b5710d8d3d95c1ce92d23973b846e720969d57358b6aa",
+      "bytes": 3470
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/4980542/plataforma-integral-e-interoperable-para-una-atencion-digital-personalizada-en-el-salud-adp",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/7058545/suministro-productos-de-alimentacion-surtido-especial-navidad-para-la-residencia",
+      "file": "data\\raw\\regional_alt\\glic_discovery_adp2",
+      "sha256": "7b54a771baa487c58880ab043840cac15dbad70b7bd7ba04f0e8011c038ee70b",
+      "bytes": 77922,
+      "outcome": "wrong_discovery_reference_discarded",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/7834/plataforma-integral-e-interoperable-para-una-atencion-digital-personalizada-en-e",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/7834/plataforma-integral-e-interoperable-para-una-atencion-digital-personalizada-en-e",
+      "file": "data\\raw\\regional_alt\\glic_discovery_adp_correct",
+      "sha256": "9136911c8cd05efd63c6f77d855e206a554f0269ed8e8671f77066da72f8b611",
+      "bytes": 105967,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/9211041/suministro-de-software-diseno-electrotecnico-eplan-electric-p8-advanced",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/9211041/suministro-de-software-diseno-electrotecnico-eplan-electric-p8-advanced",
+      "file": "data\\raw\\regional_alt\\glic_discovery_cefca04",
+      "sha256": "b27a6a5636e944157a2dd13d332fd05d59e377873c986728f4b8723a4863da1f",
+      "bytes": 87471,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://el-vinculo.com/licitacion/ampliacion-de-la-muestra-del-estudio-principal-del-proyecto-pisa-2025-en-49-cent-4545252",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://el-vinculo.com/licitacion/ampliacion-de-la-muestra-del-estudio-principal-del-proyecto-pisa-2025-en-49-cent-4545252",
+      "file": "data\\raw\\regional_alt\\glic_discovery_ecd06",
+      "sha256": "929ddd9ae6de93d805351648351729d579f7d67bc65a551563eeb6b011dcb186",
+      "bytes": 26515,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://liciteca.es/licitaciones/189539-mantenimiento-y-suministro-de-licencias-corporativas-al-gobierno-de-aragon-del",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://liciteca.es/licitaciones/189539-mantenimiento-y-suministro-de-licencias-corporativas-al-gobierno-de-aragon-del",
+      "file": "data\\raw\\regional_alt\\glic_discovery_esri",
+      "sha256": "8666d92ebd2be1a434bacc18bdcdbc910f00dc4660027d9963278a521b2ef015",
+      "bytes": 160640,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/8052457/fa-a-1-2025-contratos-de-servicios-de-atencion-integral",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/8052457/fa-a-1-2025-contratos-de-servicios-de-atencion-integral",
+      "file": "data\\raw\\regional_alt\\glic_discovery_fa03",
+      "sha256": "6de212bf0c3b5ff9fc355db52755c315c62800a73fcb90a10c5eac4c0fd9267e",
+      "bytes": 100740,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/15508/servicio-de-atencion-integral",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/15508/servicio-de-atencion-integral",
+      "file": "data\\raw\\regional_alt\\glic_discovery_fa07",
+      "sha256": "d6fac2e583bad2181565396576d6ced2b9da0734b04c73f8f5475fed622d2894",
+      "bytes": 109104,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://licitio.es/licitacion/01a0e9fe-9ba1-70b9-8e29-41b62dab5667",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://licitio.es/licitacion/01a0e9fe-9ba1-70b9-8e29-41b62dab5667",
+      "file": "data\\raw\\regional_alt\\glic_discovery_inaem49",
+      "sha256": "216a301931bbde74493484651592ec0c6da38972ac342b815fadf4d8ff8725b3",
+      "bytes": 102027,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/4671/mantenim-aplicaciones-farmacia-dietetica-y-onco",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/4671/mantenim-aplicaciones-farmacia-dietetica-y-onco",
+      "file": "data\\raw\\regional_alt\\glic_discovery_onco_correct",
+      "sha256": "85b88f51ab238a0636a365e0f8ed4b3a227dc56fa0cf995213dfa54ec86b98c6",
+      "bytes": 85316,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://faropublico.es/licitaciones/ddc4a10c-f188-424b-99df-7fab2035de94",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://faropublico.es/licitaciones/ddc4a10c-f188-424b-99df-7fab2035de94",
+      "file": "data\\raw\\regional_alt\\glic_discovery_opfh",
+      "sha256": "0f5f7dcb94d2300f71b787ce67eee2cac8fd70f97967303d36758e655b681614",
+      "bytes": 171138,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/21268615/desarrollo-y-mantenimiento-evolutivo-otrs",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/21268615/desarrollo-y-mantenimiento-evolutivo-otrs",
+      "file": "data\\raw\\regional_alt\\glic_discovery_otrs",
+      "sha256": "df1ac993ac7860dc275013ddd595afc474bebfc9ee9cee51d9a15a0219934e85",
+      "bytes": 91967,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/8159206/mantenimiento-plataforma-de-gestion-de-emergencias-pgear",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/8159206/mantenimiento-plataforma-de-gestion-de-emergencias-pgear",
+      "file": "data\\raw\\regional_alt\\glic_discovery_pgear",
+      "sha256": "05874dd1a21984c3696ec798f5f8a085c3655021c30be7f8b5ca9cf0e7869fca",
+      "bytes": 88449,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/7855/plataforma-de-rehabilitacion-y-telerehabilitacion-en-el-sas",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/7855/plataforma-de-rehabilitacion-y-telerehabilitacion-en-el-sas",
+      "file": "data\\raw\\regional_alt\\glic_discovery_rehab_correct",
+      "sha256": "328e76dd297309d82bbe00b682f0fb7da90e88d47598b8f12d68a9a8e5d2bcce",
+      "bytes": 111158,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/10410/elaboracion-de-una-aplicacion-que-permita-realizar-informes-y-analizar-la-inform",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/10410/elaboracion-de-una-aplicacion-que-permita-realizar-informes-y-analizar-la-inform",
+      "file": "data\\raw\\regional_alt\\glic_discovery_san79",
+      "sha256": "5bb7e5b3f74816b52db04afe59afe006dceb2f22f6ba7a4887215a61e81b4c56",
+      "bytes": 106088,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/19510/servicio-soporte-arquitectura-de-integracion",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/19510/servicio-soporte-arquitectura-de-integracion",
+      "file": "data\\raw\\regional_alt\\glic_discovery_sas04",
+      "sha256": "3420320752d0967f5a3647a5192720030c92cf964351541e8ae2cdea43511160",
+      "bytes": 99849,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/9335150/servicio-de-soporte-de-plataforma-de-imagen-oftalmologica",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/9335150/servicio-de-soporte-de-plataforma-de-imagen-oftalmologica",
+      "file": "data\\raw\\regional_alt\\glic_discovery_sas28",
+      "sha256": "751195773350671eaa7e7b295692e178b291873dcbfbacb7c72649b0cc5d1c23",
+      "bytes": 82873,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://www.alicitar.es/licitacion/44457/servicios-mantenimiento-evolutivo-distintas-aplicaciones",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://www.alicitar.es/licitacion/44457/servicios-mantenimiento-evolutivo-distintas-aplicaciones",
+      "file": "data\\raw\\regional_alt\\glic_discovery_sas31",
+      "sha256": "f4c685c1d203388e26f1a3e309a4d1e91bc02a2cdd0e48a3cd3414809c95c915",
+      "bytes": 109007,
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence"
+    },
+    {
+      "url": "https://faropublico.es/licitaciones/38d13d42-6045-4f6a-b68d-054c79f00a60",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://faropublico.es/licitaciones/38d13d42-6045-4f6a-b68d-054c79f00a60",
+      "file": "data\\raw\\regional_alt\\glic_discovery_tur_datalake",
+      "sha256": "c05ace4f01141af21e82509b54a39f092107126a2ad2b0b2679fa36f35218697",
+      "bytes": 171629,
+      "outcome": "unrelated_discovery_page_discarded",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false
+    },
+    {
+      "url": "https://contratacionpublica.aragon.es/licitaciones/visor/licitaciones/listado",
+      "file": "data\\raw\\regional_alt\\glic_followup_observation",
+      "checked_on": "2026-12-02",
+      "capture_kind": "browser_observation",
+      "sha256": "a976c66a7f72222b8063c2295e50a3517de6083ddbba360d023224357e0605e2",
+      "bytes": 145094
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=KK169PSVaaFkl3%2BLBnAmyFJ2gFlHG1jSs0d94srOK8xGRGhDe4MEI7UvNqvXmr%2FOQZCC4fMnDxXwBNKTAfRM0uwCxT4KB0XqJvRrheI88cWHAj0WEJrB5sP7amrh2jBD&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=KK169PSVaaFkl3%2BLBnAmyFJ2gFlHG1jSs0d94srOK8xGRGhDe4MEI7UvNqvXmr%2FOQZCC4fMnDxXwBNKTAfRM0uwCxT4KB0XqJvRrheI88cWHAj0WEJrB5sP7amrh2jBD&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+      "file": "data\\raw\\regional_alt\\glic_hap32_official_pdf",
+      "sha256": "63a4a49498a82d0b131b764cdbbe7506dcd95770a5fa56665802d9156939d130",
+      "bytes": 85407
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6IyMMpsHbSX9KRe8e5D6vZzYTcy7dGOovc/5S4s7NHOOhgN61LQyyMatxpPYtuDc6vQP3zPZCXmbT5P/OJdGNLYKXOxr8H1oPKwepleLHMZ7QB3HKyQaFUExmUVQCerk",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=6IyMMpsHbSX9KRe8e5D6vZzYTcy7dGOovc/5S4s7NHOOhgN61LQyyMatxpPYtuDc6vQP3zPZCXmbT5P/OJdGNLYKXOxr8H1oPKwepleLHMZ7QB3HKyQaFUExmUVQCerk",
+      "file": "data\\raw\\regional_alt\\glic_iaga_initial_html",
+      "sha256": "43c6cfec90aab18972444f116b570d336ee23cc82bb9d9a1027fbf3c05371e87",
+      "bytes": 24746
+    },
+    {
+      "url": "https://contratacionpublica.aragon.es/licitaciones/visor/main.e1632f4f96763f53.js",
+      "file": "data\\raw\\regional_alt\\glic_main",
+      "checked_on": "2026-12-01",
+      "sha256": "c0802c1cc60e6769101bf3ccec0b352ce954fc86f80b91b835c75801cdd9120f",
+      "bytes": 1242647
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7JSnxwSzgtLVZOhw5cN0Stmaz6U7mvbGpX3bICxo6dW5JlBylECvfXYitboNv6ymQ4qoHQ7%2BI3Zj%2BJbzUBWj8VT3DjOEdZDm0uuILVrBB0n3GVhXrFFqN7yFncy7YfRK",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=7JSnxwSzgtLVZOhw5cN0Stmaz6U7mvbGpX3bICxo6dW5JlBylECvfXYitboNv6ymQ4qoHQ7%2BI3Zj%2BJbzUBWj8VT3DjOEdZDm0uuILVrBB0n3GVhXrFFqN7yFncy7YfRK",
+      "file": "data\\raw\\regional_alt\\glic_official_doc_FA-2026-20009",
+      "sha256": "4f64b2ee235db7b1cc7c3b4b98fd2a7a482c89971cb3d2f45a6611cb373bd5fe",
+      "bytes": 20788
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=prxAgBYDYEtzbVlyxct6fCRUPXtDJc1zhVg3DbiltpHuQVm1I1Z5pTUVl9QQ4cNWzKmC39vtNTXiQ94YAlP2WZP4ziLw9xjZHBChz0tDoif3GVhXrFFqN7yFncy7YfRK&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=prxAgBYDYEtzbVlyxct6fCRUPXtDJc1zhVg3DbiltpHuQVm1I1Z5pTUVl9QQ4cNWzKmC39vtNTXiQ94YAlP2WZP4ziLw9xjZHBChz0tDoif3GVhXrFFqN7yFncy7YfRK&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D",
+      "file": "data\\raw\\regional_alt\\glic_official_doc_HAP-2025-20043",
+      "sha256": "d95dd44c56b78e7e0383afe79017bd85e100edeba51d4c800ab5a3957e9d9aae",
+      "bytes": 21008
+    },
+    {
+      "url": "https://contrataciondelestado.es/wps/PA_PortletsPlace/servlet/PrevisualizarSelloTiempo?codicedoc_id=1616105495&codicenot_id=null&anexoEVL_id=null&anexoBP_id=null",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/wps/PA_PortletsPlace/servlet/PrevisualizarSelloTiempo?codicedoc_id=1616105495&codicenot_id=null&anexoEVL_id=null&anexoBP_id=null",
+      "file": "data\\raw\\regional_alt\\glic_official_doc_IAGA-2025-20005",
+      "sha256": "6fc85cfcba4a59d570da35966fa67bf52a10354c21edda57afaa54b7f57df560",
+      "bytes": 7466
+    },
+    {
+      "url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fq0OvibZoeIwYTJJ03sHog%3D%3D",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Fq0OvibZoeIwYTJJ03sHog%3D%3D",
+      "file": "data\\raw\\regional_alt\\glic_official_sample",
+      "sha256": "53f462f78e144db8868f5c07574cbb2fde60153126dc972757daea3e9a0d2b5d",
+      "bytes": 245,
+      "outcome": "waf_request_rejected_not_notice"
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100",
+      "file": "data\\raw\\regional_alt\\glic_public_page_0",
+      "sha256": "c1906ea33c2749ec187f8ca270abd97ba1dd5750b7ba15848f03a9a26669e5fe",
+      "bytes": 129853
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=aplic",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=aplic",
+      "file": "data\\raw\\regional_alt\\glic_query_aplic",
+      "sha256": "0cd1e93e7acec7a591f2c1281ee7254d99581b82f04c73fa2f26723a02a8300d",
+      "bytes": 24030
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=automat",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=automat",
+      "file": "data\\raw\\regional_alt\\glic_query_automat",
+      "sha256": "436a58dba520e23a3d4c9fa677e3018fbfb20adaeb711a08aa3a406bb670551b",
+      "bytes": 1585
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=desarroll",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=desarroll",
+      "file": "data\\raw\\regional_alt\\glic_query_desarroll",
+      "sha256": "f0b17bf2084fb91b1e3c54c50280d150b893d0c7159bd25ed46b469322d970c4",
+      "bytes": 13329
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=evol",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=evol",
+      "file": "data\\raw\\regional_alt\\glic_query_evol",
+      "sha256": "6d9862f99cf72d6086797380f3c848d3cae0a6b9b782eab633111925df958d4f",
+      "bytes": 12816
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=implant",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=implant",
+      "file": "data\\raw\\regional_alt\\glic_query_implant",
+      "sha256": "6f308d4586066e65262f841d63234e5db6973e6c3a5c91361130a207f0ad47d2",
+      "bytes": 5180
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=inform",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=inform",
+      "file": "data\\raw\\regional_alt\\glic_query_inform",
+      "sha256": "f0b00acd19830738d94b21a73bf5c4365f299398f18ec5f893e9a0f6aad24bad",
+      "bytes": 21549
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=integra",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=integra",
+      "file": "data\\raw\\regional_alt\\glic_query_integra",
+      "sha256": "6e0a630ed143a8baf2c1d4eded7ced74d0442dd994352e0304c88e0203de8304",
+      "bytes": 28362
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=intelig",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=intelig",
+      "file": "data\\raw\\regional_alt\\glic_query_intelig",
+      "sha256": "d65178ea0dc9a1ccbdd34c6ddc15d6ecd5666bf890d46050143e90e8860833c6",
+      "bytes": 5098
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=plataform",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=plataform",
+      "file": "data\\raw\\regional_alt\\glic_query_plataform",
+      "sha256": "29d87012dbf8a98d782a0a3a27ffb4da5fa0e6b163d2e7fa4ddd0096e8babe43",
+      "bytes": 20712
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=software",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=software",
+      "file": "data\\raw\\regional_alt\\glic_query_software",
+      "sha256": "05e8ec66410b3e117e4dc829f16e2b26181dc8cf7c284e27b2a8d1e98a0c8df5",
+      "bytes": 13865
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=web",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=100&denominacion=web",
+      "file": "data\\raw\\regional_alt\\glic_query_web",
+      "sha256": "6cc50c5547f9f8dc57c6c344417e285c501c8a893638d7b48088d082a5156d23",
+      "bytes": 10998
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5422/traza",
+      "checked_on": "2026-12-02",
+      "status": 204,
+      "final_url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/5422/traza",
+      "file": "data\\raw\\regional_alt\\glic_trace_5422",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "outcome": "empty_response_not_publication_evidence"
+    },
+    {
+      "url": "https://www.turismodearagon.com/wp-content/uploads/2026/01/ListaContratos2025TurismoAragonV2.pdf",
+      "file": "data\\raw\\regional_alt\\glic_turismo_register_pdf",
+      "checked_on": "2026-12-02",
+      "transport": "Windows certificate store; certificate validation enabled",
+      "sha256": "c002edd6e4a25198880097cf1f5a9c4674ad48e70c0280df747c3a7195ee5e57",
+      "bytes": 58367
+    },
+    {
+      "url": "https://contratacionpublica.aragon.es/licitaciones/visor/licitaciones/listado",
+      "file": "data\\raw\\regional_alt\\glic_visor_html",
+      "checked_on": "2026-12-01",
+      "sha256": "073a60569965469ae51565e73be43669f3c66ab79f739f24f6e9e34d66c0122d",
+      "bytes": 35078
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=om5mfJ0MKlrA3ONmYu5%2BylNrgVgAYD3xVl1vcjBMa4GfW4chSpe02Ryc6T/Ao3VUR7QYpc91vlxOC3wwQgK3HI3f%2BgqXP2oNJtO7xWbBsgoC1/zDIE0Kw/PWNnLS0Z0z",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=om5mfJ0MKlrA3ONmYu5%2BylNrgVgAYD3xVl1vcjBMa4GfW4chSpe02Ryc6T/Ao3VUR7QYpc91vlxOC3wwQgK3HI3f%2BgqXP2oNJtO7xWbBsgoC1/zDIE0Kw/PWNnLS0Z0z",
+      "file": "data\\raw\\regional_alt\\inaem49_pcap",
+      "sha256": "7754e9c23088b6997f7710faf4afc85c5e43073cd5f8f928d3cd83025171b94e",
+      "bytes": 1042468,
+      "origin_xml_capture": "inaem56_pliego_xml",
+      "declared_sha1_base64": "Ht2SbHVmv4i3okjD8FQ4aRcQXxw=",
+      "declared_hash_verified": true,
+      "document_reference_inside": "INAEM-2026-MN-00049"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v8aWgqjiBQ/0XLtMkCSAcKYR6P1C4Q6hu5gcsS4c0/iWsHFqwFH1n%2B9Y/AxUYmAMuwPco7klTkW9MUT14dG/Hk4/iITOl2MKI5fCzVWQW8S1aXEvq3KHa/AEHgtDrQw0",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=v8aWgqjiBQ/0XLtMkCSAcKYR6P1C4Q6hu5gcsS4c0/iWsHFqwFH1n%2B9Y/AxUYmAMuwPco7klTkW9MUT14dG/Hk4/iITOl2MKI5fCzVWQW8S1aXEvq3KHa/AEHgtDrQw0",
+      "file": "data\\raw\\regional_alt\\inaem49_ppt",
+      "sha256": "e68527c3b42e7b080026b241aee910857742ea13d1e2a0e467493c3800227d4b",
+      "bytes": 803005,
+      "origin_xml_capture": "inaem56_pliego_xml",
+      "declared_sha1_base64": "PQ+wEdabNPtGwIOxP2rMHQBkGQo=",
+      "declared_hash_verified": true,
+      "document_reference_inside": "PPT acciones formativas INAEM Teruel, firmado 03/07/2026"
+    },
+    {
+      "url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rxcgB/CNiJNoHLVVkj6fz1UOeJJ2PxtAxgiUCYQf/aD2os939ULXIrhsrQc/C6fAZolSjFKcBo1FOdEdtgZclXiQbqEysKrlreNd0G8jyED6CYyL7SIrUOBFfNf52ZqA",
+      "checked_on": "2026-12-02",
+      "status": 200,
+      "final_url": "https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=rxcgB/CNiJNoHLVVkj6fz1UOeJJ2PxtAxgiUCYQf/aD2os939ULXIrhsrQc/C6fAZolSjFKcBo1FOdEdtgZclXiQbqEysKrlreNd0G8jyED6CYyL7SIrUOBFfNf52ZqA",
+      "file": "data\\raw\\regional_alt\\inaem56_pliego_xml",
+      "sha256": "5509525496beed61aaa98dd7296062d3d7a52d3eb46179146bddbab9ec51ee5c",
+      "bytes": 27113
+    },
+    {
+      "url": "https://www.itccanarias.org/web/es/perfil-del-contratante",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.itccanarias.org/web/es/perfil-del-contratante",
+      "file": "data\\raw\\regional_alt\\itc_profile",
+      "sha256": "8bc4369edf1f368c42d4d595c8ee2b656bf294e3631d35974d580f506f3f08ce",
+      "bytes": 120243
+    },
+    {
+      "url": "https://bomemelilla.es/bome/BOME-B-2026-6434",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://bomemelilla.es/bome/BOME-B-2026-6434",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\melilla_bome",
+      "sha256": "6a8a82018f5de3aa6aac4cececad3277ec8a350aac4f0d6cf3ff120c1acafb0e",
+      "bytes": 67747
+    },
+    {
+      "url": "https://bomemelilla.es/bome/BOME-B-2026-6434/articulo/1315",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://bomemelilla.es/bome/BOME-B-2026-6434/articulo/1315",
+      "file": "data\\raw\\regional_alt\\melilla_council",
+      "sha256": "c4a3178d19fea25293b664181088648d03977372a2f72e1ce6834150cca3f281",
+      "bytes": 19258
+    },
+    {
+      "url": "https://www.borm.es/scripts/app.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.borm.es/scripts/app.js",
+      "file": "data\\raw\\regional_alt\\murcia_app",
+      "sha256": "605604e102183c4850b344a75f7ceee5300fa3ed86cd0acbcbc6fae44586c5b1",
+      "bytes": 26175
+    },
+    {
+      "url": "https://www.borm.es/scripts/boletines/factories/boletinFactory.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.borm.es/scripts/boletines/factories/boletinFactory.js",
+      "file": "data\\raw\\regional_alt\\murcia_boletin_factory",
+      "sha256": "29c5edbcba7ef862b70f9d3192e89b96d25d9eea0b5acbcf20067d45bddbcf52",
+      "bytes": 1144
+    },
+    {
+      "url": "https://www.borm.es/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://www.borm.es/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\murcia_borm",
+      "sha256": "a791128e97fa4c6c65e5f998d99c3eddfbad5b6ca29c374872f526e7f41d73de",
+      "bytes": 11368
+    },
+    {
+      "url": "https://www.borm.es/scripts/calendario/factories/calendarioFactory.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.borm.es/scripts/calendario/factories/calendarioFactory.js",
+      "file": "data\\raw\\regional_alt\\murcia_calendar_factory",
+      "sha256": "5ab7aac9a2a5b5e0d596443a00cdd62c9a313be3a18573f1ba6a75565bf88bf5",
+      "bytes": 330
+    },
+    {
+      "url": "https://www.borm.es/services/boletin/fecha/24-11-2026/sumario",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://validate.perfdrive.com/?ssa=70a1481b-b012-4ff9-a6e6-0cbcf36712bd&ssb=07778255463&ssc=https%3A%2F%2Fwww.borm.es%2Fservices%2Fboletin%2Ffecha%2F24-11-2026%2Fsumario&ssi=7f825b08-di4q-4d98-a232-59ff382c93f9&ssk=botmanager_support@radware.com&ssm=64572138285219797104894162880984&ssn=cf8e533464c458845de1763ec5e61b3eb2e4964d3367-691e-4a05-abf123&sso=7b45a3e5-f505aa0cc748b08a9a181bd76bed95188be8881852b7687e&ssp=17134815761796161371179617315144126&ssq=55466635100670188020751006342560004007924&ssr=MjEyLjIyNS4xODYuMTY2&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJfX3V6bWYiOiI3ZjkwMDA5NjRkMzM2Ny02OTFlLTRhMDUtYTNlNS1mNTA1YWEwY2M3NDgxLTE3OTYxNTEwMDY1MDIwLTAwNDk1MThjZmZlMGU0NjdmMDIxMCIsInV6bXgiOiI3ZmMwMDAxOWFiNjQ2NC1kNGEyLTRhMzUtYTMwOC1lNzQxNTk3ZDE0ZTkxLTE3OTYxNTEwMDY1MDIwLTAxMDVkMDAxMjI2YzFkODRkMTYxMCIsInJkIjoiYm9ybS5lcyJ9",
+      "file": "data\\raw\\regional_alt\\murcia_day",
+      "sha256": "b44c51d18cd9cdc00b83ef10ac52f9ff5d5a7818aa0eba189a06b53e92153d98",
+      "bytes": 15081,
+      "outcome": "blocked_captcha"
+    },
+    {
+      "url": "https://www.borm.es/services/boletin/ano/2026/numero/272/pdf",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://validate.perfdrive.com/?ssa=fc6f1ae7-ce2b-4a29-953a-e4f76136c95e&ssb=93753288602&ssc=https%3A%2F%2Fwww.borm.es%2Fservices%2Fboletin%2Fano%2F2026%2Fnumero%2F272%2Fpdf&ssi=fa599f4b-di4q-438d-93d5-d0deaaad57d8&ssk=botmanager_support@radware.com&ssm=36529954375094512108865927623122&ssn=cc59161a641ae568195bf57747224e37fff7c743d9e4-2bda-4bb5-a208dd&sso=1fa52550-6fe1088697f833bf8da248377603e285ba560d638bb29ef0&ssp=77324016961796152826179612268973635&ssq=93105335138789879391351387899402977551264&ssr=MjEyLjIyNS4xODYuMTY2&sst=Python-urllib/3.14&ssu=&ssv=&ssw=&ssx=eyJ1em14IjoiN2ZjMDAwMWUzZTM3OGItNGRiOC00NWE5LTkwNzUtNTEwMGVjNGMyZTVkMS0xNzk2MTUxMzg3ODM0MC0wMTA2ZWI4MjI0ODMwZjdiYzc3MTAiLCJfX3V6bWYiOiI3ZjkwMDBjNzQzZDllNC0yYmRhLTRiYjUtYTU1MC02ZmUxMDg4Njk3ZjgxLTE3OTYxNTEzODc4MzQwLTAwNDIyYzVhYWEyNThjODQ4NjExMCIsInJkIjoiYm9ybS5lcyJ9",
+      "file": "data\\raw\\regional_alt\\murcia_day_pdf",
+      "sha256": "a4202114844f7bd547cff6e06049f02ddb369b6a201b65b77de510a192ebd788",
+      "bytes": 15080,
+      "outcome": "blocked_captcha_not_pdf"
+    },
+    {
+      "url": "https://www.borm.es/scripts/sumario/factories/sumarioFactory.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.borm.es/scripts/sumario/factories/sumarioFactory.js",
+      "file": "data\\raw\\regional_alt\\murcia_factory",
+      "sha256": "585494628bab376a0d591c6c476bde2e6b62d9a8b2c22845d192f4f1a3c1f1d7",
+      "bytes": 310
+    },
+    {
+      "url": "https://www.borm.es/scripts/sumario/controllers/sumarioController.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.borm.es/scripts/sumario/controllers/sumarioController.js",
+      "file": "data\\raw\\regional_alt\\murcia_sumario_controller",
+      "sha256": "c24635291e62fd5a394570e3dbcda239d7559543fb3cb725adf4a99b78f25150",
+      "bytes": 3644
+    },
+    {
+      "url": "https://www.borm.es/services/boletin/ano/2026/numero/272/pdf",
+      "file": "data\\raw\\regional_alt\\murcia_web_observation",
+      "checked_on": "2026-12-01",
+      "capture_kind": "web_tool_observation",
+      "sha256": "e2bbe342c39b6e69cb359f4c65051f0f35c98e97ee5956baadb077a339070fc9",
+      "outcome": "summary_reviewed",
+      "bytes": 592
+    },
+    {
+      "url": "https://administracion.gob.es/pag_Home/espanaAdmon/boletinesYLegislacion/BO_Diputaciones.html",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://administracion.gob.es/espanaadmon/boletinesylegislacion/boletinesoficiales/bo-diputaciones",
+      "file": "data\\raw\\regional_alt\\provincial_directory",
+      "sha256": "5d36730f5763805b2091f17167a97b80eae374c78b9e2384b4de2e73d8684faf",
+      "bytes": 105018
+    },
+    {
+      "url": "https://www.sodercan.es/perfil-de-contratante/contrataciones-de-sodercan/",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.sodercan.es/perfil-de-contratante/contrataciones-de-sodercan/",
+      "file": "data\\raw\\regional_alt\\sodercan_calls",
+      "sha256": "b35eedd22ff8857a3f3cad9883bc0471ca56e6d89d9ff94ad08613c133af83ce",
+      "bytes": 258033
+    },
+    {
+      "url": "https://www.sodercan.es/perfil-de-contratante/",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.sodercan.es/perfil-de-contratante/",
+      "file": "data\\raw\\regional_alt\\sodercan_profile",
+      "sha256": "cf1a806e0998d0458bdb105d75953e9d3217bda2377df16465da37cf9e64e45a",
+      "bytes": 255458
+    },
+    {
+      "url": "https://dogv.gva.es/dogv-portal/dogv?date=2026-11-24&lang=es",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://dogv.gva.es/dogv-portal/dogv?date=2026-11-24&lang=es",
+      "file": "data\\raw\\regional_alt\\valencia_day_api",
+      "sha256": "591c6ef2996d49f63f6dc75554ea582e7dfd86e193fe86eef2567b78bd364c6e",
+      "bytes": 42897,
+      "outcome": "valid_summary_date_61_records"
+    },
+    {
+      "url": "https://dogv.gva.es/es/sumari-del-dogv?fecha=20261124",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "final_url": "https://dogv.gva.es/es/inici/",
+      "status": 200,
+      "file": "data\\raw\\regional_alt\\valencia_dogv",
+      "sha256": "be68b902f9bf22f5902538355cd3d7eb3ac15e7e997c550a8b1deea35b5e715f",
+      "bytes": 127007,
+      "outcome": "html_shell_not_day_results"
+    },
+    {
+      "url": "https://dogv.gva.es/dogv-portal-frontend/es",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://dogv.gva.es/dogv-portal-frontend/es",
+      "file": "data\\raw\\regional_alt\\valencia_frontend",
+      "sha256": "4e700f438665c04cdda266c86c1e91d593468a5df23105e698ca9f7608f6e7df",
+      "bytes": 3695
+    },
+    {
+      "url": "https://dogv.gva.es/dogv-portal-frontend/main.2de782d451d4153cb7a7.js",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://dogv.gva.es/dogv-portal-frontend/main.2de782d451d4153cb7a7.js",
+      "file": "data\\raw\\regional_alt\\valencia_main",
+      "sha256": "335e1b1ce50708158a0f5c9feec4092da744db6f29f9caddf8c32897b31c6c34",
+      "bytes": 1493837
+    },
+    {
+      "url": "https://www.zaragoza.es/web/espacio-de-datos/servicio/catalogo/147",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.zaragoza.es/web/espacio-de-datos/servicio/catalogo/147",
+      "file": "data\\raw\\regional_alt\\zaragoza_catalog",
+      "sha256": "2df0eea75d2a10cce342b9ceb950bd63ce56b532a8417c7dea8f836d29d45318",
+      "bytes": 116102
+    },
+    {
+      "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica.json?rows=5",
+      "headers": {
+        "Accept": "application/json"
+      },
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/;jsessionid=LwQy9NZXglufws2g0ipqpv3PsrrQXx-jnj54YVY_D187zgpmKDdY!1485469987",
+      "file": "data\\raw\\regional_alt\\zaragoza_json",
+      "sha256": "1b8e38858ab5968fdad3a786e5158bb9bd95ec65ac305bada3419a16f357c445",
+      "bytes": 129272,
+      "outcome": "html_not_json"
+    },
+    {
+      "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/list.json?rows=2000",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/list.json?rows=2000",
+      "file": "data\\raw\\regional_alt\\zaragoza_list",
+      "sha256": "f3e6e4e301ded0c94d15d27db99a3666a37beab35dcc60885199d561adeb3361",
+      "bytes": 1182098,
+      "outcome": "only_open_procedures_115"
+    },
+    {
+      "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica.json?rows=5",
+      "checked_on": "2026-12-01",
+      "status": 200,
+      "final_url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/;jsessionid=KVYy9DxaZe71emV5hwJgFfByDXSDjAXkSv4THWuOBvoLXgkZ3u5Q!1485469987",
+      "file": "data\\raw\\regional_alt\\zaragoza_sample",
+      "sha256": "0898415b685c7063e6dfe16e853d17e5db1a5739dc3bb5ac4e144414af9bef66",
+      "bytes": 129272,
+      "outcome": "html_not_json"
+    }
+  ],
+  "coverage_failures": [
+    {
+      "url": "https://contratacionpublica.aragon.es/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "error": "HTTP Error 503: Service Unavailable",
+      "resolution": "Visor /licitaciones/visor/licitaciones/listado accesible; API pública consultada.",
+      "resolved_by": "browser_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\aragon_glic.meta.json"
+    },
+    {
+      "url": "https://miprincipado.asturias.es/bopa-sumario?p_p_id=pa_sede_bopa_web_portlet_SedeBopaSummaryWeb&p_p_lifecycle=0&p_r_p_summaryDate=24%2F11%2F2026&p_r_p_summaryIsSearch=false",
+      "checked_on": "2026-12-01",
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1081)>",
+      "metadata_file": "data\\raw\\regional_alt\\asturias_bopa.meta.json"
+    },
+    {
+      "url": "https://www.jgpa.es/perfil-de-contratante",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "resolution": "Perfil accesible por navegador; primera página revisada.",
+      "resolved_by": "browser_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\asturias_junta.meta.json"
+    },
+    {
+      "url": "https://licita.asturias.es/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "error": "HTTP Error 403: Forbidden",
+      "resolution": "Consulta pública Vortal por navegador, estado Todos y publicación 24/11.",
+      "resolved_by": "browser_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\asturias_licita.meta.json"
+    },
+    {
+      "url": "https://www.dipsegovia.es/bop?p_p_id=as_asac_asset_search_AssetSearchInstancePortlet_INSTANCE_r0jAmqbO3Q75&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal&p_r_p_endDate=30/11/2026&p_r_p_startDate=01/11/2026",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "resolution": "Calendario mensual consultado mediante navegador y herramienta web.",
+      "resolved_by": "bop_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\bop_segovia_month.meta.json"
+    },
+    {
+      "url": "https://www.dipsegovia.es/bop",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "resolution": "Calendario mensual consultado mediante navegador y herramienta web.",
+      "resolved_by": "bop_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\bop_segovia_root.meta.json"
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/11/24/",
+      "checked_on": "2026-12-01",
+      "method": "GET",
+      "error": "HTTP Error 500: 500",
+      "resolution": "Ruta boletin.do?fechaBoletin=24/11/2026 accesible.",
+      "resolved_by": "browser_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\cyl_bocyl.meta.json"
+    },
+    {
+      "url": "https://bocyl.jcyl.es/boletines/2026/11/24/pdf/BOCYL-S-24112026.pdf",
+      "checked_on": "2026-12-01",
+      "error": "HTTP Error 500: 500",
+      "resolution": "PDF correcto BOCYL-S-24112026-227.pdf descargado.",
+      "resolved_by": "browser_followup_observation",
+      "metadata_file": "data\\raw\\regional_alt\\cyl_day_pdf.meta.json"
+    },
+    {
+      "url": "https://www.cefca.es/cefca_es/contrato?origin=3",
+      "checked_on": "2026-12-02",
+      "error": "<urlopen error [WinError 10060] Se produjo un error durante el intento de conexión ya que la parte conectada no respondió adecuadamente tras un periodo de tiempo, o bien se produjo un error en la conexión establecida ya que el host conectado no ha podido responder>",
+      "metadata_file": "data\\raw\\regional_alt\\glic_cefca_profile.meta.json"
+    },
+    {
+      "url": "https://contratos.gobierto.es/licitaciones/4980542",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_adp.meta.json"
+    },
+    {
+      "url": "https://contratos.gobierto.es/licitaciones/4911803",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_datalake.meta.json"
+    },
+    {
+      "url": "https://licto.es/licitaciones/aragon/zaragoza/servicios-de-desarrollo-de-un-datalake-semantico-turistico-zaragoza",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_datalake2.meta.json"
+    },
+    {
+      "url": "https://contratacionabierta.es/licitacion/509623",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "resolution": "Enlace oficial recuperado con navegador; anuncio y sello contrastados.",
+      "resolved_by": "glic_followup_observation",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_iaga.meta.json"
+    },
+    {
+      "url": "https://licto.es/licitaciones/aragon/zaragoza/mantenim-aplicaciones-farmacia-dietetica-y-onco-zaragoza",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_onco.meta.json"
+    },
+    {
+      "url": "https://ayudascan.com/licitacion/5150762-plataforma-de-rehabilitacion-y-telerehabilitacion-en-el-sas",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 403: Forbidden",
+      "capture_kind": "external_discovery_only",
+      "independent_coverage": false,
+      "outcome": "discovery_link_only_not_final_evidence",
+      "metadata_file": "data\\raw\\regional_alt\\glic_discovery_rehab.meta.json"
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/licitaciones/12643/detalle-licitacion",
+      "checked_on": "2026-12-02",
+      "error": "HTTP Error 401: ",
+      "metadata_file": "data\\raw\\regional_alt\\glic_inaem49_public_link.meta.json"
+    },
+    {
+      "url": "https://bcdga-core-licitaciones.apps.pro.aragon.es/api/v1/public/contrato/?page=0&size=2000",
+      "checked_on": "2026-12-01",
+      "error": "The read operation timed out",
+      "metadata_file": "data\\raw\\regional_alt\\glic_public_list.meta.json"
+    },
+    {
+      "url": "https://www.zaragoza.es/sede/servicio/contratacion-publica/ocds/tender/list.json?rows=2000",
+      "checked_on": "2026-12-01",
+      "error": "HTTP Error 404: Not Found",
+      "metadata_file": "data\\raw\\regional_alt\\zaragoza_ocds.meta.json"
+    }
+  ]
+}

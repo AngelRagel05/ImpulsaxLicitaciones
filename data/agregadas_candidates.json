@@ -1,0 +1,1853 @@
+{
+  "date": "2026-11-24",
+  "entries_scanned": 24245,
+  "candidates": [
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20985149",
+      "expediente": "ACJ-2027-4",
+      "title": "Servicio de organización y realización de actividades escolares para centros educativos a los albergues de la Red Joven de Albergues de Cataluña (XANASCAT) para los años 2027 y 2028.",
+      "buyer": "Agència Catalana de la Joventut",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/5f4281d5-d4d7-4353-9af2-4e7bf9e4ae48/300950425",
+      "cpv": [
+        "55243000"
+      ],
+      "budget_ex_vat": "1300815.19",
+      "budget_total": null,
+      "estimated_value": "1300815.19",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-25T14:05:28.345+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-21",
+      "deadline_time": "10:00:19",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCA_ACJ-2027-Curs Escolar.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302839204/8F56501DC8167F36B7085993A3A4361B"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPT ACTIVITATS ESCOLARS_ACJ-2027-4.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302839205/964DDEE5DAA4B869CF29A4E7F480CE6A"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997806",
+      "expediente": "ARC-2027-48",
+      "title": "Contratación de los servicios de dinamización, mantenimiento informático y servicio de helpdesk de la Plataforma de Simbiosis Industrial de Cataluña.",
+      "buyer": "Agència de Residus de Catalunya",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/ee9458f7-78e0-491f-ac53-42ec37f08a92/300946741",
+      "cpv": [
+        "72267000",
+        "90713000"
+      ],
+      "budget_ex_vat": "125000",
+      "budget_total": null,
+      "estimated_value": "500000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T06:01:45.850+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CN",
+          "media": "DOUE",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-23",
+      "deadline_time": "14:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "7_ARC-2027-48 Plec Administraitu_castellà_signat.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302825666/E8BDA6F6D8831341FC65DADB3D121385"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "5_ARC-2027-48 Plec Tècnic_cast_signed.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302825678/831667C9F574F732823D25D7495A6FF1"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997672",
+      "expediente": "LA10255",
+      "title": "L'objecte d'aquest Plec consisteix en establir els pactes i condicions definidors dels drets i obligacions que regeixen la preparació, adjudicació, desenvolupament, efectes i extinció del contracte del servei analític de suport al laboratori d'Aigües de Mataró SA, laboratori municipal.",
+      "buyer": "Aigües de Mataró, SA",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/8dea00ad-6b22-491e-9f20-4db9906c69eb/300948245",
+      "cpv": [
+        "71900000"
+      ],
+      "budget_ex_vat": "145873",
+      "budget_total": null,
+      "estimated_value": "291746",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:03:09.902+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2027-01-11",
+      "deadline_time": "14:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "Plec de Clàusules Administratives.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831176/B38E0B8E3CBD9953F07247EC18343119"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Plec de Prescripcions Tècniques .pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833204/1FF802F5AF81DAD50A5D0218B18E2847"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997774",
+      "expediente": "CONTRACTACIO-SERV/2026000034",
+      "title": "La integració social de les persones amb discapacitat i/o malaltia mental és un dret constitucional i correspon als poders públics portar a terme polítiques que eliminin les barreres que l’impedeixen o la dificulten. L'Àrea de Serveis Socials i Dependència informa, assessora i tramita recursos a les persones amb discapacitat i, en el cas que siguin menors d'edat o estiguin incapacitats, als seus familiars. Les demandes d'accés a l'oci o al lleureinclusiu no queden garantides amb la intensitat desitjable, motiu pel qual és indicat oferir aquest servei a les persones i famílies que el puguin necessitar.",
+      "buyer": "Ajuntament de Castelldefels",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/99683cb0-466d-4a18-86b3-6ae18ecd7709/300945677",
+      "cpv": [
+        "85300000",
+        "85311200"
+      ],
+      "budget_ex_vat": "229758.85",
+      "budget_total": null,
+      "estimated_value": "510807.36",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T10:09:01.949+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "23:59:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302823420/65BE122D5D56DBF897FF0F5398157676"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Plec_de_prescripcions_tecniques.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302823422/1C9023ABC65BDF097A112DE0FD60D58D"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997646",
+      "expediente": "ESP/2026/738",
+      "title": "L'objecte del present contracte de serveis és la prestació d'un servei de gestió consistent en la realització de tasques d'administració, taquillatge i guarda-roba a les piscines municipals de Sabadell i manteniment de l'aigua del vas de La Bassa.\nL'àmbit d'actuació del contracte inclou les instal·lacions següents:\n-Complex esportiu municipal de Olímpia\n-Piscina Municipal del Poliesportiu de Can Marcet.\n-Piscina Municipal del Parc del Nord.\n-Piscina del Complex Esportiu Municipal Sabadell Sud.\n-La Bassa.\nLa finalitat del contracte és garantir el servei de piscines d'estiu en relació amb la venta d'entrades a les taquilles de les piscines, la realització de tasques administratives pròpies de la campanya d'estiu i la\nneteja de l'aigua del vas de la Bassa, mitjançant la prestació d'un servei especialitzat i continuat. Aquest servei haurà de contribuir activament a la prestació del servei públic de les Piscines Municipals de Sabadell, vetllant pel compliment de les normativa vigent en la matèria així com del reglament municipal i actuant de manera immediata davant qualsevol incidència que es pugui produir.\nEn aquest sentit, l'empresa adjudicatària haurà de posar a disposició els mitjans personals i materials necessaris per a la prestació del contracte disposant de personal capacitat per desenvolupar les funcions pròpies del servei, així com dels recursos tècnics i organitzatius necessaris per garantir una correcta prestació del servei.\nLa descripció detallada del servei, així com la resta de requeriments amb les que caldrà executar-lo, es recullen al Plec de Prescripcions Tècniques Particulars. No obstant indicar que el servei haurà d'incloure:\n-Personal suficient destinat al conjunt de tores les instal·lacions en la totalitat del servei\n-Coordinador/a general localitzable durant tot l'horari de prestació dels serveis objecte del contracte.\n-Substitució immediata del personal destinat en la instal·lació en cas de necessita",
+      "buyer": "Ajuntament de Sabadell",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/39984bab-e95e-465e-b59f-05c47000685b/300945930",
+      "cpv": [
+        "92610000"
+      ],
+      "budget_ex_vat": "419415.4",
+      "budget_total": null,
+      "estimated_value": "503298.48",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:08:48.458+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "23:59:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP i Annexos.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302834342/1BCDC80D33B02EC20BC47E8CF21ABD5A"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Plec prescripcions tècniques.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302834343/9B52D4A80DE4D18E202FDE38F7E878D8"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997747",
+      "expediente": "BMG_2026-03-EQUI",
+      "title": "Suministro, instalación y puesta en funcionamiento de equipamiento para la ampliación de las capacidades de microscopía confocal",
+      "buyer": "Asociación Centro de Investigación Cooperativa en Biomateriales-CIC biomaGUNE-Director General",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso753322/es_doc/index.html",
+      "cpv": [
+        "38510000"
+      ],
+      "budget_ex_vat": "294500",
+      "budget_total": null,
+      "estimated_value": "294500",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T11:12:12.382+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-10-30",
+      "deadline_time": "14:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20924055",
+      "expediente": "601.2026.151",
+      "title": "Serveis de integració de noves càmeres al sistema de videovigilància i desenvolupament d’una plataforma de Pre-Producció del Projecte executiu d'implantació de videocàmeres a Plaça Reial a la ciutat de Barcelona (Agrupació 1.4)",
+      "buyer": "Barcelona d'Infraestructures Municipals SA",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/a4ddcf6f-8230-40f8-8d6f-dfd22cff7631/300949523",
+      "cpv": [
+        "35120000",
+        "51314000"
+      ],
+      "budget_ex_vat": "83048.26",
+      "budget_total": null,
+      "estimated_value": "99657.91",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T18:01:08.691+01:00",
+      "notices": [
+        {
+          "date": "2026-11-16",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_FORM"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261118_030037_2.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963276",
+      "expediente": "A/SUM-039764/2026",
+      "title": "El objeto del presente contrato es la adquisición estimada de 12.500 dosis de vacuna frente\na la polio para los años 2027-2028. Se administrará en los centros de vacunación autorizados\nde la Comunidad de Madrid, incluidos los centros de vacunación internacional, para\ncorrecciones de calendario infantil, en viajeros internacionales en caso de viajar a zonas\nespecíficas endémicas o epidémicas, en personal de laboratorio expuesto a poliovirus y en\npacientes con trasplante de progenitores hematopoyéticos.\nPor tratarse de suministros contemplados en el artículo 16.3.a) de la L.C.S.P., las cantidades\npropuestas para la adjudicación son estimadas y su entrega está condicionada a las\nnecesidades de la Dirección General de Salud Pública",
+      "buyer": "Consejería de Sanidad",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-vacuna-frente-poliomelitis-anos-2027-2028",
+      "cpv": [
+        "33651600"
+      ],
+      "budget_ex_vat": "115625",
+      "budget_total": null,
+      "estimated_value": "115625",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T10:41:29.226+01:00",
+      "notices": [
+        {
+          "date": "2026-11-19",
+          "media": "PCPCM – Perfil contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-19",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "pcap_ok.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/pcap_ok.pdf"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "ppt_ok.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-10/ppt_ok.pdf"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261120_030048_2.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997471",
+      "expediente": "PcPG/2026/829649",
+      "title": "CVI-2027-0001: Suministro sucesivo y por precio unitario de material de oficina y de imprenta para la Consellería de Vivienda y Planificación de Infraestructuras y sus entidades adscritas.",
+      "buyer": "Consellería de Vivenda e Planificación de Infraestruturas",
+      "url": "https://www.contratosdegalicia.gal/licitacion?N=829649",
+      "cpv": [
+        "22000000",
+        "30125100",
+        "30190000"
+      ],
+      "budget_ex_vat": "166000",
+      "budget_total": null,
+      "estimated_value": "164628.1",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-25T13:11:55.781+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "14:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997797",
+      "expediente": "2026/0052/071/09",
+      "title": "Contrato de servicios para gestión, creación de contenidos y dinamización digital de las webs y redes sociales de la Dirección de Cohesión Social.",
+      "buyer": "Diputación Foral de Bizkaia-Diputada Foral de Empleo, Inclusión Social e Igualdad",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expgebizkaia3663227/es_doc/index.html",
+      "cpv": [
+        "79341000"
+      ],
+      "budget_ex_vat": "190000",
+      "budget_total": null,
+      "estimated_value": "285000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T09:11:35.920+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CN",
+          "media": "DOUE",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-28",
+      "deadline_time": "12:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13989504&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPT + anexo tratamiento de datos personales.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13989506&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997551",
+      "expediente": "EJIE-2026-149",
+      "title": "Servicios de Mantenimiento Evolutivo del Sistema Registro General de Aguas de la Agencia Vasca del Agua para el periodo 2026-2028",
+      "buyer": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766541/es_doc/index.html",
+      "cpv": [
+        "72212481"
+      ],
+      "budget_ex_vat": "205811.14",
+      "budget_total": null,
+      "estimated_value": "205811.14",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-25T08:42:00.217+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "10:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "3- PCP URA RGA_2027 (1).pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14001215&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "2- PCT URA RGA_2027.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14001216&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_1.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997610",
+      "expediente": "EJIE-2026-154",
+      "title": "Suministro suscripciones para Productos Microsoft 2027.",
+      "buyer": "EJIE, S.A. - Sociedad Informática del Gobierno Vasco-Director General, Presidente, Vicepresidente del Consejo de Administración o Consejo de Administraci",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766539/es_doc/index.html",
+      "cpv": [
+        "48920000"
+      ],
+      "budget_ex_vat": "133391.4",
+      "budget_total": null,
+      "estimated_value": "133391.4",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-27T13:14:05.222+01:00",
+      "notices": [
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_CN"
+        },
+        {
+          "date": "2026-11-26",
+          "media": "Perfil del contratante",
+          "type": "DOC_CN"
+        },
+        {
+          "date": "2026-11-27",
+          "media": "Perfil del contratante",
+          "type": "DOC_CN"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "10:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "3- PCP Suministro Suscripción licencias Microsoft_2027.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14028561&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "2- PCT Suministro Suscripción licencias Microsoft_2027.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=14028562&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261127_030046.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261128_030105.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20772634",
+      "expediente": "E0065/2026",
+      "title": "Servicio soporte-consultoría EIZU-GEPEIZU",
+      "buyer": "Gobierno Vasco-Dirección de Gestión Económica y Recursos Generales",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752069/es_doc/index.html",
+      "cpv": [
+        "72222300"
+      ],
+      "budget_ex_vat": "108721.8",
+      "budget_total": null,
+      "estimated_value": "199872.4",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T09:12:04.588+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-10-23"
+        },
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP-E0065-2026.docx",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13992130&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "6- Pliego bases técnicas (1).pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13992131&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997794",
+      "expediente": "E0052/2026",
+      "title": "Asistencia técnica para la administración, soporte y evo Microfocus.",
+      "buyer": "Gobierno Vasco-Viceconsejería de Seguridad",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766086/es_doc/index.html",
+      "cpv": [
+        "72222300"
+      ],
+      "budget_ex_vat": "371900.82",
+      "budget_total": null,
+      "estimated_value": "619834.71",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T09:11:56.616+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP-SERVICIOS-PROC. CON NEGOCIACIÓN.docx",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991591&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "1. PBT - A.T.MICROFOCUS (1).pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991592&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997737",
+      "expediente": "AM 2023/149 (AMATI) (7-2026)",
+      "title": "Contrato Basado en el Acuerdo Marco suministro, respetuoso con el medio ambiente, de equipos portátiles de radiología para varias comunidades autónomas, centros del INGESA y organismos de la administración del estado.",
+      "buyer": "Hospital General Universitario Gregorio Marañón",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/contrato-basado-acuerdo-marco-suministro-respetuoso-medio-ambiente-equipos-35",
+      "cpv": [
+        "33100000"
+      ],
+      "budget_ex_vat": "112500",
+      "budget_total": null,
+      "estimated_value": "112500",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T11:56:16.581+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "PCPCM – Perfil contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997638",
+      "expediente": "OP.PC-FIB-22012.F1-L2 I AA-FIB-22012.F1",
+      "title": "Execució de les obres del Projecte Constructiu més l’annex d’actualització de la Supressió del pas a nivell PN08 i la integració urbana i ampliació de l’estació d’Igualada de la línia Llobregat-Anoia. Obra civil, via, catenària i integració urbana. Clau: PC- FIB-22012.F1-L2 i AA-FIB-22012.F1-L2",
+      "buyer": "Infraestructures de la Generalitat de Catalunya, SAU",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/5e46dfc3-c2a8-4936-b23b-74e668a8590c/300948952",
+      "cpv": [
+        "45234100"
+      ],
+      "budget_ex_vat": "459868.01",
+      "budget_total": null,
+      "estimated_value": "459868.01",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:09:24.649+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-28",
+      "deadline_time": "13:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "Plec clausules administratives.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833856/B835EB91DB172E847D2E00C3CBD1767B"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Ruta acces al projecte OP.PC-FIB-22012.F1-L2 I AA-FIB-22012.F1.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833875/BDFDFA9E9DFCC25DB9156BD3C7DBD501"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997715",
+      "expediente": "002_26000121",
+      "title": "Evolució i renovació i manteniment i explotació de l’actual plataforma multicanal d’atenció ciutadana (PMAC) de l’Ajuntament de Barcelona, amb mesures de contractació pública sostenible",
+      "buyer": "Institut Municipal Barcelona Innovació i Tecnologia",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/0a72d56f-60e7-4606-856f-c285496f1770/300948426",
+      "cpv": [
+        "72267100"
+      ],
+      "budget_ex_vat": "4212936.81",
+      "budget_total": null,
+      "estimated_value": "5808242.36",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T12:09:59.172+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CN",
+          "media": "DOUE",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-21",
+      "deadline_time": "13:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "Plec de clàusules administratives particulars.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831636/CF8CC1AD223D4148ED0B1DF4CFCF45E9"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Plec de prescripcions tècniques.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831638/1FF95AC5CCEDD15C078050B92CE6910C"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/9185784",
+      "expediente": "21000115",
+      "title": "Serveis informàtics pel desenvolupament i implantació dels mòduls d'Atenció Col·lectiva i Infància en Risc de l'aplicació SIRIUS amb mesures de contractació pública sostenible",
+      "buyer": "Institut Municipal Barcelona Innovació i Tecnologia",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/e5f5ceef-47cf-d35a-1c9a-eeae4b8f14db/300949386",
+      "cpv": [
+        "72200000"
+      ],
+      "budget_ex_vat": "411548.4",
+      "budget_total": null,
+      "estimated_value": "493858.08",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T16:06:01.492+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2022-01-28"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963423",
+      "expediente": "2026/01498",
+      "title": "Mantenimiento del software ICCA para las Unidades de Críticos de los hospitales de la red",
+      "buyer": "OSAKIDETZA - Servicio Vasco de Salud -Director General",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/exposakisap2026001498/es_doc/index.html",
+      "cpv": [
+        "72267100"
+      ],
+      "budget_ex_vat": "2312400",
+      "budget_total": null,
+      "estimated_value": "4459770",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T11:12:28.714+01:00",
+      "notices": [
+        {
+          "date": "2026-11-18",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        }
+      ],
+      "deadline_date": "2026-10-23",
+      "deadline_time": "12:00:00",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "Pliego de Cláusulas Administrativas Particulares-2026 01498 mto ICCA NEG PCAP (7).pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13994804&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Pliego de Prescripciones Técnicas-2026-01498 mto ICCA NEG PPT.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13994805&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261120_030048_3.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20987216",
+      "expediente": "8379_0005-CP04-2026-000079",
+      "title": "Mantenimiento y soporte de Archibaldo, avatar de inteligencia artificial del Archivo Real y General de Navarra durante el periodo 2026-2030",
+      "buyer": "el Director General de Telecomunicaciones y Digitalización",
+      "url": "https://hacienda.navarra.es/sicpportal/ctaDatosAdjudicacion.aspx?cod=8379&Ticket=261123095223460C9412",
+      "cpv": [
+        "72500000"
+      ],
+      "budget_ex_vat": "74250",
+      "budget_total": null,
+      "estimated_value": "74250",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T11:00:09.825+01:00",
+      "notices": [
+        {
+          "date": "2026-11-23",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_FORM"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "over_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261124_030042_1.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997668",
+      "expediente": "CONMIX-0310/2026",
+      "title": "L’objecte del contracte és el subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de recursos humans (RRHH) i d’un xatbot per l’espai laboral.\n L’objecte del contracte inclou el següent:\n - Subministrament d’un sistema de digitalització i classificació automatitzat de documents en format paper de l’arxiu de RRHH usant IA i garantir el seu funcionament i suport tècnic al núvol durant 1 any fins que finalitzi el procés de digitalització que farà el personal de RRHH.\n - Subministrament d’un Assistent Virtual web o Xatbot conversacional integrat a l’espai laboral de la intranet municipal per realitzar consultes sobre la normativa, instruccions i conveni laboral, explotant de forma intel·ligent la documentació prèviament carregada usant IA Generativa.",
+      "buyer": "Ajuntament de Reus",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441",
+      "cpv": [
+        "48983000",
+        "72200000",
+        "72212220",
+        "72420000"
+      ],
+      "budget_ex_vat": "28181.76",
+      "budget_total": null,
+      "estimated_value": "33818.11",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:03:29.549+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "23:59:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP dilignciat.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Plec prescripcions tècniques dilig.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997632",
+      "expediente": "PcPG/2026/829652",
+      "title": "AMT-2027-0009: Contratación del suministro de las suscripciones del software comercial para la textualización y el dictado Invox en el Instituto de Medicina Legal de Galicia",
+      "buyer": "Axencia para a Modernización Tecnolóxica de Galicia (AMTEGA)",
+      "url": "https://www.contratosdegalicia.gal/licitacion?N=829652",
+      "cpv": [
+        "48000000"
+      ],
+      "budget_ex_vat": "29040",
+      "budget_total": null,
+      "estimated_value": "24000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:11:27.543+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-11",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997613",
+      "expediente": "2026/CO_SSUM/0046",
+      "title": "Renovación soporte y mantenimiento de 10 licencias perpetuas CA-PLEX",
+      "buyer": "Ayuntamiento de Vitoria-Gasteiz-Concejala Delegada del Departamento de Modernización de la Administración",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766529/es_doc/index.html",
+      "cpv": [
+        "48218000"
+      ],
+      "budget_ex_vat": "44628.09",
+      "budget_total": null,
+      "estimated_value": "44628.09",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T15:11:50.668+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-16",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "5994610_CO_SSUM_Pliego_Clausulas_Administrativas_Particulare.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999434&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "5994839_CO_Pliego_Prescripciones_Tecnicas_Particulares.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999435&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997743",
+      "expediente": "2026KOAD0008",
+      "title": "Contratación de servicios de actividades deportivas en el Polideportivo Municipal de Zestoa",
+      "buyer": "Ayuntamiento de Zestoa-Alcaldía",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766449/es_doc/index.html",
+      "cpv": [
+        "92600000"
+      ],
+      "budget_ex_vat": "29000",
+      "budget_total": null,
+      "estimated_value": "116000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T11:12:26.792+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "10:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "03-Plegu admini. elebiduna.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13994586&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Pliego_tecnico_Polideportivo_Zestoa_castellano.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13994587&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997735",
+      "expediente": "202611-02",
+      "title": "Servei de transport punt a punt, sobre infraestructura dedicada de telecomunicacions, dels senyals de televisió, ràdio i dades auxiliars de Badalona Comunicació, SA",
+      "buyer": "Badalona Comunicació, SA",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/4215d27f-77d7-4c80-a4ab-66c16de2d219/300946940",
+      "cpv": [
+        "64228000"
+      ],
+      "budget_ex_vat": "10500",
+      "budget_total": null,
+      "estimated_value": "52500",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T12:02:34.927+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "10:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "03. PCAP.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826269/6EE4FD2F96CE7B1591F943441CA9767E"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "02. PPTP.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826982/A3F89DA4118AFD10A871DECBA9B36B22"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20943714",
+      "expediente": "601.2026.149",
+      "title": "Serveis de integració de noves càmeres al sistema de videovigilància i desenvolupament d’una plataforma de Pre-Producció del Projecte executiu d'implantació de videocàmeres a l’avinguda Catedral a la ciutat de Barcelona.",
+      "buyer": "Barcelona d'Infraestructures Municipals SA",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/b57ca3cc-d3fb-4598-b82f-be079816bbcd/300949514",
+      "cpv": [
+        "35120000",
+        "51314000"
+      ],
+      "budget_ex_vat": "35313.93",
+      "budget_total": null,
+      "estimated_value": "42376.71",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T18:01:06.727+01:00",
+      "notices": [
+        {
+          "date": "2026-11-17",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_FORM"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261118_030037.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997703",
+      "expediente": "A/SUM-042476/2026",
+      "title": "El presente contrato tiene por objeto el suministro de alimentos no perecederos destinados al desarrollo del Programa de Desayunos Saludables e Higiene Bucodental impulsado por la Dirección General de Salud Pública de la Comunidad de Madrid, orientado a fomentar la adquisición y consolidación de hábitos de vida saludables entre la población escolar.\n\nLos bienes que constituyen el objeto del contrato se describen y detallan en el Pliego de Prescripciones Técnicas Particulares del mismo.\n\nPor tratarse de suministros contemplados en el artículo 16.3.a) de la LCSP, las cantidades propuestas para la adjudicación son estimadas y su entrega está condicionada a las necesidades de la Dirección General de Salud Pública.\n\nLas ofertas económicas se expresan a través de un porcentaje de baja expresada con un máximo de dos decimales.",
+      "buyer": "Consejería de Sanidad",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/suministro-alimentos-no-perecederos-programa-desayunos-saludables-e-higiene",
+      "cpv": [
+        "15800000"
+      ],
+      "budget_ex_vat": "15012",
+      "budget_total": null,
+      "estimated_value": "30024",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T12:56:51.355+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "PCPCM – Perfil contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "23:59:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "pcap_44-2026_20-11-2026_ai.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pcap_44-2026_20-11-2026_ai.pdf"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "ppt_ai.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/ppt_ai.pdf"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20881280",
+      "expediente": "MNAC-2026-210",
+      "title": "Subscripció del programari i serveis de Fotoware per al Museu Nacional d’Art de Catalunya, amb mesures de contractació pública responsable social i ambiental",
+      "buyer": "Consorci Museu Nacional d'Art de Catalunya",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/1372c1bb-18bd-4179-8e54-17b43444c3c5/300947980",
+      "cpv": [
+        "48000000",
+        "72315000"
+      ],
+      "budget_ex_vat": "38800",
+      "budget_total": null,
+      "estimated_value": "46560",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T10:03:34.027+01:00",
+      "notices": [
+        {
+          "date": "2026-11-10",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_FORM"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261112_030032_1.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997733",
+      "expediente": "2611MS04",
+      "title": "Renovar per un any més la subscripció de les llicències de RedHat actuals. * 17 Red Hat Enterprise Linux Server, Standard (Physical or Virtual Nodes) * 1 Red Hat JBoss Enterprise Application Platform, 16-Core Standard",
+      "buyer": "Corporació Catalana de Mitjans Audiovisuals, SA (CCMA, SA)",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/4f2c6e23-791f-4bcb-abf9-fda32fbc0089/300947898",
+      "cpv": [
+        "48700000"
+      ],
+      "budget_ex_vat": "22000",
+      "budget_total": null,
+      "estimated_value": "22000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T12:03:10.102+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "13:00:59",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCA QC 2611MS04.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829724/7FAD866EDDC8DBBACBE3752C26E01977"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPT 2611MS04.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302829725/925E93E27BC2C1A81C6AF6B604672CAA"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997574",
+      "expediente": "SA-2027-104",
+      "title": "Subscripció del programa de control estadístic Celus per a la gestió automatitzada de les estadístiques d'ús dels recurs bibliogràfics contractats per la Biblioteca",
+      "buyer": "Departament de Salut",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/2c4eabd4-7692-4c64-bc94-5d3390adf794/300949488",
+      "cpv": [
+        "48610000"
+      ],
+      "budget_ex_vat": "2000",
+      "budget_total": null,
+      "estimated_value": "2000",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T18:00:47.845+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997572",
+      "expediente": "SA-2027-95",
+      "title": "Subscripció de la plataforma de descoberta que permet accedir a la informació que contenen els recursos bibliogràfics digital subscrits per la Biblioteca (bases de dades, revistes i llibres), especialitzada en ciències de la salut.",
+      "buyer": "Departament de Salut",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/0d890773-18bc-4c5d-a3fa-9037193cae5a/300949508",
+      "cpv": [
+        "48610000"
+      ],
+      "budget_ex_vat": "17171",
+      "budget_total": null,
+      "estimated_value": "17171",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T18:01:05.127+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997673",
+      "expediente": "PR-2027-50",
+      "title": "Servei de prestació de treballs tècnics de gestió documental especialitzat per anonimitzar dades personals i/o identificatives de documents (resolucions i comunicacions substitutives en matèria de dret d'accés) que s'han de publicar al Portal de la transparència de la Generalitat de Catalunya",
+      "buyer": "Departament de la Presidència",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/c95c7518-40bc-4aed-bf2d-e391ddb591e5/300948211",
+      "cpv": [
+        "72512000"
+      ],
+      "budget_ex_vat": "14235.8",
+      "budget_total": null,
+      "estimated_value": "51248.88",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:03:06.175+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "50_PCAP_S.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830660/6B2C90BA15F109504C0E200EBCD0DB33"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "50_PPT_S.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302830661/57A93D3C8158601B092856C472D42A09"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997641",
+      "expediente": "8004330008-2026-0011604",
+      "title": "L’objecte d’aquest contracte és el subministrament de la plataforma GLPI en modalitat SaaS (Software as a Service), model de distribució on les aplicacions informàtiques s’allotgen al núvol i s’utilitzen a través d’internet, amb la subscripció de les llicències dels productes GLPI i de manteniment i suport per la Diputació de Tarragona i els Consells Comarcals del Camp de Tarragona, Terres de l’Ebre i Baix Penedès.",
+      "buyer": "Diputació de Tarragona",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818",
+      "cpv": [
+        "48331000"
+      ],
+      "budget_ex_vat": "57600",
+      "budget_total": null,
+      "estimated_value": "59904",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:09:12.535+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-02",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCA_8004330008_2026_0011604.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPT_8004330008_2026_0011604.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997788",
+      "expediente": "26_11_L1_34",
+      "title": "2023/140 - ugc análisis clínicos y microbiología. hospital infanta elena",
+      "buyer": "Fundación Pública Andaluza Progreso y Salud",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1014571",
+      "cpv": [
+        "72225000"
+      ],
+      "budget_ex_vat": "554",
+      "budget_total": null,
+      "estimated_value": "554",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T09:42:04.451+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997692",
+      "expediente": "2026-02",
+      "title": "Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.",
+      "buyer": "Fundación Vitoria-Gasteiz Araba Mobility Lab-Director Gerente",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html",
+      "cpv": [
+        "79340000"
+      ],
+      "budget_ex_vat": "42000",
+      "budget_total": null,
+      "estimated_value": "42000",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T13:27:36.929+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "23:59:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP_Comunicacion.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPTP_Comunicación.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997698",
+      "expediente": "2024.10.SDA.037",
+      "title": "Suministro Licencias Backup Exec",
+      "buyer": "Grupo Euskal Irrati Telebista-Director/a Gerente EITB",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso752952/es_doc/index.html",
+      "cpv": [
+        "48000000"
+      ],
+      "budget_ex_vat": "5500",
+      "budget_total": null,
+      "estimated_value": "5500",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T13:27:30.115+01:00",
+      "notices": [
+        {
+          "type": "DOC_FORM",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-11-10",
+      "deadline_time": "13:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997803",
+      "expediente": "A/SER-035830/2026",
+      "title": "Servicios de integración del PACS del Hospital General Universitario Gregorio Marañón con el VNA corporativo",
+      "buyer": "Hospital General Universitario Gregorio Marañón",
+      "url": "https://contratos-publicos.comunidad.madrid/contrato-publico/servicios-integracion-pacs-hospital-general-universitario-gregorio-maranon-vna",
+      "cpv": [
+        "72000000"
+      ],
+      "budget_ex_vat": "25145",
+      "budget_total": null,
+      "estimated_value": "25145",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T08:25:57.314+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "PCPCM – Perfil contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "pcap_integracion_pacs_con_vna_corporativo.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pcap_integracion_pacs_con_vna_corporativo.pdf"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "pliego_integracion_pacs_vna_corporativo_v3_signed.pdf",
+          "url": "https://contratos-publicos.comunidad.madrid/sites/default/files/PCON/2026-11/pliego_integracion_pacs_vna_corporativo_v3_signed.pdf"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997736",
+      "expediente": "006_26001719",
+      "title": "Les prestacions consisteixen en el servei d’oficina tècnica especialitzada per donar suport a la planificació, coordinació i seguiment dels projectes web impulsats per l’Institut de Cultura de Barcelona (ICUB), així com per aportar capacitat d’anàlisi i suport tècnic en la definició de solucions tecnològiques en l’àmbit digital.",
+      "buyer": "Institut de Cultura de Barcelona",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/11d02b68-ffda-455e-9986-2ff66b62ef0f/300946888",
+      "cpv": [
+        "72220000"
+      ],
+      "budget_ex_vat": "57953.8",
+      "budget_total": null,
+      "estimated_value": "278178.24",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T12:02:28.919+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        },
+        {
+          "type": "DOC_CN",
+          "media": "DOUE",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-28",
+      "deadline_time": "12:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "006_26001719 PCAP.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826009/E8190E4A7D8E7BD2CB13D6FB2B32D99A"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "006_26001719 PPT.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302826013/5B3033364B2C3E6B5036D7301CFB97A9"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997669",
+      "expediente": "006_26001948",
+      "title": "L’objecte del contracte és el lloguer de material d’infraestructura, equips d’il·luminació, així com el transport, muntatge, assistència tècnica i desmuntatge dels mateixos per al desenvolupament dels diferents actes que organitza el Reial Monestir de Santa Maria de Pedralbes.",
+      "buyer": "Institut de Cultura de Barcelona",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/4b3adbc2-52d4-459d-b958-2bdee00692d0/300948436",
+      "cpv": [
+        "31500000",
+        "39100000",
+        "45237000",
+        "79952000"
+      ],
+      "budget_ex_vat": "26677",
+      "budget_total": null,
+      "estimated_value": "44017.05",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:03:25.931+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "12:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "20261117114307-PLEC_DE_CLÀUSULES_ADMINISTRATIVES_PARTICULARS.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831672/1EEFB206C26C2140203E923D874D489B"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "20261109145516-PLEC_DE_PRESCRIPCIONS_TÈCNIQUES.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302831703/F437802B14FD9F73E76D255A93BE5729"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997611",
+      "expediente": "962/2026",
+      "title": "Servicios de mantenimiento de equipos y aplicaciones informáticas",
+      "buyer": "Parlamento Vasco-Mesa del Parlamento Vasco",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso766292/es_doc/index.html",
+      "cpv": [
+        "50323000"
+      ],
+      "budget_ex_vat": "45700",
+      "budget_total": null,
+      "estimated_value": "45700",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T15:11:52.888+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-10",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999560&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Agiri teknikoa.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13999561&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997596",
+      "expediente": "SMC-2026-141",
+      "title": "Subministrament de 23 enregistradors destinats a la renovació tecnològica de la Xarxa d'Estacions Meteorològiques Automàtiques (XEMA)",
+      "buyer": "Servei Meteorològic de Catalunya",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/7dc2ff92-677f-41fb-8c48-7a1cf3f3ade2/300948726",
+      "cpv": [
+        "38120000"
+      ],
+      "budget_ex_vat": "59800",
+      "budget_total": null,
+      "estimated_value": "59800",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T16:02:56.679+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-01",
+      "deadline_time": "23:59:59",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP SMC-2026-141.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833066/A986774B81183112F781B27F5070E7AB"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "PPT SMC-2026-141.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302833073/89F39F803EA520FB6CE618C08A049E0C"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997789",
+      "expediente": "CONTR 2026 0000364042",
+      "title": "CÓRDOBA 2º CBAM L 38 HOSPITAL SAN JUAN DE DIOS DE CORDOBA Acuerdo marco con varias empresas por el que se fijan las condiciones para la contratación del servicio de asistencia sanitaria complementaria para procedimientos quirúrgicos a usuarios del Servicio Andaluz de Salud (SAS) en centros sanitarios y servicios privados de la Comunidad Autónoma de Andalucía y provincias limítrofes pertenecientes a otras Comunidades Autónomas. AM 2903/2023",
+      "buyer": "Servicio Andaluz de Salud",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036816",
+      "cpv": [
+        "85100000"
+      ],
+      "budget_ex_vat": "14500",
+      "budget_total": null,
+      "estimated_value": "14500",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T09:42:01.555+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997687",
+      "expediente": "CONTR 2026 0000383682",
+      "title": "cbamsl 355/2026 sevilla- lote 3- desfibrilador semiautomático (desa)- huvm- tecnomédica andaluza- am 1024/2022 (siglo 990-2022)",
+      "buyer": "Servicio Andaluz de Salud",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036927",
+      "cpv": [
+        "33100000"
+      ],
+      "budget_ex_vat": "13797",
+      "budget_total": null,
+      "estimated_value": "13797",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T13:42:22.779+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997680",
+      "expediente": "CONTR 2026 0000385388 SEVILLA",
+      "title": "cbamsl 357/2026 huvm, sevilla lote 27 instrumental rotatorio para sillón odontológico am 1001/2022 (n.º siglo 837/2023) suministro de equipamiento para especialidades médicas, en los centros sanitarios dependientes del servicio andaluz de salud",
+      "buyer": "Servicio Andaluz de Salud",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1036997",
+      "cpv": [
+        "33100000"
+      ],
+      "budget_ex_vat": "12900",
+      "budget_total": null,
+      "estimated_value": "12900",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T13:42:31.114+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997768",
+      "expediente": "CONTR 2026 0000390604",
+      "title": "cbam 1048/2026 sg electronica/02 - lot23 - proyectores - huvv. acuerdo marco de homologación de suministro de microordenadores y periféricos para la administración de la junta de andalucía y sus entidades instrumentales. vg",
+      "buyer": "Servicio Andaluz de Salud",
+      "url": "https://www.juntadeandalucia.es/haciendayadministracionpublica/apl/pdc_sirec/perfiles-licitaciones/detalle-licitacion.jsf?idExpediente=1038213",
+      "cpv": [
+        "38652100"
+      ],
+      "budget_ex_vat": "605.88",
+      "budget_total": null,
+      "estimated_value": "605.88",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T10:42:19.259+01:00",
+      "notices": [
+        {
+          "type": "DOC_CAN_ADJ",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "",
+      "deadline_time": "",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_3.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20963344",
+      "expediente": "51/26 PN",
+      "title": "Suministro de la licencia tipo TECS de “ANSYS Academic Multiphysics Campus Solution (10/100)”",
+      "buyer": "UPV/EHU - Universidad del País Vasco-La Gerente de la UPV/EHU",
+      "url": "https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso751393/es_doc/index.html",
+      "cpv": [
+        "48218000"
+      ],
+      "budget_ex_vat": "5670",
+      "budget_total": null,
+      "estimated_value": "5670",
+      "initial_notice_date": null,
+      "updated": "2026-11-24T09:11:53.940+01:00",
+      "notices": [
+        {
+          "date": "2026-11-18",
+          "media": "Perfil del contratante",
+          "type": "DOC_CAN_ADJ"
+        },
+        {
+          "date": "2026-11-24",
+          "media": "Perfil del contratante",
+          "type": "DOC_FORM"
+        }
+      ],
+      "deadline_date": "2026-11-02",
+      "deadline_time": "23:59:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "PCAP 51-26 PN.signed.pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991449&R01HNoPortal=true"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "Pliego PrescripcionesTecnicas Particulares (PPTP).pdf",
+          "url": "https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13991450&R01HNoPortal=true"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261120_030048_2.atom",
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_4.atom"
+      ]
+    },
+    {
+      "id": "https://contrataciondelestado.es/sindicacion/PlataformasAgregadasSinMenores/20997661",
+      "expediente": "914787/26",
+      "title": "Contracte administratiu de subministrament consistent en la subscripció de llicencies del programari BIMcollab",
+      "buyer": "Àrea Metropolitana de Barcelona",
+      "url": "https://contractaciopublica.cat/ca/detall-publicacio/570d7a9a-2ec6-4a26-89d0-4990beadccff/300948704",
+      "cpv": [
+        "48000000"
+      ],
+      "budget_ex_vat": "32793",
+      "budget_total": null,
+      "estimated_value": "32793",
+      "initial_notice_date": "2026-11-24",
+      "updated": "2026-11-24T14:04:16.389+01:00",
+      "notices": [
+        {
+          "type": "DOC_CN",
+          "media": "Perfil del contratante",
+          "date": "2026-11-24"
+        }
+      ],
+      "deadline_date": "2026-12-09",
+      "deadline_time": "14:00:00",
+      "amount_status": "under_limit",
+      "decision": "pending",
+      "documents": [
+        {
+          "type": "LegalDocumentReference",
+          "name": "914787-26 plec administratiu.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832984/EF1E0635F2287EBC3D59A69CD4E58ECD"
+        },
+        {
+          "type": "TechnicalDocumentReference",
+          "name": "914787-26 plec tècnic.pdf",
+          "url": "https://contractaciopublica.cat/portal-api/descarrega-document/302832987/98FF69252160B7565D9957764062280C"
+        }
+      ],
+      "source_files": [
+        "agregadas_alt_202611.zip:PlataformasAgregadasSinMenores_20261126_030048_2.atom"
+      ]
+    }
+  ]
+}

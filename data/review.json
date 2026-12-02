@@ -1,0 +1,210 @@
+{
+  "status": "ready_for_user_review",
+  "decisions": [
+    {
+      "expediente": "CONMIX-0310/2026",
+      "buyer": "Ajuntament de Reus",
+      "decision": "included",
+      "reason": "Implantación de clasificación documental y chatbot con IA; PCAP pp. 4-5 y 13-15, PPT p. 35. JSON PSCP vigente y ATOM contrastados: cierre 09/12 23:59 CET, sin marca de enmienda."
+    },
+    {
+      "expediente": "8004330008-2026-0011604",
+      "buyer": "Diputació de Tarragona",
+      "decision": "included",
+      "reason": "Despliegue GLPI con integraciones y mejoras de IA puntuables; PCAP pp. 41-43. Cierre contrastado en XML original y JSON PSCP: 02/12 14:00 CET; navegador del 02/12 confirma esa hora. Aclaración del 27/11: ENS alto del adjudicatario al formalizar; ENS medio corresponde a Diputación. No cambia la inclusión."
+    },
+    {
+      "expediente": "2026-02",
+      "buyer": "Fundación Vitoria-Gasteiz Araba Mobility Lab",
+      "decision": "included",
+      "reason": "PPT apartado 3.7 exige nuevas páginas y funcionalidades. Cuadro aportado por el usuario: pp. 6-9 baremo/anormalidad y p. 11 pago; p. 1 VEC 84.000 frente a 42.000 de la ficha. API vasca id 1424425 mantiene primera y última publicación 24/11."
+    },
+    {
+      "expediente": "006_26001719",
+      "buyer": "Institut de Cultura de Barcelona",
+      "decision": "borderline",
+      "reason": "PCAP p. 3 excluye expresamente realizar desarrollos tecnológicos; consultoría y coordinación de proyectos web. Documentar aparte."
+    },
+    {
+      "expediente": "962/2026",
+      "buyer": "Parlamento Vasco",
+      "decision": "excluded",
+      "reason": "PPT pp. 2-4: mantenimiento de hardware e infraestructura de voz; soporte y configuración sin desarrollo web/software."
+    },
+    {
+      "expediente": "310/26",
+      "buyer": "Ayuntamiento de Santander",
+      "decision": "included",
+      "reason": "PPT incluye 50 horas de adaptación/migración; cuadro pp. 4-14 revisado. Falta puntuación expresa para 5 entornos on-premise; conservar incidencia."
+    },
+    {
+      "expediente": "2026-065",
+      "buyer": "Calvià 2000",
+      "decision": "included",
+      "reason": "PPT pp. 1-2 exige implantación, configuración y migración de A3EQUIPO a A3INNUVA. PCAP pp. 12-14 revisado; anormalidad remite genéricamente a parámetros reglamentarios."
+    },
+    {
+      "expediente": "2026000129/SERV/HAC",
+      "buyer": "Ayuntamiento de Burgos",
+      "decision": "included",
+      "reason": "PPT p. 5 incluye mantenimiento adaptativo. PCAP p. 4 contiene importes con IVA contradictorios; p. 8 fórmula con variables aparentemente invertidas, comprobada visualmente y transcrita sin corregir."
+    },
+    {
+      "expediente": "300/2026/00590",
+      "buyer": "Ayuntamiento de Madrid",
+      "decision": "borderline",
+      "reason": "PPT pp. 1-4: arrendamiento de plataforma y ebooks, personalización de imagen, mantenimiento y formación; no exige desarrollo específico. Separar del resultado principal."
+    },
+    {
+      "expediente": "CONTR 2026 404035",
+      "buyer": "RTVA",
+      "decision": "excluded",
+      "reason": "Fecha resuelta en el buscador oficial andaluz, id 1039522: CONTNOT 25/11/2026 13:35:12 +0100; memoria firmada el 24 no equivale a publicación. Captura andalucia_rtva_exact.json."
+    },
+    {
+      "expediente": "601.2026.149",
+      "buyer": "Barcelona d'Infraestructures Municipals SA",
+      "decision": "excluded",
+      "reason": "La publicación del 24/11 es formalización; la adjudicación es del 17/11, no anuncio inicial del día solicitado."
+    },
+    {
+      "expediente": "A/SER-035830/2026",
+      "buyer": "Hospital General Universitario Gregorio Marañón",
+      "decision": "excluded",
+      "reason": "Ficha oficial de Madrid: contratos adjudicados por procedimientos sin publicidad, publicada el 24/11 a las 08:18. No corresponde a una convocatoria inicial de licitación."
+    },
+    {
+      "expediente": "UGR/2026/0106",
+      "buyer": "Universidad de Granada",
+      "decision": "excluded",
+      "reason": "Anuncio oficial publicado el 23/11/2026; el 24/11 inicia el plazo de ofertas, no la publicación."
+    },
+    {
+      "expediente": "UGR/2026/0114",
+      "buyer": "Universidad de Granada",
+      "decision": "excluded",
+      "reason": "PBL oficial sin IVA 5.000.000 €, superior al umbral."
+    },
+    {
+      "expediente": "CONTR 2026 0000233220",
+      "buyer": "Agencia de Medio Ambiente y Agua de Andalucía",
+      "decision": "excluded",
+      "reason": "Anuncio inicial oficial 23/11/2026; contraste ATOM y detalle del buscador andaluz id 1038985. Actualización documental del 26/11 no altera la fecha inicial."
+    },
+    {
+      "expediente": "00301-2026/434",
+      "buyer": "Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda",
+      "decision": "included",
+      "reason": "Pliegos recuperados desde el XML original enlazado en el tablón de PLACSP, accesible mediante navegador. REDCap, formularios e integración de Access; 3.700 € sin IVA; un mes y entrega máxima 15 días desde pedido; pago a la entrega; precio más bajo 100%, sin fórmula de puntos ni regla de anormalidad publicada. Especificaciones pp. 1-5."
+    },
+    {
+      "expediente": "CONTR/2026/0000000550",
+      "buyer": "Ferrocarrils de la Generalitat de Catalunya",
+      "decision": "excluded",
+      "reason": "El JSON oficial PSCP 300948025 identifica la publicación del 24/11 como Esmena, con nuevo plazo. No es anuncio inicial del día solicitado."
+    },
+    {
+      "expediente": "067-26",
+      "buyer": "Reactivació Badalona SA",
+      "decision": "excluded",
+      "reason": "El JSON oficial PSCP 300948335 identifica la publicación del 24/11 como Esmena por ampliación de plazo. No es anuncio inicial del día solicitado."
+    },
+    {
+      "expediente": "CM 431-2026",
+      "decision": "excluded",
+      "reason": "Contrato menor de equipo informático para Oncología; suministro de hardware, sin desarrollo identificado."
+    },
+    {
+      "expediente": "567/2026",
+      "decision": "excluded",
+      "reason": "Contrato menor de pilonas automáticas para control de accesos; equipo físico, ajeno al desarrollo de aplicaciones."
+    },
+    {
+      "expediente": "AYT/9595/2026",
+      "decision": "excluded",
+      "reason": "Patrocinio publicitario de programa deportivo; desarrollo deportivo, no software."
+    },
+    {
+      "expediente": "CMENOR/2026/CONSE/024",
+      "decision": "excluded",
+      "reason": "Servicio de comunicación corporativa mediante web y red X; objeto de contenidos y comunicación, sin desarrollo específico identificado. El plazo del registro es anterior al día de publicación de la adjudicación."
+    },
+    {
+      "expediente": "0098-26",
+      "decision": "excluded",
+      "reason": "Licencias de software de servidor para backup y virtualización de CACSA; suministro de licencias, sin desarrollo identificado. El historial consultado contiene DOC_CD, no DOC_CN."
+    },
+    {
+      "expediente": "AMARCO/2026/FISAB/0043/BAS/L03",
+      "decision": "excluded",
+      "reason": "600 SIMs con bonos de datos; suministro de conectividad. El 24/11 corresponde a DOC_MOD de un contrato adjudicado el 22/07, no a convocatoria inicial."
+    },
+    {
+      "expediente": "NSP/03/2023",
+      "decision": "excluded",
+      "reason": "Historial oficial con pliegos 26/12/2023, adjudicación 24/01/2024 y formalización 30/01/2024; actualización 24/11/2026 no es anuncio inicial de ese día."
+    }
+  ],
+  "title_review_exclusions": [
+    {
+      "expedientes": [
+        "CON-SERV-2026000086",
+        "2026KOAD0008",
+        "A/SUM-042476/2026",
+        "2026Qd600736",
+        "LICT/99/139/2026/0031",
+        "300/2025/02471",
+        "3047831Z",
+        "029-2026-0360",
+        "871/2026",
+        "891/2026"
+      ],
+      "reason": "Objeto ajeno al desarrollo web, software o IA: deporte, alimentación, combustible, salud, transporte, prevención o espectáculos."
+    },
+    {
+      "expedientes": [
+        "2026/7316",
+        "2026/7318",
+        "0008-26GPSU",
+        "006_26001948",
+        "V-SS/2026/000557"
+      ],
+      "reason": "El término plataforma, desarrollo o automático corresponde a obras, equipos o actividades no informáticas."
+    },
+    {
+      "expedientes": [
+        "5100078959 AM suministro equipos informáticos",
+        "LIC_000014/2026",
+        "34/2026",
+        "2026/EA15/00002788",
+        "1126.1026R",
+        "SMC-2026-141"
+      ],
+      "reason": "Suministro o logística de equipos, megafonía o instrumentación; no se identifica desarrollo específico. Exclusión por objeto; el presupuesto cero de Navantia tampoco es una oportunidad válida por sí mismo."
+    },
+    {
+      "expedientes": [
+        "PcPG/2026/829652",
+        "2026/CO_SSUM/0046",
+        "2611MS04",
+        "26/ANT/59252",
+        "2026CONTRA000112",
+        "914787/26"
+      ],
+      "reason": "Suscripción o renovación de licencias y soporte asociado; sin desarrollo, adaptación o integración específica identificada en el objeto. Revisión a nivel de objeto, no validación completa de pliegos."
+    },
+    {
+      "expedientes": [
+        "202611-02",
+        "S-04790-2026"
+      ],
+      "reason": "Transporte de señales o conectividad y protección de red; no desarrollo de aplicaciones."
+    },
+    {
+      "expedientes": [
+        "PR-2027-50"
+      ],
+      "reason": "Trabajo técnico de gestión documental y anonimización de documentos, sin desarrollo de herramienta identificado en el objeto."
+    }
+  ]
+}
