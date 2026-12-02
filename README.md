@@ -28,6 +28,8 @@ Se conserva la precisión horaria publicada: Mobility Lab no especifica segundos
 
 ## 1. Reus · Digitalización documental y chatbot de RRHH
 
+**Copias originales:** [PCAP](data/pliegos/CONMIX-0310_2026/LegalDocumentReference.pdf) · [PPT](data/pliegos/CONMIX-0310_2026/TechnicalDocumentReference.pdf).
+
 **Expediente:** CONMIX-0310/2026\
 **Órgano de contratación:** Ajuntament de Reus\
 **Título publicado:** Subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH i d’un xatbot per l’espai laboral.\
@@ -75,6 +77,8 @@ La presunción da lugar al trámite de justificación; no supone exclusión auto
 <a id="ficha-tarragona"></a>
 
 ## 2. Diputació de Tarragona · Plataforma de gestión de tickets GLPI
+
+**Copias originales:** [PCAP](data/pliegos/8004330008-2026-0011604/LegalDocumentReference.pdf) · [PPT](data/pliegos/8004330008-2026-0011604/TechnicalDocumentReference.pdf).
 
 **Expediente:** 8004330008-2026-0011604\
 **Órgano de contratación:** Diputació de Tarragona\
@@ -127,6 +131,8 @@ Total: **100 puntos**, todos automáticos. Las alternativas dentro de cada mejor
 
 ## 3. Santander · Licencias DocuWare y actuaciones técnicas
 
+**Copias originales:** [Cuadro](data/pliegos/310_26/Cuadro_de_caracteristicas.pdf) · [PCAP](data/pliegos/310_26/LegalDocumentReference.pdf) · [PPT](data/pliegos/310_26/TechnicalDocumentReference.pdf) · [Anexos](data/pliegos/310_26/Anexos.pdf).
+
 **Expediente:** 310/26\
 **Órgano de contratación:** Junta de Gobierno del Ayuntamiento de Santander\
 **Título publicado:** Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.\
@@ -168,6 +174,8 @@ La experiencia suma hasta 25 puntos; total 100. Cuadro pp. 8-10. No se concreta 
 <a id="ficha-calvia"></a>
 
 ## 4. Calvià 2000 · Implantación de A3INNUVA y mantenimiento
+
+**Copias originales:** [PCAP](data/pliegos/2026-065/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-065/TechnicalDocumentReference.pdf).
 
 **Expediente:** 2026-065\
 **Órgano de contratación:** Gerencia Calviá 2000\
@@ -211,6 +219,8 @@ Total 100. Los 20 puntos técnicos se valoran mediante una demostración grabada
 
 ## 5. Burgos · Mantenimiento adaptativo de firma biométrica y control de presencia
 
+**Copias originales:** [PCAP](data/pliegos/2026000129_SERV_HAC/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026000129_SERV_HAC/TechnicalDocumentReference.pdf).
+
 **Expediente:** 2026000129/SERV/HAC · **Expediente administrativo:** 136/2026/TRAM\
 **Órgano de contratación:** Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos\
 **Título publicado:** Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica\
@@ -250,6 +260,8 @@ Se divide en dos lotes independientes, uno por sistema, y se incluye por el alca
 <a id="ficha-mobility"></a>
 
 ## 6. Mobility Lab · Comunicación y desarrollo del entorno digital
+
+**Copias originales:** [PCAP](data/pliegos/2026-02/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-02/TechnicalDocumentReference.pdf) · [Cuadro aportado por el usuario](Cuadro_Características_Comunicación.pdf).
 
 **Expediente:** 2026-02\
 **Órgano de contratación:** Director Gerente de la Fundación Vitoria-Gasteiz Araba Mobility Lab\
@@ -300,6 +312,8 @@ Total 100. Cuadro pp. 6-8. Los tres apartados de experiencia fijan un máximo de
 
 ## 7. Puerta de Hierro · Base de datos longitudinal en REDCap
 
+**Copia original:** [Especificaciones administrativas y técnicas](data/pliegos/00301-2026_434/LegalDocumentReference.pdf). Las referencias PCAP y PPT oficiales corresponden al mismo PDF; se conserva una sola copia.
+
 **Expediente:** 00301-2026/434\
 **Órgano de contratación:** Comisión Delegada de la Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda\
 **Título publicado:** Diseño y puesta en marcha de base de datos longitudinal e integración con datos previos\
@@ -344,6 +358,8 @@ El contraste independiente sigue siendo parcial en Aragón, Asturias, Illes Bale
 Las reglas incompletas de anormalidad o puntuación y las contradicciones documentales se indican en cada ficha. No se completan por intuición. No se garantiza ausencia de cambios publicados después de las comprobaciones del 02/12/2026.
 
 ## Documentación complementaria
+
+Los PDF originales de las siete fichas están incluidos en `data/pliegos/` y enlazados en cada sección; el cuadro de Mobility Lab permanece en la raíz. Son copias sin modificar de los documentos revisados, no versiones actualizadas automáticamente. Se verificaron contra las huellas SHA-256 del manifiesto; el cuadro aportado está identificado en evidencias. Se conservan los enlaces oficiales para consultar novedades.
 
 Este MD contiene el resultado completo y sus referencias oficiales; puede leerse sin los documentos siguientes. Los enlaces relativos se utilizan al consultar o descargar el [repositorio del proyecto](https://github.com/AngelRagel05/ImpulsaxLicitaciones) con su estructura de archivos. La revisión local aún no se ha publicado.
 
