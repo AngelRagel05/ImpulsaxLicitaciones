@@ -262,7 +262,7 @@ Se divide en dos lotes independientes, uno por sistema, y se incluye por el alca
 **Título publicado:** Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html).
 
-**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/2026-02/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-02/TechnicalDocumentReference.pdf) · [Cuadro de características aportado por el usuario](Cuadro_Características_Comunicación.pdf). El cuadro («Carátula», 12 páginas) procede de la descarga oficial aportada por el usuario, documentada en las evidencias.
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/2026-02/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-02/TechnicalDocumentReference.pdf) · [Cuadro de características que he aportado](Cuadro_Características_Comunicación.pdf). El cuadro («Carátula», 12 páginas) procede de la descarga oficial que he aportado, documentada en las evidencias.
 
 ### Qué piden
 
@@ -354,9 +354,9 @@ Las reglas incompletas de anormalidad o puntuación y las contradicciones docume
 
 Los PDF originales de las siete fichas están incluidos en `data/pliegos/` y enlazados en cada sección; el cuadro de Mobility Lab permanece en la raíz. Son copias sin modificar de los documentos revisados, no versiones actualizadas automáticamente. Se verificaron contra las huellas SHA-256 del manifiesto; el cuadro aportado está identificado en evidencias. Se conservan los enlaces oficiales para consultar novedades.
 
-Este MD contiene el resultado completo y sus referencias oficiales; puede leerse sin los documentos siguientes. Los enlaces relativos se utilizan al consultar o descargar el [repositorio del proyecto](https://github.com/AngelRagel05/ImpulsaxLicitaciones) con su estructura de archivos. La revisión local aún no se ha publicado.
+Este MD contiene el resultado completo y sus referencias oficiales; puede leerse sin los documentos siguientes. Los enlaces relativos se utilizan al consultar o descargar el [repositorio del proyecto](https://github.com/AngelRagel05/ImpulsaxLicitaciones) con su estructura de archivos. La documentación y los pliegos están publicados en el repositorio.
 
-- [Metodología](docs/metodologia.md): fuentes, tabla territorial, filtros, responsabilidades, reproducción y respuesta de automatización lista para copiar.
+- [Metodología](docs/metodologia.md): fuentes, tabla territorial, filtros, responsabilidades, reproducción y propuesta de automatización diaria.
 - [Evidencias](docs/evidencias.md): documentos, páginas, versiones, huellas y casos fronterizos o excluidos.
 - [Decisiones](data/review.json) y [tabla de revisión](data/review.csv): motivos de inclusión y descarte de candidatos.
 - [Verificación](data/verification.json): controles por ficha, cobertura y decisiones adicionales, incluido Ávila excluido por importe.

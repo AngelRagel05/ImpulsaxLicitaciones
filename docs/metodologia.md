@@ -18,12 +18,12 @@ Se incluyen desarrollo web, software, IA, adaptación, integración y mantenimie
 
 ## Obtención y filtro
 
-1. Descargar los conjuntos oficiales mensuales de perfiles PLACSP (643) y plataformas agregadas (1044). Guardar el original fuera de Git y registrar URL, fecha y SHA-256.
-2. Leer los ATOM de cada ZIP, consolidar versiones por identificador oficial y conservar las referencias de origen.
-3. Generar candidatos por CPV 48/72 o términos amplios en castellano, catalán y gallego: web, software, programari, informàtica, aplicaciones, IA, plataformas, datos, desarrollo, integración y variantes. El filtro amplio produce falsos positivos que se revisan.
-4. Separar presupuesto inferior al límite, superior y ausente. Un importe ausente nunca se convierte en cero.
-5. Revisar la ficha y los pliegos, registrar incluidos, excluidos y pendientes. Contrastar portales autonómicos, TED y resultados externos para buscar omisiones.
-6. Comprobar manualmente los cuatro bloques y las rectificaciones. Una fórmula en imagen requiere revisión visual.
+1. Descargo los conjuntos oficiales mensuales de perfiles PLACSP (643) y plataformas agregadas (1044). Guardo el original fuera de Git y registrar URL, fecha y SHA-256.
+2. Leo los ATOM de cada ZIP, consolidar versiones por identificador oficial y conservar las referencias de origen.
+3. Genero candidatos por CPV 48/72 o términos amplios en castellano, catalán y gallego: web, software, programari, informàtica, aplicaciones, IA, plataformas, datos, desarrollo, integración y variantes. El filtro amplio produce falsos positivos que se revisan.
+4. Separo presupuesto inferior al límite, superior y ausente. Un importe ausente nunca se convierte en cero.
+5. Reviso la ficha y los pliegos, registrar incluidos, excluidos y pendientes. Contrasto portales autonómicos, TED y resultados externos para buscar omisiones.
+6. Compruebo manualmente los cuatro bloques y las rectificaciones. Una fórmula en imagen requiere revisión visual.
 
 Los datos agregados no demuestran por sí solos cobertura nacional completa. El registro de cobertura debe distinguir una descarga efectuada de una comprobación independiente de cada portal. Los buscadores y agregadores comerciales sirven para descubrimiento; los datos finales se respaldan con documentos oficiales.
 
@@ -33,9 +33,9 @@ Los datos agregados no demuestran por sí solos cobertura nacional completa. El 
 |---|---|---|
 | Scripts Python | Descargar ZIP/ATOM y documentos, reunir versiones por identificador, generar candidatos por CPV/vocabulario, separar fecha e importe, extraer PDF por páginas, exportar decisiones y comprobar integridad | No deciden por sí solos el encaje ni validan una fórmula extraída |
 | IA (Codex) | Programar los scripts, ayudar a localizar documentación, leer texto y páginas renderizadas, estructurar los cuatro bloques y redactar las fichas | Cada campo debe remitirse a anuncio, página o cláusula; una respuesta de IA no es evidencia oficial |
-| Revisión de fuentes en esta preparación | Contrastar anuncio inicial frente a actualización, trabajos, presupuesto total, IVA, duración, pago, puntos, fórmula, anormalidad y cierre; preservar contradicciones | Revisión documental asistida por IA, con aprobación manual final del usuario aún pendiente; no se atribuye una revisión humana ya completada |
+| Revisión de fuentes en esta preparación | Contrastar anuncio inicial frente a actualización, trabajos, presupuesto total, IVA, duración, pago, puntos, fórmula, anormalidad y cierre; preservar contradicciones | Revisión documental asistida por IA, con mi revisión personal final aún pendiente; no presento la revisión del agente como una comprobación humana |
 
-Los enlaces PCAP/PPT se obtuvieron de las referencias documentales del ATOM o de la ficha oficial. Cuando el estado adjudicado de Puerta de Hierro omitía los enlaces, se abrió el tablón en el navegador y se recuperó el XML original «Pliego» para descargar sus adjuntos. Para Mobility Lab, el usuario aportó el cuadro de características descargado; su procedencia y huella permanecen explícitas. No se cuenta el mismo PDF como dos pliegos distintos.
+Los enlaces PCAP/PPT se obtuvieron de las referencias documentales del ATOM o de la ficha oficial. Cuando el estado adjudicado de Puerta de Hierro omitía los enlaces, se abrió el tablón en el navegador y se recuperó el XML original «Pliego» para descargar sus adjuntos. Para Mobility Lab, he aportado el cuadro de características descargado; su procedencia y huella permanecen explícitas. No se cuenta el mismo PDF como dos pliegos distintos.
 
 Se usaron Python, su biblioteca XML/ATOM, `pypdf` para extracción, renderizado de páginas PDF, navegador y búsqueda web de apoyo durante la investigación. No se ejecutó una extracción autónoma nacional ni un servicio diario. Las reglas OCR, alertas y clasificación semántica integradas que se describen al final son propuestas de evolución, no capacidades ya desplegadas.
 
@@ -130,13 +130,13 @@ La búsqueda de apoyo detectó también A3innuva de Manacor (`L2627 Negonomi 27 
 
 El buscador público PLACSP rechazó también la consulta interactiva al añadir CPV 72000000 con fechas 24/11–24/11. Este bloqueo no invalida los ZIP descargados, pero impide utilizar esa consulta como contraste adicional. **No se han confirmado nuevos incluidos; se mantienen las siete fichas.** Las limitaciones anteriores siguen visibles: confirmar dónde publica un órgano o consultar un archivo histórico no equivale a obtener todos sus anuncios actuales por otra fuente.
 
-Para repetir el control sin vocabulario: `python scripts/candidates.py data/raw/perfiles_202611.zip data/raw/agregadas_alt_202611.zip data/raw/menores_202611.zip --all-topics --output data/raw/regional/all_topics.json`. Seleccionar después `initial_notice_date == "2026-11-24"` y `amount_status == "under_limit"`; comparar por identificador con el registro temático. Este control mensual no incluye las páginas posteriores de historial empleadas en la selección final.
+Para repetir el control sin vocabulario: `python scripts/candidates.py data/raw/perfiles_202611.zip data/raw/agregadas_alt_202611.zip data/raw/menores_202611.zip --all-topics --output data/raw/regional/all_topics.json`. Después selecciono `initial_notice_date == "2026-11-24"` y `amount_status == "under_limit"`; comparo por identificador con el registro temático. Este control mensual no incluye las páginas posteriores de historial empleadas en la selección final.
 
 ### Seguimiento de GLIC y BOP del 02/12/2026
 
 Los bloqueos de acceso de GLIC, Asturias y BOCYL quedan resueltos mediante las rutas siguientes. La observación estructurada conserva filtros y resultados; se identifica como nota del navegador, no como copia original. Las respuestas API y el PDF BOCYL sí se conservan como originales en el manifiesto.
 
-**GLIC.** Abrir [visor público](https://contratacionpublica.aragon.es/licitaciones/visor/licitaciones/listado). Dejar expediente vacío y estado sin restringir; buscar sucesivamente `intelig`, `web`, `aplic`, `inform`, `plataform`, `evol`, `implant`, `integra`, `automat`, `software`, `desarroll`. Seleccionar 100 resultados por página. No existe filtro de fecha de publicación ni presupuesto. Se observaron respectivamente 4, 9, 19, 17, 16, 10, 4, 21, 1, 11 y 11 coincidencias: 107 referencias únicas. La API pública, consultada el 02/12/2026, reproduce estos conteos; se normaliza un espacio inicial en una referencia. La consulta general API devuelve 1.206 registros, frente a 1.202 observados antes en el navegador: son capturas en momentos distintos y no se usan como censo estable ni como cobertura de todo Aragón.
+**GLIC.** Abro [visor público](https://contratacionpublica.aragon.es/licitaciones/visor/licitaciones/listado). Dejo el expediente vacío y estado sin restringir; busco sucesivamente `intelig`, `web`, `aplic`, `inform`, `plataform`, `evol`, `implant`, `integra`, `automat`, `software`, `desarroll`. Selecciono 100 resultados por página. No existe filtro de fecha de publicación ni presupuesto. Se observaron respectivamente 4, 9, 19, 17, 16, 10, 4, 21, 1, 11 y 11 coincidencias: 107 referencias únicas. La API pública, consultada el 02/12/2026, reproduce estos conteos; se normaliza un espacio inicial en una referencia. La consulta general API devuelve 1.206 registros, frente a 1.202 observados antes en el navegador: son capturas en momentos distintos y no se usan como censo estable ni como cobertura de todo Aragón.
 
 Se revisaron individualmente las **98 referencias ausentes de los ZIP mensuales** sin utilizar esa ausencia como descarte. Resultado: **86 descartes por fecha inicial distinta, ocho por presupuesto, tres por publicación oficial anterior y uno por objeto formativo**. Las nueve referencias ya reconciliadas con los ZIP no se volvieron a revisar. Los objetos se comprobaron en las fichas y documentos oficiales; no se leyeron íntegramente los PCAP/PPT de expedientes descartados de forma concluyente por fecha o presupuesto. No apareció un candidato nuevo que cumpliera los filtros y requiriera ficha de inclusión.
 
@@ -154,7 +154,7 @@ El **PCAP p. 1, apartado B, y el PPT pp. 5–8** exigen elaborar contenidos e im
 
 Otras once referencias descartadas conservan **fecha inicial exacta ausente**, detallada campo a campo en el registro: unas fichas solo muestran adjudicación/formalización y otras capturas no recuperaron la tabla de anuncios. El motivo concluyente de descarte se conserva separado. En particular, el documento de `HAP-2025-20032` es una **formalización anulada** de septiembre de 2025: su cifra es histórica, no se presenta como presupuesto vigente ni su fecha como convocatoria inicial. El registro de contratos 2025 de Turismo de Aragón acredita 200.431 € sin IVA para `TUR-2025-20033`, sin aportar fecha inicial. Estos datos ausentes no convierten los descartes en incluidos.
 
-**Asturias.** Entrar en [licita.asturias.es](https://licita.asturias.es/) y pulsar «Búsqueda de licitaciones». En publicación: inicio y fin **24/11/2026**; estado **Todos**; no filtrar fecha de entrega, importe, expediente ni entidad. Consulta ya realizada: dos anuncios, incluido SESPA cerrado, ambos suministros físicos. Repetir, si se desea comprobar el alcance, para [RIDEA](https://community.vortal.biz/public/?SkinName=PrincipadoAsturias&Page=login&AuthorityVat=Q8350002E&currentLanguage=es) y [sociedad turística/cultural](https://community.vortal.biz/public/?SkinName=PrincipadoAsturias&Page=login&AuthorityVat=A74177734&currentLanguage=es): ambos cero. Estos 14 NIF no representan todos los ayuntamientos y universidades.
+**Asturias.** Entro en [licita.asturias.es](https://licita.asturias.es/) y pulso «Búsqueda de licitaciones». En publicación: inicio y fin **24/11/2026**; estado **Todos**; no filtro fecha de entrega, importe, expediente ni entidad. Consulta ya realizada: dos anuncios, incluido SESPA cerrado, ambos suministros físicos. Compruebo también el alcance para [RIDEA](https://community.vortal.biz/public/?SkinName=PrincipadoAsturias&Page=login&AuthorityVat=Q8350002E&currentLanguage=es) y [sociedad turística/cultural](https://community.vortal.biz/public/?SkinName=PrincipadoAsturias&Page=login&AuthorityVat=A74177734&currentLanguage=es): ambos cero. Estos 14 NIF no representan todos los ayuntamientos y universidades.
 
 El [buscador propio](https://tramita.asturias.es/sta/CarpetaPublic/Login?APP_CODE=STA&PAGE_CODE=BUSCADOR_CONTRATANTE) permitió actualización entre 24/11 y 01/12, demás filtros vacíos y mostrar Todos: 72 filas revisadas. Para cualquier posible candidato falta comprobar su convocatoria inicial individual. En [Junta General](https://www.jgpa.es/perfil-de-contratante), Todos en estado, tipo, procedimiento y año; texto vacío. Primera página revisada: 15 filas, última publicación 19/11/2026. El selector de año no ofrecía 2026; no se atribuye al listado una revisión de todo su archivo.
 
@@ -201,11 +201,11 @@ El acta oficial, pp. 5–6, acredita 2.175.000 € sin IVA para cinco años: el 
 
 **Controles de la entrega:** los resultados y tamaños vigentes están en `final_review.acceptance_checks` y `delivery_requirements_review` de [verificación](../data/verification.json). Incluyen pruebas, integridad de archivos, coherencia de las siete fichas y enlaces locales. No equivalen a demostrar cobertura nacional completa.
 
-**Estado para revisión:** siete fichas contrastadas documentalmente y baremos sumados; aprobación manual del usuario pendiente. La entrega queda preparada para la revisión final del usuario y la grabación del vídeo. Ávila está cerrado por presupuesto y no bloquea la entrega. El guion sigue siendo borrador: debe grabarse y cronometrarse entre dos y cuatro minutos. No se ha publicado ni enviado la candidatura.
+**Estado de la entrega:** he preparado siete fichas con contraste documental asistido por IA y comprobación de la suma de los baremos. Mi revisión personal final sigue pendiente. He cerrado Ávila por presupuesto. Tengo preparado el guion para grabar el vídeo y comprobar que dura entre dos y cuatro minutos. La documentación está publicada en el repositorio; todavía no he enviado la candidatura.
 
 ## Reproducir
 
-Ejecutar desde la raíz con Python 3.11 o posterior. Estas instrucciones distinguen la obtención de candidatos de la decisión documental; repetir una consulta en otra fecha puede devolver versiones o volúmenes distintos.
+Para reproducir el proceso, ejecuto los comandos desde la raíz con Python 3.11 o posterior. Distingo la obtención de candidatos de la decisión documental; repetir una consulta en otra fecha puede devolver versiones o volúmenes distintos.
 
 ### 1. Obtener candidatos de los tres ZIP oficiales
 
@@ -229,7 +229,7 @@ $fuentesReto += @(Get-ChildItem -LiteralPath 'data/raw/perfiles_feed', 'data/raw
 python scripts/candidates.py @fuentesReto --date 2026-11-24 --output data/raw/reproduccion/candidates-con-historial.json
 ```
 
-Las capturas no se incluyen en Git por volumen; sus URLs, archivos y huellas están en `data/sources.json`. Un clon solo no contiene la instantánea completa. Descargar de nuevo una cabecera viva no garantiza reconstruir el mismo historial. `scripts/crawl_feed.py URL --until 2026-11-24 --directory DIRECTORIO` recorre `next`, conserva originales y avisa si alcanza su límite; la URL de partida debe tomarse del manifiesto. Las decisiones documentales no se regeneran automáticamente a partir de esos candidatos.
+Las capturas no se incluyen en Git por volumen; sus URLs, archivos y huellas están en `data/sources.json`. Un clon solo no contiene la instantánea completa. Descargar de nuevo una cabecera viva no garantiza reconstruir el mismo historial. `scripts/crawl_feed.py URL --until 2026-11-24 --directory DIRECTORIO` recorre `next`, conserva originales y avisa si alcanza su límite; tomo la URL de partida del manifiesto. Las decisiones documentales no se regeneran automáticamente a partir de esos candidatos.
 
 ### 3. Documentos y contrastes autonómicos
 
@@ -240,7 +240,7 @@ python scripts/download_documents.py data/candidates.json 00301-2026/434 --notic
 
 El segundo comando requiere recuperar primero el XML original del tablón o de su URL registrada en `sources.json`. El script descarga las referencias y extrae texto por página; el OCR, la lectura de escalas y la decisión de inclusión no forman parte de ese comando. Los adjuntos, el cuadro aportado y las observaciones de navegador se identifican en evidencias; no se simula su recuperación automática.
 
-Para repetir un contraste de API, utilizar por ejemplo `python scripts/check_coverage.py --source catalunya --date 2026-11-24 --through 2026-12-01 --directory data/raw/reproduccion/catalunya`. Las otras fuentes admitidas son `euskadi`, `ted` y `andalucia`; `--through` corresponde a Cataluña. La tabla territorial conserva consultas de formularios, filtros, resultados y fallos. Un portal que remite a PLACSP no se considera por ello fuente independiente.
+Para repetir un contraste de API, utilizo por ejemplo `python scripts/check_coverage.py --source catalunya --date 2026-11-24 --through 2026-12-01 --directory data/raw/reproduccion/catalunya`. Las otras fuentes admitidas son `euskadi`, `ted` y `andalucia`; `--through` corresponde a Cataluña. La tabla territorial conserva consultas de formularios, filtros, resultados y fallos. Un portal que remite a PLACSP no se considera por ello fuente independiente.
 
 ### 4. Validar y exportar las decisiones existentes
 
@@ -252,14 +252,14 @@ python scripts/audit_sources.py
 
 `export_review.py` vuelve a generar `data/review.csv` desde el registro revisado, sin realizar una nueva revisión temática. `audit_sources.py` requiere los tres ZIP, las capturas con sus metadatos y los documentos locales: comprueba CRC y huellas de capturas y actualiza `sources.json`; las huellas de los documentos deben contrastarse además con los archivos. Su ejecución desde un clon sin originales no puede acreditar integridad. La validación final de esta entrega también comprueba sumas de puntos, IVA, enlaces locales, límite de tamaño y coincidencia de las siete decisiones. No hace falta repetir consultas ya completadas para comprobar cambios editoriales.
 
-## Automatización: respuesta para el formulario
+## Cómo lo dejaría funcionando cada día
 
-**Estado actual:** se han implementado scripts de captura, consolidación, filtrado, extracción y auditoría, junto con consultas a APIs oficiales y registros de decisión. No se ha desplegado ejecución diaria, base de datos multiusuario, sistema integrado de IA, alertas ni SaaS.
+**Estado actual:** para esta prueba he utilizado Codex y scripts Python para descargar anuncios y pliegos, reunir sus versiones, filtrar candidatos y comprobar los archivos. He conservado las fuentes y los motivos de inclusión o descarte. Todavía no he puesto en marcha la ejecución diaria, los avisos ni un servicio para varias empresas.
 
-### Respuesta lista para copiar
+### Ejecución diaria y evolución a SaaS
 
-Para esta prueba he utilizado scripts de captura y filtrado, extracción de pliegos y un registro de decisiones con fuentes verificables. Para ejecutarlo diariamente programaría la ingesta con una ventana solapada de siete días y reconciliación mensual. Guardaría los anuncios y documentos originales, sus versiones y huellas; unificaría expedientes por órgano e identificador, conservando los enlaces de cada fuente. Los fallos generarían reintentos y avisos, y cualquier cambio de pliego o cierre volvería a marcar la ficha para revisión.
+Programaría una búsqueda diaria que revisase también los siete días anteriores, para recoger publicaciones tardías y cambios. Una vez al mes haría una comprobación más amplia. Guardaría los anuncios y documentos originales con sus versiones, y reuniría las publicaciones de un mismo expediente conservando sus enlaces de origen. Si una descarga fallase, la repetiría y recibiría un aviso. Si cambiase un pliego o un plazo, marcaría la ficha para revisarla.
 
-Incorporaría las plataformas autonómicas mediante conectores a sus datos abiertos, APIs o formularios oficiales. Cada conector comprobaría anuncios iniciales y procedimientos cerrados, fechas de actualización y paginación. Mantendría una matriz de cobertura y no contaría una reproducción de PLACSP como contraste independiente. La IA clasificaría trabajos y extraería campos con página o cláusula de respaldo; importes, fórmulas, anormalidad y plazos requerirían revisión antes de preparar ofertas.
+Incorporaría las plataformas autonómicas consultando sus datos abiertos, servicios de consulta o formularios oficiales. Comprobaría todas las páginas de resultados e incluiría los procedimientos cerrados. Mantendría una tabla con las fuentes cubiertas y sus limitaciones; si un portal reproduce PLACSP, no lo contaría como una comprobación independiente. Utilizaría la IA para identificar los trabajos y extraer los datos junto con la página que los respalda. Revisaría los importes, las fórmulas de puntuación, las bajas anormales y los plazos antes de preparar una oferta.
 
-Para evolucionarlo a SaaS añadiría base de datos, cola de tareas, organizaciones y permisos, perfiles de encaje por empresa, panel de revisión, alertas y calendario. Mediría retraso de ingestión, fuentes fallidas, duplicados y campos sin evidencia. Esta ejecución diaria y el SaaS son una propuesta de evolución; todavía no están desplegados. El envío de ofertas seguiría requiriendo aprobación expresa.
+Para convertirlo en un servicio para varias empresas, añadiría una base de datos y un panel donde cada empresa pudiese definir qué oportunidades le interesan, revisar fichas y recibir avisos. Separaría sus usuarios y permisos y organizaría las descargas y el análisis en tareas pendientes. Controlaría los retrasos, las fuentes que fallan, los duplicados y los datos sin respaldo. Esta es mi propuesta de evolución; todavía no la he desplegado. El envío de una oferta seguiría necesitando aprobación expresa.
