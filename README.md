@@ -131,14 +131,13 @@ Total: **100 puntos**, todos automáticos. Las alternativas dentro de cada mejor
 
 ## 3. Santander · Licencias DocuWare y actuaciones técnicas
 
-**Copias originales:** [Cuadro](data/pliegos/310_26/Cuadro_de_caracteristicas.pdf) · [PCAP](data/pliegos/310_26/LegalDocumentReference.pdf) · [PPT](data/pliegos/310_26/TechnicalDocumentReference.pdf) · [Anexos](data/pliegos/310_26/Anexos.pdf).
 
 **Expediente:** 310/26\
 **Órgano de contratación:** Junta de Gobierno del Ayuntamiento de Santander\
 **Título publicado:** Suministro de Licencias DocuWare y bolsa de horas para actuaciones técnicas de la plataforma.\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3eYPthX%2B0J4ZDGvgaZEVxQ%3D%3D).
 
-**Documentos:** [Cuadro de características](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4NOq0sGdPZyckAU0h2gir3YP5pCpa6cQG8W252vOBsOHYUBQUPJbXIPU7oHDXjrvzkPKtiij7jQXQ/QN6uEI14CT0UpNA35RUjiSu%2Bb4xzi1aXEvq3KHa/AEHgtDrQw0) · [PCAP](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?DocumentIdParam=fK0uhojQdzpHk8Vw2lCmQOSiuWym3wTLoRJeFxHmrAWmYTqv%2BXpcdB%2B8g3Au7JHDcje16%2FRuggqotHDsiWeR921ji6hT9b%2BY5C4Yc%2FciL1ht%2Fo8fNevwsujgRzaBbugn&cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D) · [PPT](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=4gMYFPFbisNH4/nvIJkihwSxBInHFPpFnHGSIzKk4j2azHt1spXCJeG4aCng7VxebkClBoLJ6Mhz6oTt/Oroh69VwHQOHGvSz0uCcW0zvnmB0nvVKRzfe4rpHcnlPhSZ).
+**Documentos (copias originales en el repositorio):** [Cuadro de características](data/pliegos/310_26/Cuadro_de_caracteristicas.pdf) · [PCAP](data/pliegos/310_26/LegalDocumentReference.pdf) · [PPT](data/pliegos/310_26/TechnicalDocumentReference.pdf) · [Anexos](data/pliegos/310_26/Anexos.pdf).
 
 ### Qué piden
 
@@ -175,14 +174,13 @@ La experiencia suma hasta 25 puntos; total 100. Cuadro pp. 8-10. No se concreta 
 
 ## 4. Calvià 2000 · Implantación de A3INNUVA y mantenimiento
 
-**Copias originales:** [PCAP](data/pliegos/2026-065/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-065/TechnicalDocumentReference.pdf).
 
 **Expediente:** 2026-065\
 **Órgano de contratación:** Gerencia Calviá 2000\
 **Título publicado:** Contrato mixto de suministro en modalidad SAAS de la aplicación de gestión de recursos humanos y nóminas A3NNUVA y servicio de mantenimiento\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OBl0NRQx0YEmMOlAXxDEjw%3D%3D).
 
-**Documentos:** [PCAP](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=nWdW7Kt%2BHT689y5Sv19ngQd4cJSVgTFM%2BUQDlIKd2pv4i44G8ND1niUhLR74AzGxHcaDFyqhRPosHytfqAYm8pmAnMW5iY%2B%2B0yxb%2Bfp6fFrVTD3T98KC0nSgQFM0q%2B5s) · [PPT](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=NHKfhEI5KjlupDxKl4Fq2v7sqU2D%2BVaRBity6c3eNeb2FtGrLAtEJ9RtzbLK2bNH/6iYkFMKfkmfsDI%2BH8SJz1FDAPiH11DPqMvnKpvYE6Bt/o8fNevwsujgRzaBbugn).
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/2026-065/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-065/TechnicalDocumentReference.pdf).
 
 ### Qué piden
 
@@ -219,14 +217,13 @@ Total 100. Los 20 puntos técnicos se valoran mediante una demostración grabada
 
 ## 5. Burgos · Mantenimiento adaptativo de firma biométrica y control de presencia
 
-**Copias originales:** [PCAP](data/pliegos/2026000129_SERV_HAC/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026000129_SERV_HAC/TechnicalDocumentReference.pdf).
 
 **Expediente:** 2026000129/SERV/HAC · **Expediente administrativo:** 136/2026/TRAM\
 **Órgano de contratación:** Concejalía Delegada de Modernización Administrativa y Digitalización del Ayuntamiento de Burgos\
 **Título publicado:** Servicio de mantenimiento del sistema de control de presencia y de las tabletas de firma electrónica biométrica\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=O9%2BDVW%2BvRuY4NavIWzMcHA%3D%3D).
 
-**Documentos:** [PCAP](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=%2BMSrXeo9FCIJhH6IctqxW3TyQovt6xMBIk9B5YS7JYAUQV0suLumzgCFNxLMoWXqJrLlt1oQC%2BtUn3EcIyyIkb1qw/DRV%2Bt%2BLPANm%2BPVCbn3GVhXrFFqN7yFncy7YfRK) · [PPT](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=8yDzkIgCD1zxpnb53qIszWxydg1XyYSqCerj1OdqslZPZ66gOw%2B798pFBRYcZqp941l92h4XYb8DS7PMw5doA5zasE8DXFjLn17kOkTX7Dxt/o8fNevwsujgRzaBbugn).
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/2026000129_SERV_HAC/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026000129_SERV_HAC/TechnicalDocumentReference.pdf).
 
 ### Qué piden
 
@@ -319,7 +316,7 @@ Total 100. Cuadro pp. 6-8. Los tres apartados de experiencia fijan un máximo de
 **Título publicado:** Diseño y puesta en marcha de base de datos longitudinal e integración con datos previos\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pRk93XVJX%2FfCfVQHDepjGQ%3D%3D).
 
-**Documentos:** [Especificaciones administrativas y técnicas (documento único)](https://contrataciondelestado.es/FileSystem/servlet/GetDocumentByIdServlet?cifrado=QUC1GjXXSiLkydRHJBmbpw%3D%3D&DocumentIdParam=T02sHW8YnFYgjCEBH1mFazcPRrKxq9hcBLVEVcUK7zD2xu%2BwNpZsZZ4EPK391uS6T6B9KPvK6OVUcBtRPWqgGURGC2TWuJIwA59/81DGFZ61aXEvq3KHa/AEHgtDrQw0).
+**Documentos (copia original en el repositorio):** [Especificaciones administrativas y técnicas (documento único)](data/pliegos/00301-2026_434/LegalDocumentReference.pdf).
 
 ### Qué piden
 
