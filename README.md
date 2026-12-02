@@ -28,14 +28,13 @@ Se conserva la precisión horaria publicada: Mobility Lab no especifica segundos
 
 ## 1. Reus · Digitalización documental y chatbot de RRHH
 
-**Copias originales:** [PCAP](data/pliegos/CONMIX-0310_2026/LegalDocumentReference.pdf) · [PPT](data/pliegos/CONMIX-0310_2026/TechnicalDocumentReference.pdf).
 
 **Expediente:** CONMIX-0310/2026\
 **Órgano de contratación:** Ajuntament de Reus\
 **Título publicado:** Subministrament d’un sistema de digitalització i classificació automàtica de documents de l’arxiu en paper de RRHH i d’un xatbot per l’espai laboral.\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contractaciopublica.cat/ca/detall-publicacio/d1a0b606-81fb-462d-b1c7-4766eb3b33f6/300948441).
 
-**Documentos:** [PCAP](https://contractaciopublica.cat/portal-api/descarrega-document/302831738/E999FA2A65356B7BF6DAA741DECA3B64) · [PPT](https://contractaciopublica.cat/portal-api/descarrega-document/302831740/26E0714757E8ACC66A0232185C227FD5).
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/CONMIX-0310_2026/LegalDocumentReference.pdf) · [PPT](data/pliegos/CONMIX-0310_2026/TechnicalDocumentReference.pdf).
 
 ### Qué piden
 
@@ -78,14 +77,13 @@ La presunción da lugar al trámite de justificación; no supone exclusión auto
 
 ## 2. Diputació de Tarragona · Plataforma de gestión de tickets GLPI
 
-**Copias originales:** [PCAP](data/pliegos/8004330008-2026-0011604/LegalDocumentReference.pdf) · [PPT](data/pliegos/8004330008-2026-0011604/TechnicalDocumentReference.pdf).
 
 **Expediente:** 8004330008-2026-0011604\
 **Órgano de contratación:** Diputació de Tarragona\
 **Título publicado:** Subministrament de la plataforma de gestió de tíquets (GLPI) per la Diputació de Tarragona\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://contractaciopublica.cat/ca/detall-publicacio/eed8f7af-3fd6-4bdd-b7a7-de98a64f5c05/300948818).
 
-**Documentos:** [PCAP](https://contractaciopublica.cat/portal-api/descarrega-document/302833707/406E60BB62A68B7FB33DFBB90FC218CB) · [PPT](https://contractaciopublica.cat/portal-api/descarrega-document/302833708/F0D0A561A41B7722591273E3D01DBEE3).
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/8004330008-2026-0011604/LegalDocumentReference.pdf) · [PPT](data/pliegos/8004330008-2026-0011604/TechnicalDocumentReference.pdf).
 
 ### Qué piden
 
@@ -258,14 +256,13 @@ Se divide en dos lotes independientes, uno por sistema, y se incluye por el alca
 
 ## 6. Mobility Lab · Comunicación y desarrollo del entorno digital
 
-**Copias originales:** [PCAP](data/pliegos/2026-02/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-02/TechnicalDocumentReference.pdf) · [Cuadro aportado por el usuario](Cuadro_Características_Comunicación.pdf).
 
 **Expediente:** 2026-02\
 **Órgano de contratación:** Director Gerente de la Fundación Vitoria-Gasteiz Araba Mobility Lab\
 **Título publicado:** Contratación del servicio integral de comunicación, difusión y gestión del entorno digital de Mobility Lab Vitoria-Gasteiz, incluyendo la comunicación y diseminación de los proyectos del Programa del Espacio de Datos.\
 **Anuncio inicial:** 24/11/2026 · [Ficha oficial](https://www.contratacion.euskadi.eus/webkpe00-kpeperfi/es/contenidos/anuncio_contratacion/expjaso744343/es_doc/index.html).
 
-**Documentos:** [PCAP](https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996675&R01HNoPortal=true) · [PPT](https://www.contratacion.euskadi.eus/ac70cPublicidadWar/downloadDokusiREST/descargaFicheroPublicadoPorIdFichero?idFichero=13996677&R01HNoPortal=true). El cuadro de características («Carátula», 12 páginas) se obtuvo mediante descarga oficial aportada por el usuario; está identificado en la ficha y en las evidencias complementarias.
+**Documentos (copias originales en el repositorio):** [PCAP](data/pliegos/2026-02/LegalDocumentReference.pdf) · [PPT](data/pliegos/2026-02/TechnicalDocumentReference.pdf) · [Cuadro de características aportado por el usuario](Cuadro_Características_Comunicación.pdf). El cuadro («Carátula», 12 páginas) procede de la descarga oficial aportada por el usuario, documentada en las evidencias.
 
 ### Qué piden
 
@@ -309,7 +306,6 @@ Total 100. Cuadro pp. 6-8. Los tres apartados de experiencia fijan un máximo de
 
 ## 7. Puerta de Hierro · Base de datos longitudinal en REDCap
 
-**Copia original:** [Especificaciones administrativas y técnicas](data/pliegos/00301-2026_434/LegalDocumentReference.pdf). Las referencias PCAP y PPT oficiales corresponden al mismo PDF; se conserva una sola copia.
 
 **Expediente:** 00301-2026/434\
 **Órgano de contratación:** Comisión Delegada de la Fundación para la Investigación Biomédica del Hospital Universitario Puerta de Hierro - Majadahonda\
