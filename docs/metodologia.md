@@ -2,6 +2,8 @@
 
 [Volver al resultado y las siete fichas](../README.md) · [Evidencias documentales](evidencias.md)
 
+Las copias de los pliegos consultables sin acceder a portales externos están enlazadas en el [README](../README.md) y en [evidencias](evidencias.md). Se publican en `data/pliegos/`; los enlaces y huellas de origen se conservan en `data/sources.json`. Las capturas restantes de `data/raw/` y los textos extraídos siguen excluidos de Git.
+
 Para navegar por la entrega, comenzar por el README; las evidencias explican los documentos que respaldan cada ficha y los registros JSON/CSV conservan el detalle técnico de las decisiones. CPV es el código de clasificación del contrato; ATOM es el formato de los anuncios descargados; una huella SHA-256 permite comprobar que un archivo no ha cambiado.
 
 Comprobación de enlaces del 02/12/2026: los destinos locales existen. Se consultaron 67 URLs externas: PLACSP devuelve bloqueos de acceso automático en varios enlaces; la API aragonesa de detalle devuelve 401, JGPA 403 y el dominio histórico de contratación CAIB no resuelve en esta consulta. Se conservan como referencias de las consultas históricas, no como accesos actuales garantizados. Para Aragón está enlazado también el visor público; para Baleares, el BOIB y la ruta de publicación estatal. Una respuesta HTTP 200 solo acredita respuesta del servidor, no la revisión íntegra de su contenido. `python scripts/check_links.py` permite repetir el control.
